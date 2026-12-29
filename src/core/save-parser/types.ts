@@ -1,6 +1,9 @@
 import type { IslandId } from '@/core/types/game';
 
-export type SaveFormatKind = 'definitive-edition-gvas' | 'classic-renderware';
+export type SaveFormatKind =
+  | 'definitive-edition-gsg'
+  | 'definitive-edition-gvas'
+  | 'classic-renderware';
 
 export type SaveErrorCode =
   | 'EMPTY_FILE'

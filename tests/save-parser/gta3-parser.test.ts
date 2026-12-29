@@ -1,12 +1,19 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, it, expect } from 'vitest';
 import {
   SaveParserError,
 } from '@/core/save-parser/types';
 import { BinaryReader } from '@/core/save-parser/binary-reader';
 import { isGvasBuffer, unwrapGvasPayload } from '@/core/save-parser/gvas-unwrapper';
-import { gta3SaveParser, parseGta3Save } from '@/games/gta3-de/save-parser/gta3-parser';
+import {
+  gta3SaveParser,
+  isGsgDefinitiveBuffer,
+  parseGta3Save,
+} from '@/games/gta3-de/save-parser/gta3-parser';
 import {
   generateDemoClassicSave,
+  generateDemoGsgDeSave,
   generateDemoGvasSave,
 } from '@/games/gta3-de/save-parser/demo-save-generator';
 import { gta3WorldToMap, gta3MapToWorld } from '@/games/gta3-de/coordinates';
@@ -278,6 +285,49 @@ describe('GTA III save parser adapter', () => {
       expect(err).toBeInstanceOf(SaveParserError);
       expect((err as SaveParserError).code).toBe('ENCRYPTED_OR_UNSUPPORTED');
     }
+  });
+});
+
+describe('GTA III Definitive Edition real 0xFF00FF00 format', () => {
+  it('detects GSG DE magic and parses midgame-68 preset cleanly', () => {
+    const buffer = generateDemoGsgDeSave('midgame-68');
+    expect(isGsgDefinitiveBuffer(buffer)).toBe(true);
+
+    const result = gta3SaveParser.parse(buffer, 'GTA3SF1.sav');
+    expect(result.warnings).toEqual([]);
+    expect(result.telemetry.format).toBe('definitive-edition-gsg');
+    expect(result.telemetry.hiddenPackagesFound).toBe(68);
+    expect(result.telemetry.rampagesPassed).toBe(13);
+    expect(result.telemetry.uniqueJumpsFound).toBe(14);
+    expect(result.telemetry.challengesPassed).toBe(5);
+    expect(result.telemetry.garageVehiclesDelivered).toBe(26);
+    expect(result.telemetry.money).toBe(485200);
+    expect(result.telemetry.currentIsland).toBe('staunton');
+    expect(result.telemetry.lastMissionPassed).toBe('A Drop in the Ocean (LOVE3)');
+    expect(result.telemetry.gameClock).toBe('21:42');
+  });
+
+  it('parses local real user GTA3sf6.sav accurately when present', () => {
+    const realPath = path.resolve(process.cwd(), 'GTA3sf6.sav');
+    if (!fs.existsSync(realPath)) {
+      return;
+    }
+    const raw = fs.readFileSync(realPath);
+    const buffer = raw.buffer.slice(raw.byteOffset, raw.byteOffset + raw.byteLength);
+    const result = gta3SaveParser.parse(buffer, 'GTA3sf6.sav');
+
+    expect(result.warnings).toEqual([]);
+    expect(result.telemetry.format).toBe('definitive-edition-gsg');
+    expect(result.telemetry.hiddenPackagesFound).toBe(70);
+    expect(result.telemetry.rampagesPassed).toBe(14);
+    expect(result.telemetry.uniqueJumpsFound).toBe(11);
+    expect(result.telemetry.challengesPassed).toBe(7);
+    expect(result.telemetry.garageVehiclesDelivered).toBe(18);
+    expect(result.telemetry.money).toBe(2281673);
+    expect(result.telemetry.currentIsland).toBe('shoreside');
+    expect(result.telemetry.lastMissionPassed).toBe('Rumpo Rampage (RC4)');
+    expect(result.telemetry.gameClock).toBe('02:51');
+    expect(result.telemetry.progressPercent).toBeCloseTo(65.58, 1);
   });
 });
 

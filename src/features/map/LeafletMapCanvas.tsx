@@ -27,6 +27,7 @@ interface LeafletMapCanvasProps {
   optimizedRoute: OptimizedRoute | null;
   onCursorMove: (coords: { x: number; y: number } | null) => void;
   onOpenGarage: (garageId: string) => void;
+  onOpenLightbox: (marker: MarkerDefinition) => void;
   onNotify: (message: string, tone?: 'amber' | 'emerald' | 'crimson') => void;
   onReady?: (controller: MapCanvasController) => void;
 }
@@ -50,12 +51,38 @@ function buildMarkerPopupElement(params: {
   onToggleCollected: () => void;
   onCopyLink: () => void;
   onOpenGarage?: () => void;
+  onOpenLightbox?: () => void;
 }): HTMLElement {
   const { marker, categoryLabel, categoryColor, islandLabel, isCollected, locale } = params;
   const t = TRANSLATIONS[locale];
 
   const root = document.createElement('div');
   root.className = 'p-4 text-[#F1F5F9]';
+
+  // Optional local self-hosted screenshot preview
+  if (marker.imageUrl && params.onOpenLightbox) {
+    const imgWrap = document.createElement('button');
+    imgWrap.type = 'button';
+    imgWrap.className =
+      'mb-3 block w-full overflow-hidden rounded-xl border border-white/10 bg-[#0B0E14] text-left transition-transform hover:brightness-105';
+    imgWrap.setAttribute(
+      'aria-label',
+      locale === 'pt-BR' ? 'Ampliar print da localização' : 'Expand location screenshot'
+    );
+    const img = document.createElement('img');
+    img.src = marker.imageUrl;
+    img.alt = locale === 'pt-BR' ? marker.title.ptBR : marker.title.en;
+    img.className = 'aspect-video w-full object-cover';
+    img.addEventListener('error', () => {
+      imgWrap.remove();
+    });
+    imgWrap.appendChild(img);
+    imgWrap.addEventListener('click', (event) => {
+      event.stopPropagation();
+      params.onOpenLightbox?.();
+    });
+    root.appendChild(imgWrap);
+  }
 
   // Badges row
   const badges = document.createElement('div');
@@ -97,6 +124,15 @@ function buildMarkerPopupElement(params: {
   desc.className = 'mt-1 text-xs leading-relaxed text-[#94A3B8]';
   desc.textContent = locale === 'pt-BR' ? marker.description.ptBR : marker.description.en;
   root.appendChild(desc);
+
+  // Enriched GTA Wiki landmark/direction hint
+  if (marker.locationHint) {
+    const hint = document.createElement('div');
+    hint.className =
+      'mt-2 rounded-lg border border-[#38BDF8]/25 bg-[#38BDF8]/10 px-2.5 py-1.5 text-[11px] leading-snug text-[#BAE6FD]';
+    hint.textContent = marker.locationHint;
+    root.appendChild(hint);
+  }
 
   // Linked rampage note
   if (marker.category === 'rampage' && marker.pairId) {
@@ -164,6 +200,23 @@ function buildMarkerPopupElement(params: {
       params.onOpenGarage?.();
     });
     actions.appendChild(garageBtn);
+  }
+
+  if (marker.wikiUrl) {
+    const wikiLink = document.createElement('a');
+    wikiLink.href = marker.wikiUrl;
+    wikiLink.target = '_blank';
+    wikiLink.rel = 'noreferrer';
+    wikiLink.className =
+      'w-full rounded-xl border border-[#F5A623]/40 bg-[#F5A623]/12 px-3 py-1.5 text-center text-[11px] font-semibold text-[#FBBF24] transition-colors hover:bg-[#F5A623]/22';
+    wikiLink.textContent =
+      locale === 'pt-BR'
+        ? 'Ver print de localização (GTA Wiki ↗)'
+        : 'View location screenshot (GTA Wiki ↗)';
+    wikiLink.addEventListener('click', (event) => {
+      event.stopPropagation();
+    });
+    actions.appendChild(wikiLink);
   }
 
   const linkBtn = document.createElement('button');
@@ -245,6 +298,7 @@ export function LeafletMapCanvas({
   optimizedRoute,
   onCursorMove,
   onOpenGarage,
+  onOpenLightbox,
   onNotify,
   onReady,
 }: LeafletMapCanvasProps) {
@@ -277,6 +331,8 @@ export function LeafletMapCanvas({
   // Keep latest callbacks in refs so Leaflet event listeners never go stale.
   const onCursorMoveRef = useRef(onCursorMove);
   onCursorMoveRef.current = onCursorMove;
+  const onOpenLightboxRef = useRef(onOpenLightbox);
+  onOpenLightboxRef.current = onOpenLightbox;
 
   // Initialize Leaflet map once
   useEffect(() => {
@@ -503,6 +559,12 @@ export function LeafletMapCanvas({
               ? () => {
                   leafletMarker.closePopup();
                   onOpenGarage(marker.garageId as string);
+                }
+              : undefined,
+            onOpenLightbox: marker.imageUrl
+              ? () => {
+                  leafletMarker.closePopup();
+                  onOpenLightboxRef.current(marker);
                 }
               : undefined,
           }),

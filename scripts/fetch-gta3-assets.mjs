@@ -306,6 +306,9 @@ async function downloadAndNormalizeData() {
       const island = inferIsland(world.x, world.y, id);
 
       const descEn = cleanDesc(
+        langEn[`map.${key}.${id}.desc`] ||
+        (pairBaseId ? langEn[`map.${key}.${pairBaseId}.desc`] : '') ||
+        langEn[`map.${key}.desc`] ||
         langEn[`${id}.desc`] ||
         langEn[`${pairBaseId}.desc`] ||
         langEn[`${key}.desc`] ||

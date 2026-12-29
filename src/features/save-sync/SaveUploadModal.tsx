@@ -13,7 +13,7 @@ import {
 } from 'lucide-react';
 import { type ParsedSaveResult, SaveParserError } from '@/core/save-parser/types';
 import { gta3DeGame } from '@/games/gta3-de';
-import { generateDemoGvasSave } from '@/games/gta3-de/save-parser/demo-save-generator';
+import { generateDemoGsgDeSave } from '@/games/gta3-de/save-parser/demo-save-generator';
 import { parseGta3Save } from '@/games/gta3-de/save-parser/gta3-parser';
 import { TRANSLATIONS } from '@/i18n/translations';
 import { useMapStore } from '@/store/useMapStore';
@@ -149,12 +149,12 @@ export function SaveUploadModal({
   };
 
   const handleLoadDemo68 = () => {
-    const buffer = generateDemoGvasSave('midgame-68');
+    const buffer = generateDemoGsgDeSave('midgame-68');
     processBuffer(buffer, 'GTA3SF1_demo68.sav');
   };
 
   const handleDownloadDemo = () => {
-    const buffer = generateDemoGvasSave('midgame-68');
+    const buffer = generateDemoGsgDeSave('midgame-68');
     const blob = new Blob([buffer], { type: 'application/octet-stream' });
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
@@ -233,9 +233,11 @@ export function SaveUploadModal({
                   </div>
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full border border-white/15 bg-[#0B0E14]/60 px-2.5 py-1 font-mono-num text-[11px] font-medium text-[#E2E8F0]">
-                      {summary.result.telemetry.format === 'definitive-edition-gvas'
-                        ? t.saveModal.formatGvas
-                        : t.saveModal.formatClassic}
+                      {summary.result.telemetry.format === 'definitive-edition-gsg'
+                        ? t.saveModal.formatGsgDe
+                        : summary.result.telemetry.format === 'definitive-edition-gvas'
+                          ? t.saveModal.formatGvas
+                          : t.saveModal.formatClassic}
                     </span>
                     <span className="rounded-full bg-[#F5A623]/20 px-2.5 py-1 font-mono-num text-[11px] font-semibold text-[#FBBF24]">
                       {t.saveModal.diffAdded(summary.addedCount)} ·{' '}

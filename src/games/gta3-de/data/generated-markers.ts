@@ -2013,8 +2013,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": 987.56,
     "worldY": -907.25,
     "title": {
-      "ptBR": "Rampage #1",
-      "en": "Rampage #1"
+      "ptBR": "Rampage #1 (Spawn Alternativo)",
+      "en": "Rampage #1 (Alternate Trigger)"
     },
     "description": {
       "ptBR": "Murder 30 Diablo members in 2 minutes using an M-16.",
@@ -2022,7 +2022,7 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     },
     "trackable": true,
     "pairId": "rampage_1",
-    "isAltSpawn": false,
+    "isAltSpawn": true,
     "missableWarning": {
       "ptBR": "Atenção (Chinatown): Tríades hostis com pistolas após \"Triads and Tribulations\".",
       "en": "Caution (Chinatown): Triads become hostile after \"Triads and Tribulations\"."
@@ -2038,8 +2038,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": 958,
     "worldY": -431,
     "title": {
-      "ptBR": "Rampage #1 (Spawn Alternativo)",
-      "en": "Rampage #1 (Alternate Trigger)"
+      "ptBR": "Rampage #1",
+      "en": "Rampage #1"
     },
     "description": {
       "ptBR": "Murder 30 Diablo members in 2 minutes using an M-16.",
@@ -2047,7 +2047,7 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     },
     "trackable": true,
     "pairId": "rampage_1",
-    "isAltSpawn": true
+    "isAltSpawn": false
   },
   {
     "id": "rampage_2",
@@ -2058,31 +2058,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 35.7885,
     "worldX": 982.37,
     "worldY": -1009.37,
-    "title": {
-      "ptBR": "Rampage #2",
-      "en": "Rampage #2"
-    },
-    "description": {
-      "ptBR": "Destroy 13 vehicles in 2 minutes using a Rocket Launcher.",
-      "en": "Destroy 13 vehicles in 2 minutes using a Rocket Launcher."
-    },
-    "trackable": true,
-    "pairId": "rampage_2",
-    "isAltSpawn": false,
-    "missableWarning": {
-      "ptBR": "Atenção (Chinatown): Tríades hostis com pistolas após \"Triads and Tribulations\".",
-      "en": "Caution (Chinatown): Triads become hostile after \"Triads and Tribulations\"."
-    }
-  },
-  {
-    "id": "rampage_2_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "portland",
-    "lat": -34.3545,
-    "lng": 36.9225,
-    "worldX": 1076.88,
-    "worldY": -859.88,
     "title": {
       "ptBR": "Rampage #2 (Spawn Alternativo)",
       "en": "Rampage #2 (Alternate Trigger)"
@@ -2100,6 +2075,31 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     }
   },
   {
+    "id": "rampage_2_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "portland",
+    "lat": -34.3545,
+    "lng": 36.9225,
+    "worldX": 1076.88,
+    "worldY": -859.88,
+    "title": {
+      "ptBR": "Rampage #2",
+      "en": "Rampage #2"
+    },
+    "description": {
+      "ptBR": "Destroy 13 vehicles in 2 minutes using a Rocket Launcher.",
+      "en": "Destroy 13 vehicles in 2 minutes using a Rocket Launcher."
+    },
+    "trackable": true,
+    "pairId": "rampage_2",
+    "isAltSpawn": false,
+    "missableWarning": {
+      "ptBR": "Atenção (Chinatown): Tríades hostis com pistolas após \"Triads and Tribulations\".",
+      "en": "Caution (Chinatown): Triads become hostile after \"Triads and Tribulations\"."
+    }
+  },
+  {
     "id": "rampage_3",
     "category": "rampage",
     "group": "collectibles",
@@ -2108,31 +2108,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 38.514,
     "worldX": 1209.5,
     "worldY": -380.07,
-    "title": {
-      "ptBR": "Rampage #3",
-      "en": "Rampage #3"
-    },
-    "description": {
-      "ptBR": "Kill 20 Mafia members in 2 minutes using an AK-47.",
-      "en": "Kill 20 Mafia members in 2 minutes using an AK-47."
-    },
-    "trackable": true,
-    "pairId": "rampage_3",
-    "isAltSpawn": false,
-    "missableWarning": {
-      "ptBR": "Zona hostil (Saint Mark's): a Máfia Leone atira com escopetas após a missão \"Sayonara Salvatore\". Colete antes se possível!",
-      "en": "Hostile zone (Saint Mark's): Leone Mafia wield shotguns after \"Sayonara Salvatore\". Collect early if possible!"
-    }
-  },
-  {
-    "id": "rampage_3_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "portland",
-    "lat": -27.7698,
-    "lng": 39.747,
-    "worldX": 1312.25,
-    "worldY": -315.69,
     "title": {
       "ptBR": "Rampage #3 (Spawn Alternativo)",
       "en": "Rampage #3 (Alternate Trigger)"
@@ -2150,6 +2125,31 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     }
   },
   {
+    "id": "rampage_3_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "portland",
+    "lat": -27.7698,
+    "lng": 39.747,
+    "worldX": 1312.25,
+    "worldY": -315.69,
+    "title": {
+      "ptBR": "Rampage #3",
+      "en": "Rampage #3"
+    },
+    "description": {
+      "ptBR": "Kill 20 Mafia members in 2 minutes using an AK-47.",
+      "en": "Kill 20 Mafia members in 2 minutes using an AK-47."
+    },
+    "trackable": true,
+    "pairId": "rampage_3",
+    "isAltSpawn": false,
+    "missableWarning": {
+      "ptBR": "Zona hostil (Saint Mark's): a Máfia Leone atira com escopetas após a missão \"Sayonara Salvatore\". Colete antes se possível!",
+      "en": "Hostile zone (Saint Mark's): Leone Mafia wield shotguns after \"Sayonara Salvatore\". Collect early if possible!"
+    }
+  },
+  {
     "id": "rampage_4",
     "category": "rampage",
     "group": "collectibles",
@@ -2159,8 +2159,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": 1253.88,
     "worldY": -572.88,
     "title": {
-      "ptBR": "Rampage #4",
-      "en": "Rampage #4"
+      "ptBR": "Rampage #4 (Spawn Alternativo)",
+      "en": "Rampage #4 (Alternate Trigger)"
     },
     "description": {
       "ptBR": "Kill 25 Triad members in 2 minutes using an Uzi.",
@@ -2168,7 +2168,7 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     },
     "trackable": true,
     "pairId": "rampage_4",
-    "isAltSpawn": false
+    "isAltSpawn": true
   },
   {
     "id": "rampage_4_f",
@@ -2180,8 +2180,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": 883.25,
     "worldY": -806.19,
     "title": {
-      "ptBR": "Rampage #4 (Spawn Alternativo)",
-      "en": "Rampage #4 (Alternate Trigger)"
+      "ptBR": "Rampage #4",
+      "en": "Rampage #4"
     },
     "description": {
       "ptBR": "Kill 25 Triad members in 2 minutes using an Uzi.",
@@ -2189,7 +2189,7 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     },
     "trackable": true,
     "pairId": "rampage_4",
-    "isAltSpawn": true,
+    "isAltSpawn": false,
     "missableWarning": {
       "ptBR": "Atenção (Chinatown): Tríades hostis com pistolas após \"Triads and Tribulations\".",
       "en": "Caution (Chinatown): Triads become hostile after \"Triads and Tribulations\"."
@@ -2205,27 +2205,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": 1179.19,
     "worldY": -566,
     "title": {
-      "ptBR": "Rampage #5",
-      "en": "Rampage #5"
-    },
-    "description": {
-      "ptBR": "Kill 20 Triad members in 2 minutes using a Shotgun.",
-      "en": "Kill 20 Triad members in 2 minutes using a Shotgun."
-    },
-    "trackable": true,
-    "pairId": "rampage_5",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_5_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "portland",
-    "lat": -32.9365,
-    "lng": 39.2963,
-    "worldX": 1274.69,
-    "worldY": -742.69,
-    "title": {
       "ptBR": "Rampage #5 (Spawn Alternativo)",
       "en": "Rampage #5 (Alternate Trigger)"
     },
@@ -2238,6 +2217,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_5_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "portland",
+    "lat": -32.9365,
+    "lng": 39.2963,
+    "worldX": 1274.69,
+    "worldY": -742.69,
+    "title": {
+      "ptBR": "Rampage #5",
+      "en": "Rampage #5"
+    },
+    "description": {
+      "ptBR": "Kill 20 Triad members in 2 minutes using a Shotgun.",
+      "en": "Kill 20 Triad members in 2 minutes using a Shotgun."
+    },
+    "trackable": true,
+    "pairId": "rampage_5",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_6",
     "category": "rampage",
     "group": "collectibles",
@@ -2247,8 +2247,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": 1124.57,
     "worldY": -816.75,
     "title": {
-      "ptBR": "Rampage #6",
-      "en": "Rampage #6"
+      "ptBR": "Rampage #6 (Spawn Alternativo)",
+      "en": "Rampage #6 (Alternate Trigger)"
     },
     "description": {
       "ptBR": "Destroy 10 vehicles in 2 minutes using Grenades.",
@@ -2256,7 +2256,7 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     },
     "trackable": true,
     "pairId": "rampage_6",
-    "isAltSpawn": false,
+    "isAltSpawn": true,
     "missableWarning": {
       "ptBR": "Atenção (Chinatown): Tríades hostis com pistolas após \"Triads and Tribulations\".",
       "en": "Caution (Chinatown): Triads become hostile after \"Triads and Tribulations\"."
@@ -2272,8 +2272,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": 1195.25,
     "worldY": -497.88,
     "title": {
-      "ptBR": "Rampage #6 (Spawn Alternativo)",
-      "en": "Rampage #6 (Alternate Trigger)"
+      "ptBR": "Rampage #6",
+      "en": "Rampage #6"
     },
     "description": {
       "ptBR": "Destroy 10 vehicles in 2 minutes using Grenades.",
@@ -2281,7 +2281,7 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     },
     "trackable": true,
     "pairId": "rampage_6",
-    "isAltSpawn": true,
+    "isAltSpawn": false,
     "missableWarning": {
       "ptBR": "Zona hostil (Saint Mark's): a Máfia Leone atira com escopetas após a missão \"Sayonara Salvatore\". Colete antes se possível!",
       "en": "Hostile zone (Saint Mark's): Leone Mafia wield shotguns after \"Sayonara Salvatore\". Collect early if possible!"
@@ -2297,27 +2297,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": 440.25,
     "worldY": -1391.19,
     "title": {
-      "ptBR": "Rampage #7",
-      "en": "Rampage #7"
-    },
-    "description": {
-      "ptBR": "Pop 17 Yardie heads in 2 minutes using a Sniper Rifle.",
-      "en": "Pop 17 Yardie heads in 2 minutes using a Sniper Rifle."
-    },
-    "trackable": true,
-    "pairId": "rampage_7",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_7_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "staunton",
-    "lat": -38.9222,
-    "lng": 26.4488,
-    "worldX": 204.07,
-    "worldY": -1237.37,
-    "title": {
       "ptBR": "Rampage #7 (Spawn Alternativo)",
       "en": "Rampage #7 (Alternate Trigger)"
     },
@@ -2330,6 +2309,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_7_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "staunton",
+    "lat": -38.9222,
+    "lng": 26.4488,
+    "worldX": 204.07,
+    "worldY": -1237.37,
+    "title": {
+      "ptBR": "Rampage #7",
+      "en": "Rampage #7"
+    },
+    "description": {
+      "ptBR": "Pop 17 Yardie heads in 2 minutes using a Sniper Rifle.",
+      "en": "Pop 17 Yardie heads in 2 minutes using a Sniper Rifle."
+    },
+    "trackable": true,
+    "pairId": "rampage_7",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_8",
     "category": "rampage",
     "group": "collectibles",
@@ -2338,27 +2338,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 23.7278,
     "worldX": -22.68,
     "worldY": -1116.69,
-    "title": {
-      "ptBR": "Rampage #8",
-      "en": "Rampage #8"
-    },
-    "description": {
-      "ptBR": "Burn 25 Yakuza members in 2 minutes using a Flamethrower.",
-      "en": "Burn 25 Yakuza members in 2 minutes using a Flamethrower."
-    },
-    "trackable": true,
-    "pairId": "rampage_8",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_8_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "staunton",
-    "lat": -42.4252,
-    "lng": 23.7353,
-    "worldX": -22.06,
-    "worldY": -1526.88,
     "title": {
       "ptBR": "Rampage #8 (Spawn Alternativo)",
       "en": "Rampage #8 (Alternate Trigger)"
@@ -2372,6 +2351,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_8_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "staunton",
+    "lat": -42.4252,
+    "lng": 23.7353,
+    "worldX": -22.06,
+    "worldY": -1526.88,
+    "title": {
+      "ptBR": "Rampage #8",
+      "en": "Rampage #8"
+    },
+    "description": {
+      "ptBR": "Burn 25 Yakuza members in 2 minutes using a Flamethrower.",
+      "en": "Burn 25 Yakuza members in 2 minutes using a Flamethrower."
+    },
+    "trackable": true,
+    "pairId": "rampage_8",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_9",
     "category": "rampage",
     "group": "collectibles",
@@ -2380,27 +2380,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 25.6103,
     "worldX": 134.19,
     "worldY": -552.75,
-    "title": {
-      "ptBR": "Rampage #9",
-      "en": "Rampage #9"
-    },
-    "description": {
-      "ptBR": "Destroy 8 vehicles in 2 minutes using a Shotgun.",
-      "en": "Destroy 8 vehicles in 2 minutes using a Shotgun."
-    },
-    "trackable": true,
-    "pairId": "rampage_9",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_9_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "staunton",
-    "lat": -34.961,
-    "lng": 24.096,
-    "worldX": 8,
-    "worldY": -910,
     "title": {
       "ptBR": "Rampage #9 (Spawn Alternativo)",
       "en": "Rampage #9 (Alternate Trigger)"
@@ -2414,6 +2393,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_9_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "staunton",
+    "lat": -34.961,
+    "lng": 24.096,
+    "worldX": 8,
+    "worldY": -910,
+    "title": {
+      "ptBR": "Rampage #9",
+      "en": "Rampage #9"
+    },
+    "description": {
+      "ptBR": "Destroy 8 vehicles in 2 minutes using a Shotgun.",
+      "en": "Destroy 8 vehicles in 2 minutes using a Shotgun."
+    },
+    "trackable": true,
+    "pairId": "rampage_9",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_10",
     "category": "rampage",
     "group": "collectibles",
@@ -2422,27 +2422,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 29.211,
     "worldX": 434.25,
     "worldY": -147.75,
-    "title": {
-      "ptBR": "Rampage #10",
-      "en": "Rampage #10"
-    },
-    "description": {
-      "ptBR": "Destroy 15 vehicles in 2 minutes using an M-16.",
-      "en": "Destroy 15 vehicles in 2 minutes using an M-16."
-    },
-    "trackable": true,
-    "pairId": "rampage_10",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_10_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "staunton",
-    "lat": -28.0421,
-    "lng": 26.1728,
-    "worldX": 181.07,
-    "worldY": -338.19,
     "title": {
       "ptBR": "Rampage #10 (Spawn Alternativo)",
       "en": "Rampage #10 (Alternate Trigger)"
@@ -2456,6 +2435,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_10_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "staunton",
+    "lat": -28.0421,
+    "lng": 26.1728,
+    "worldX": 181.07,
+    "worldY": -338.19,
+    "title": {
+      "ptBR": "Rampage #10",
+      "en": "Rampage #10"
+    },
+    "description": {
+      "ptBR": "Destroy 15 vehicles in 2 minutes using an M-16.",
+      "en": "Destroy 15 vehicles in 2 minutes using an M-16."
+    },
+    "trackable": true,
+    "pairId": "rampage_10",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_11",
     "category": "rampage",
     "group": "collectibles",
@@ -2464,27 +2464,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 22.7835,
     "worldX": -101.37,
     "worldY": -1386.75,
-    "title": {
-      "ptBR": "Rampage #11",
-      "en": "Rampage #11"
-    },
-    "description": {
-      "ptBR": "Annihialate 30 Yardies in 2 minutes using a Rocket Launcher.",
-      "en": "Annihialate 30 Yardies in 2 minutes using a Rocket Launcher."
-    },
-    "trackable": true,
-    "pairId": "rampage_11",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_11_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "staunton",
-    "lat": -36.9061,
-    "lng": 23.31,
-    "worldX": -57.5,
-    "worldY": -1070.75,
     "title": {
       "ptBR": "Rampage #11 (Spawn Alternativo)",
       "en": "Rampage #11 (Alternate Trigger)"
@@ -2498,6 +2477,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_11_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "staunton",
+    "lat": -36.9061,
+    "lng": 23.31,
+    "worldX": -57.5,
+    "worldY": -1070.75,
+    "title": {
+      "ptBR": "Rampage #11",
+      "en": "Rampage #11"
+    },
+    "description": {
+      "ptBR": "Annihialate 30 Yardies in 2 minutes using a Rocket Launcher.",
+      "en": "Annihialate 30 Yardies in 2 minutes using a Rocket Launcher."
+    },
+    "trackable": true,
+    "pairId": "rampage_11",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_12",
     "category": "rampage",
     "group": "collectibles",
@@ -2506,27 +2506,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 28.4925,
     "worldX": 374.37,
     "worldY": -609.37,
-    "title": {
-      "ptBR": "Rampage #12",
-      "en": "Rampage #12"
-    },
-    "description": {
-      "ptBR": "Torch 16 Yakuza members in 2 minutes using Molotov Cocktails.",
-      "en": "Torch 16 Yakuza members in 2 minutes using Molotov Cocktails."
-    },
-    "trackable": true,
-    "pairId": "rampage_12",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_12_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "staunton",
-    "lat": -33.574,
-    "lng": 28.7145,
-    "worldX": 392.88,
-    "worldY": -795.37,
     "title": {
       "ptBR": "Rampage #12 (Spawn Alternativo)",
       "en": "Rampage #12 (Alternate Trigger)"
@@ -2540,6 +2519,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_12_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "staunton",
+    "lat": -33.574,
+    "lng": 28.7145,
+    "worldX": 392.88,
+    "worldY": -795.37,
+    "title": {
+      "ptBR": "Rampage #12",
+      "en": "Rampage #12"
+    },
+    "description": {
+      "ptBR": "Torch 16 Yakuza members in 2 minutes using Molotov Cocktails.",
+      "en": "Torch 16 Yakuza members in 2 minutes using Molotov Cocktails."
+    },
+    "trackable": true,
+    "pairId": "rampage_12",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_13",
     "category": "rampage",
     "group": "collectibles",
@@ -2548,27 +2548,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 26.121,
     "worldX": 176.75,
     "worldY": -360.07,
-    "title": {
-      "ptBR": "Rampage #13",
-      "en": "Rampage #13"
-    },
-    "description": {
-      "ptBR": "Explode 25 Yardies in 2 minutes using Grenades.",
-      "en": "Explode 25 Yardies in 2 minutes using Grenades."
-    },
-    "trackable": true,
-    "pairId": "rampage_13",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_13_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "staunton",
-    "lat": -29.4162,
-    "lng": 23.5012,
-    "worldX": -41.57,
-    "worldY": -451.75,
     "title": {
       "ptBR": "Rampage #13 (Spawn Alternativo)",
       "en": "Rampage #13 (Alternate Trigger)"
@@ -2582,6 +2561,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_13_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "staunton",
+    "lat": -29.4162,
+    "lng": 23.5012,
+    "worldX": -41.57,
+    "worldY": -451.75,
+    "title": {
+      "ptBR": "Rampage #13",
+      "en": "Rampage #13"
+    },
+    "description": {
+      "ptBR": "Explode 25 Yardies in 2 minutes using Grenades.",
+      "en": "Explode 25 Yardies in 2 minutes using Grenades."
+    },
+    "trackable": true,
+    "pairId": "rampage_13",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_14",
     "category": "rampage",
     "group": "collectibles",
@@ -2590,31 +2590,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 10.2097,
     "worldX": -1149.19,
     "worldY": 160.5,
-    "title": {
-      "ptBR": "Rampage #14",
-      "en": "Rampage #14"
-    },
-    "description": {
-      "ptBR": "Fry 20 Colombian members in 2 minutes using a Flamethrower.",
-      "en": "Fry 20 Colombian members in 2 minutes using a Flamethrower."
-    },
-    "trackable": true,
-    "pairId": "rampage_14",
-    "isAltSpawn": false,
-    "missableWarning": {
-      "ptBR": "Zona hostil (Cedar Grove): Cartel Colombiano fortemente armado (M16/AK-47). Use carro blindado se disponível.",
-      "en": "Hostile zone (Cedar Grove): Heavily armed Colombian Cartel (M16/AK-47). Bring a sturdy vehicle."
-    }
-  },
-  {
-    "id": "rampage_14_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "shoreside",
-    "lat": -20.5053,
-    "lng": 16.9755,
-    "worldX": -585.38,
-    "worldY": 284.69,
     "title": {
       "ptBR": "Rampage #14 (Spawn Alternativo)",
       "en": "Rampage #14 (Alternate Trigger)"
@@ -2632,6 +2607,31 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     }
   },
   {
+    "id": "rampage_14_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "shoreside",
+    "lat": -20.5053,
+    "lng": 16.9755,
+    "worldX": -585.38,
+    "worldY": 284.69,
+    "title": {
+      "ptBR": "Rampage #14",
+      "en": "Rampage #14"
+    },
+    "description": {
+      "ptBR": "Fry 20 Colombian members in 2 minutes using a Flamethrower.",
+      "en": "Fry 20 Colombian members in 2 minutes using a Flamethrower."
+    },
+    "trackable": true,
+    "pairId": "rampage_14",
+    "isAltSpawn": false,
+    "missableWarning": {
+      "ptBR": "Zona hostil (Cedar Grove): Cartel Colombiano fortemente armado (M16/AK-47). Use carro blindado se disponível.",
+      "en": "Hostile zone (Cedar Grove): Heavily armed Colombian Cartel (M16/AK-47). Bring a sturdy vehicle."
+    }
+  },
+  {
     "id": "rampage_15",
     "category": "rampage",
     "group": "collectibles",
@@ -2640,27 +2640,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 16.4153,
     "worldX": -632.06,
     "worldY": -413.75,
-    "title": {
-      "ptBR": "Rampage #15",
-      "en": "Rampage #15"
-    },
-    "description": {
-      "ptBR": "Splatter 20 Southside Hoods in 2 minutes using a Shotgun.",
-      "en": "Splatter 20 Southside Hoods in 2 minutes using a Shotgun."
-    },
-    "trackable": true,
-    "pairId": "rampage_15",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_15_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "shoreside",
-    "lat": -24.2351,
-    "lng": 17.277,
-    "worldX": -560.25,
-    "worldY": -23.56,
     "title": {
       "ptBR": "Rampage #15 (Spawn Alternativo)",
       "en": "Rampage #15 (Alternate Trigger)"
@@ -2674,6 +2653,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_15_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "shoreside",
+    "lat": -24.2351,
+    "lng": 17.277,
+    "worldX": -560.25,
+    "worldY": -23.56,
+    "title": {
+      "ptBR": "Rampage #15",
+      "en": "Rampage #15"
+    },
+    "description": {
+      "ptBR": "Splatter 20 Southside Hoods in 2 minutes using a Shotgun.",
+      "en": "Splatter 20 Southside Hoods in 2 minutes using a Shotgun."
+    },
+    "trackable": true,
+    "pairId": "rampage_15",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_16",
     "category": "rampage",
     "group": "collectibles",
@@ -2682,27 +2682,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 12.732,
     "worldX": -939,
     "worldY": -303.25,
-    "title": {
-      "ptBR": "Rampage #16",
-      "en": "Rampage #16"
-    },
-    "description": {
-      "ptBR": "Destroy 15 vehicles in 2 minutes using the Rocket Launcher.",
-      "en": "Destroy 15 vehicles in 2 minutes using the Rocket Launcher."
-    },
-    "trackable": true,
-    "pairId": "rampage_16",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_16_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "shoreside",
-    "lat": -25.709,
-    "lng": 13.596,
-    "worldX": -867,
-    "worldY": -145.37,
     "title": {
       "ptBR": "Rampage #16 (Spawn Alternativo)",
       "en": "Rampage #16 (Alternate Trigger)"
@@ -2716,6 +2695,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_16_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "shoreside",
+    "lat": -25.709,
+    "lng": 13.596,
+    "worldX": -867,
+    "worldY": -145.37,
+    "title": {
+      "ptBR": "Rampage #16",
+      "en": "Rampage #16"
+    },
+    "description": {
+      "ptBR": "Destroy 15 vehicles in 2 minutes using the Rocket Launcher.",
+      "en": "Destroy 15 vehicles in 2 minutes using the Rocket Launcher."
+    },
+    "trackable": true,
+    "pairId": "rampage_16",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_17",
     "category": "rampage",
     "group": "collectibles",
@@ -2724,27 +2724,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 9.8175,
     "worldX": -1181.88,
     "worldY": -264.75,
-    "title": {
-      "ptBR": "Rampage #17",
-      "en": "Rampage #17"
-    },
-    "description": {
-      "ptBR": "Splatter 20 Colombian members in 2 minutes using a car.",
-      "en": "Splatter 20 Colombian members in 2 minutes using a car."
-    },
-    "trackable": true,
-    "pairId": "rampage_17",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_17_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "shoreside",
-    "lat": -31.4217,
-    "lng": 15.5295,
-    "worldX": -705.87,
-    "worldY": -617.5,
     "title": {
       "ptBR": "Rampage #17 (Spawn Alternativo)",
       "en": "Rampage #17 (Alternate Trigger)"
@@ -2758,6 +2737,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_17_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "shoreside",
+    "lat": -31.4217,
+    "lng": 15.5295,
+    "worldX": -705.87,
+    "worldY": -617.5,
+    "title": {
+      "ptBR": "Rampage #17",
+      "en": "Rampage #17"
+    },
+    "description": {
+      "ptBR": "Splatter 20 Colombian members in 2 minutes using a car.",
+      "en": "Splatter 20 Colombian members in 2 minutes using a car."
+    },
+    "trackable": true,
+    "pairId": "rampage_17",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_18",
     "category": "rampage",
     "group": "collectibles",
@@ -2767,8 +2767,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": -1080.19,
     "worldY": 208.37,
     "title": {
-      "ptBR": "Rampage #18",
-      "en": "Rampage #18"
+      "ptBR": "Rampage #18 (Spawn Alternativo)",
+      "en": "Rampage #18 (Alternate Trigger)"
     },
     "description": {
       "ptBR": "Destroy 7 vehicles in 2 minutes by Drive-by.",
@@ -2776,7 +2776,7 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     },
     "trackable": true,
     "pairId": "rampage_18",
-    "isAltSpawn": false,
+    "isAltSpawn": true,
     "missableWarning": {
       "ptBR": "Zona hostil (Cedar Grove): Cartel Colombiano fortemente armado (M16/AK-47). Use carro blindado se disponível.",
       "en": "Hostile zone (Cedar Grove): Heavily armed Colombian Cartel (M16/AK-47). Bring a sturdy vehicle."
@@ -2792,8 +2792,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": -987.68,
     "worldY": -206.07,
     "title": {
-      "ptBR": "Rampage #18 (Spawn Alternativo)",
-      "en": "Rampage #18 (Alternate Trigger)"
+      "ptBR": "Rampage #18",
+      "en": "Rampage #18"
     },
     "description": {
       "ptBR": "Destroy 7 vehicles in 2 minutes by Drive-by.",
@@ -2801,7 +2801,7 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     },
     "trackable": true,
     "pairId": "rampage_18",
-    "isAltSpawn": true
+    "isAltSpawn": false
   },
   {
     "id": "rampage_19",
@@ -2812,27 +2812,6 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "lng": 9.9577,
     "worldX": -1170.19,
     "worldY": -42.19,
-    "title": {
-      "ptBR": "Rampage #19",
-      "en": "Rampage #19"
-    },
-    "description": {
-      "ptBR": "Remove 15 Colombian heads in 2 minutes using the Sniper Rifle.",
-      "en": "Remove 15 Colombian heads in 2 minutes using the Sniper Rifle."
-    },
-    "trackable": true,
-    "pairId": "rampage_19",
-    "isAltSpawn": false
-  },
-  {
-    "id": "rampage_19_f",
-    "category": "rampage",
-    "group": "collectibles",
-    "island": "shoreside",
-    "lat": -23.4539,
-    "lng": 9.765,
-    "worldX": -1186.25,
-    "worldY": 41,
     "title": {
       "ptBR": "Rampage #19 (Spawn Alternativo)",
       "en": "Rampage #19 (Alternate Trigger)"
@@ -2846,6 +2825,27 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "isAltSpawn": true
   },
   {
+    "id": "rampage_19_f",
+    "category": "rampage",
+    "group": "collectibles",
+    "island": "shoreside",
+    "lat": -23.4539,
+    "lng": 9.765,
+    "worldX": -1186.25,
+    "worldY": 41,
+    "title": {
+      "ptBR": "Rampage #19",
+      "en": "Rampage #19"
+    },
+    "description": {
+      "ptBR": "Remove 15 Colombian heads in 2 minutes using the Sniper Rifle.",
+      "en": "Remove 15 Colombian heads in 2 minutes using the Sniper Rifle."
+    },
+    "trackable": true,
+    "pairId": "rampage_19",
+    "isAltSpawn": false
+  },
+  {
     "id": "rampage_20",
     "category": "rampage",
     "group": "collectibles",
@@ -2855,8 +2855,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": -798.38,
     "worldY": 126,
     "title": {
-      "ptBR": "Rampage #20",
-      "en": "Rampage #20"
+      "ptBR": "Rampage #20 (Spawn Alternativo)",
+      "en": "Rampage #20 (Alternate Trigger)"
     },
     "description": {
       "ptBR": "Behead 20 Southside Hoods in 2 minutes using an M-16.",
@@ -2864,7 +2864,7 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     },
     "trackable": true,
     "pairId": "rampage_20",
-    "isAltSpawn": false,
+    "isAltSpawn": true,
     "missableWarning": {
       "ptBR": "Zona hostil (Cedar Grove): Cartel Colombiano fortemente armado (M16/AK-47). Use carro blindado se disponível.",
       "en": "Hostile zone (Cedar Grove): Heavily armed Colombian Cartel (M16/AK-47). Bring a sturdy vehicle."
@@ -2880,8 +2880,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     "worldX": -431.57,
     "worldY": 110.88,
     "title": {
-      "ptBR": "Rampage #20 (Spawn Alternativo)",
-      "en": "Rampage #20 (Alternate Trigger)"
+      "ptBR": "Rampage #20",
+      "en": "Rampage #20"
     },
     "description": {
       "ptBR": "Behead 20 Southside Hoods in 2 minutes using an M-16.",
@@ -2889,7 +2889,7 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
     },
     "trackable": true,
     "pairId": "rampage_20",
-    "isAltSpawn": true
+    "isAltSpawn": false
   },
   {
     "id": "unique_stunt_1",
@@ -2905,8 +2905,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #1"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Objetivo: pegue a rampa metálica listrada no canteiro central da Callahan Bridge (sentido Leste) e pouse na grama entre as pistas, alinhado ao próximo salto.",
+      "en": "Objective: hit the striped metal ramp in the Callahan Bridge median (eastbound) and land on the grass between the lanes leading into the next jump."
     },
     "trackable": true
   },
@@ -2924,8 +2924,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #2"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Objetivo: siga para o Leste na grama após o salto anterior, suba o barranco e salte por cima das duas vigas metálicas horizontais até a grama no fim da ponte.",
+      "en": "Objective: continue east on the grass from the previous jump and clear both horizontal steel bridge girders onto the grass at the end of the bridge."
     },
     "trackable": true,
     "missableWarning": {
@@ -2947,8 +2947,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #3"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Objetivo: suba a rampa na calçada ao sul da entrada do metrô (sentido Norte, perto do Luigi's Sex Club 7) e pouse em cima dos trilhos do trem elevado (Portland El).",
+      "en": "Objective: launch northbound off the sidewalk ramp south of the subway entrance (near Luigi's Sex Club 7) and land up on the Portland El tracks."
     },
     "trackable": true
   },
@@ -2966,8 +2966,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #4"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Objetivo: acelere para o Leste pela beira da água no canto sudoeste de Atlantic Quays, use o monte de terra ao sul dos galpões e atravesse a água até o outro lado.",
+      "en": "Objective: drive eastbound along the water's edge off the large dirt pile south of the warehouses and clear the water to the other side."
     },
     "trackable": true
   },
@@ -2985,8 +2985,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #5"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Objetivo: venha do píer sudeste (sentido Oeste), pegue a rampa de madeira encostada no muro baixo e pouse em cima ou ultrapasse o telhado do galpão.",
+      "en": "Objective: launch westbound off the wooden ramp against the low wall from the south-eastern pier and land onto or clear the warehouse roof."
     },
     "trackable": true
   },
@@ -3004,8 +3004,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #6"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Objetivo: siga para o Oeste ao norte da Liberty City Sawmills, pegue a rampa de madeira na grama ao lado dos prédios e salte por cima do prédio até a rua do distrito industrial.",
+      "en": "Objective: hit the wooden ramp on the grass north of Liberty City Sawmills (westbound) and jump over the building onto the street entering Portland Industrial Estate."
     },
     "trackable": true,
     "missableWarning": {
@@ -3027,8 +3027,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #7"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Objetivo: dentro de Portland Harbor (sentido Sul, na frente da proa do navio Les Cargo), use a rampa de madeira para saltar por cima da fileira de carretas estacionadas.",
+      "en": "Objective: inside Portland Harbor (southbound, in front of the Les Cargo bow), launch off the wooden ramp and clear the row of parked semi-trailers."
     },
     "trackable": true
   },
@@ -3046,8 +3046,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #8"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Objetivo: acelere para o Norte na grama à beira do rio (próximo à estação do Portland El), use a estrutura de concreto como rampa e salte por cima da passarela de pedestres até a grama.",
+      "en": "Objective: launch northbound off the concrete utilities ramp on the riverside grass near Portland El station and jump over the pedestrian overbridge back onto the grass."
     },
     "trackable": true
   },
@@ -3065,8 +3065,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #9"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Objetivo: no último andar do estacionamento de vários andares de Newport (lado oeste, sentido Sul), pegue a rampa de concreto no canto e salte sobre o pátio até a esquina da rua lá embaixo.",
+      "en": "Objective: from the top level of the Newport Multistory Car Park (west corner, southbound), launch off the concrete ramp over the courtyard down to the street corner."
     },
     "trackable": true
   },
@@ -3084,8 +3084,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #10"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Objetivo: na doca leste ao norte da Callahan Bridge (sentido Sul, entre containers e carretas), use o monte de terra ao lado do pilar e atravesse a água até a doca sul, passando sob a ponte.",
+      "en": "Objective: launch southbound off the dirt pile on the eastern dockside north of Callahan Bridge and clear the water to the south dock under the bridge."
     },
     "trackable": true
   },
@@ -3103,8 +3103,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #11"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Objetivo: suba no canteiro central elevado da via expressa sentido Sudoeste, passe pela rampa entre os outdoors no fim do trecho gramado e pouse diretamente na Callahan Bridge.",
+      "en": "Objective: drive southwest along the raised expressway median, launch through the chute between the billboards, and land onto Callahan Bridge."
     },
     "trackable": true
   },
@@ -3122,8 +3122,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #12"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Objetivo: sentido Oeste, atravesse a vitrine leste da lan house TW@, suba a escadaria central dentro do prédio, quebre a vitrine oeste e salte sobre a rua até o pátio do prédio em frente.",
+      "en": "Objective: smash westbound through the east glass windows of TW@, launch up the central stairway through the west window, and clear the street into the opposite courtyard."
     },
     "trackable": true
   },
@@ -3141,8 +3141,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #13"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Objetivo: no lado oeste do terminal (sentido Oeste), use a escada de embarque estacionada ao lado do avião Airtrain como rampa e salte por cima do avião até o pátio do outro lado.",
+      "en": "Objective: launch westbound up the aircraft boarding stairs beside the Airtrain and jump over the plane to the tarmac on the other side."
     },
     "trackable": true
   },
@@ -3160,8 +3160,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #14"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Objetivo: logo a oeste da aterrissagem do salto do avião (sentido Norte), use a rampa de concreto listrada de amarelo e branco mais a leste para saltar por cima do hangar até a pista.",
+      "en": "Objective: just west of the Airtrain jump landing (northbound), launch off the easternmost yellow-and-white striped concrete slope over the hangar onto the tarmac."
     },
     "trackable": true
   },
@@ -3179,8 +3179,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #15"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Objetivo: na ponta oeste da pista de táxi (sentido Leste), pegue a rampa de concreto listrada mais ao sul e salte por cima do hangar até a pista, alinhando para o próximo salto.",
+      "en": "Objective: at the west end of the taxiway (eastbound), hit the southernmost yellow-and-white concrete slope and jump over the hangar onto the tarmac toward the next jump."
     },
     "trackable": true
   },
@@ -3198,8 +3198,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #16"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Objetivo: continue para o Leste após o salto do hangar anterior até o meio da pista de táxi, pegue a rampa listrada mais ao sul e salte por cima do segundo hangar até a pista.",
+      "en": "Objective: continue eastbound from the previous hangar jump to the mid-taxiway, launch off the southernmost striped concrete slope, and clear the second hangar onto the tarmac."
     },
     "trackable": true
   },
@@ -3217,8 +3217,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #17"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Objetivo: acelere para o Norte pela estrada de terra até a ponte quebrada (a rampa torta gira o carro no ar) e atravesse a água até a área gramada e a rua do outro lado.",
+      "en": "Objective: race northbound up the dirt road off the twisted broken bridge ramp and clear the water onto the grass and street (watch the mid-air twist)."
     },
     "trackable": true
   },
@@ -3236,8 +3236,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #18"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Objetivo: dentro do pátio da garagem Import/Export de Pike Creek (sentido Leste), pegue a rampa de madeira encostada no muro oeste e pouse na área atrás dos galpões da Fudge Packing Corp.",
+      "en": "Objective: inside the Pike Creek Import/Export garage yard (eastbound), launch off the wooden ramp against the west perimeter wall down behind the Fudge Packing Corp buildings."
     },
     "trackable": true
   },
@@ -3255,8 +3255,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #19"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Objetivo: no canto sudoeste do pátio da garagem Import/Export de Pike Creek (sentido Sul), pegue a rampa de madeira encostada no muro e pouse em cima do telhado da delegacia (LCPD Compound).",
+      "en": "Objective: from the southwest corner of the Pike Creek Import/Export yard (southbound), launch off the wooden ramp onto the Pike Creek LCPD Compound roof."
     },
     "trackable": true
   },
@@ -3274,8 +3274,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Unique Stunt Jump #20"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Objetivo: siga para o Oeste em direção à Represa Cochrane, vá reto na curva fechada usando o penhasco gramado como rampa e salte por cima da água até o parque lá embaixo.",
+      "en": "Objective: head westbound toward Cochrane Dam, go straight at the hairpin off the grassy cliff ramp, and jump over the water to the park below."
     },
     "trackable": true,
     "missableWarning": {

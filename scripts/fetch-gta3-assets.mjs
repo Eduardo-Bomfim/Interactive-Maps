@@ -226,6 +226,89 @@ const SAFEHOUSE_NAMES = {
   safehouse_3: { ptBR: 'Esconderijo — Wichita Gardens (Shoreside)', en: 'Safehouse — Wichita Gardens (Shoreside)' },
 };
 
+const STUNT_OBJECTIVES = {
+  unique_stunt_1: {
+    ptBR: 'Objetivo: pegue a rampa metálica listrada no canteiro central da Callahan Bridge (sentido Leste) e pouse na grama entre as pistas, alinhado ao próximo salto.',
+    en: 'Objective: hit the striped metal ramp in the Callahan Bridge median (eastbound) and land on the grass between the lanes leading into the next jump.',
+  },
+  unique_stunt_2: {
+    ptBR: 'Objetivo: siga para o Leste na grama após o salto anterior, suba o barranco e salte por cima das duas vigas metálicas horizontais até a grama no fim da ponte.',
+    en: 'Objective: continue east on the grass from the previous jump and clear both horizontal steel bridge girders onto the grass at the end of the bridge.',
+  },
+  unique_stunt_3: {
+    ptBR: 'Objetivo: suba a rampa na calçada ao sul da entrada do metrô (sentido Norte, perto do Luigi\'s Sex Club 7) e pouse em cima dos trilhos do trem elevado (Portland El).',
+    en: 'Objective: launch northbound off the sidewalk ramp south of the subway entrance (near Luigi\'s Sex Club 7) and land up on the Portland El tracks.',
+  },
+  unique_stunt_4: {
+    ptBR: 'Objetivo: acelere para o Leste pela beira da água no canto sudoeste de Atlantic Quays, use o monte de terra ao sul dos galpões e atravesse a água até o outro lado.',
+    en: 'Objective: drive eastbound along the water\'s edge off the large dirt pile south of the warehouses and clear the water to the other side.',
+  },
+  unique_stunt_5: {
+    ptBR: 'Objetivo: venha do píer sudeste (sentido Oeste), pegue a rampa de madeira encostada no muro baixo e pouse em cima ou ultrapasse o telhado do galpão.',
+    en: 'Objective: launch westbound off the wooden ramp against the low wall from the south-eastern pier and land onto or clear the warehouse roof.',
+  },
+  unique_stunt_6: {
+    ptBR: 'Objetivo: siga para o Oeste ao norte da Liberty City Sawmills, pegue a rampa de madeira na grama ao lado dos prédios e salte por cima do prédio até a rua do distrito industrial.',
+    en: 'Objective: hit the wooden ramp on the grass north of Liberty City Sawmills (westbound) and jump over the building onto the street entering Portland Industrial Estate.',
+  },
+  unique_stunt_7: {
+    ptBR: 'Objetivo: dentro de Portland Harbor (sentido Sul, na frente da proa do navio Les Cargo), use a rampa de madeira para saltar por cima da fileira de carretas estacionadas.',
+    en: 'Objective: inside Portland Harbor (southbound, in front of the Les Cargo bow), launch off the wooden ramp and clear the row of parked semi-trailers.',
+  },
+  unique_stunt_8: {
+    ptBR: 'Objetivo: acelere para o Norte na grama à beira do rio (próximo à estação do Portland El), use a estrutura de concreto como rampa e salte por cima da passarela de pedestres até a grama.',
+    en: 'Objective: launch northbound off the concrete utilities ramp on the riverside grass near Portland El station and jump over the pedestrian overbridge back onto the grass.',
+  },
+  unique_stunt_9: {
+    ptBR: 'Objetivo: no último andar do estacionamento de vários andares de Newport (lado oeste, sentido Sul), pegue a rampa de concreto no canto e salte sobre o pátio até a esquina da rua lá embaixo.',
+    en: 'Objective: from the top level of the Newport Multistory Car Park (west corner, southbound), launch off the concrete ramp over the courtyard down to the street corner.',
+  },
+  unique_stunt_10: {
+    ptBR: 'Objetivo: na doca leste ao norte da Callahan Bridge (sentido Sul, entre containers e carretas), use o monte de terra ao lado do pilar e atravesse a água até a doca sul, passando sob a ponte.',
+    en: 'Objective: launch southbound off the dirt pile on the eastern dockside north of Callahan Bridge and clear the water to the south dock under the bridge.',
+  },
+  unique_stunt_11: {
+    ptBR: 'Objetivo: suba no canteiro central elevado da via expressa sentido Sudoeste, passe pela rampa entre os outdoors no fim do trecho gramado e pouse diretamente na Callahan Bridge.',
+    en: 'Objective: drive southwest along the raised expressway median, launch through the chute between the billboards, and land onto Callahan Bridge.',
+  },
+  unique_stunt_12: {
+    ptBR: 'Objetivo: sentido Oeste, atravesse a vitrine leste da lan house TW@, suba a escadaria central dentro do prédio, quebre a vitrine oeste e salte sobre a rua até o pátio do prédio em frente.',
+    en: 'Objective: smash westbound through the east glass windows of TW@, launch up the central stairway through the west window, and clear the street into the opposite courtyard.',
+  },
+  unique_stunt_13: {
+    ptBR: 'Objetivo: no lado oeste do terminal (sentido Oeste), use a escada de embarque estacionada ao lado do avião Airtrain como rampa e salte por cima do avião até o pátio do outro lado.',
+    en: 'Objective: launch westbound up the aircraft boarding stairs beside the Airtrain and jump over the plane to the tarmac on the other side.',
+  },
+  unique_stunt_14: {
+    ptBR: 'Objetivo: logo a oeste da aterrissagem do salto do avião (sentido Norte), use a rampa de concreto listrada de amarelo e branco mais a leste para saltar por cima do hangar até a pista.',
+    en: 'Objective: just west of the Airtrain jump landing (northbound), launch off the easternmost yellow-and-white striped concrete slope over the hangar onto the tarmac.',
+  },
+  unique_stunt_15: {
+    ptBR: 'Objetivo: na ponta oeste da pista de táxi (sentido Leste), pegue a rampa de concreto listrada mais ao sul e salte por cima do hangar até a pista, alinhando para o próximo salto.',
+    en: 'Objective: at the west end of the taxiway (eastbound), hit the southernmost yellow-and-white concrete slope and jump over the hangar onto the tarmac toward the next jump.',
+  },
+  unique_stunt_16: {
+    ptBR: 'Objetivo: continue para o Leste após o salto do hangar anterior até o meio da pista de táxi, pegue a rampa listrada mais ao sul e salte por cima do segundo hangar até a pista.',
+    en: 'Objective: continue eastbound from the previous hangar jump to the mid-taxiway, launch off the southernmost striped concrete slope, and clear the second hangar onto the tarmac.',
+  },
+  unique_stunt_17: {
+    ptBR: 'Objetivo: acelere para o Norte pela estrada de terra até a ponte quebrada (a rampa torta gira o carro no ar) e atravesse a água até a área gramada e a rua do outro lado.',
+    en: 'Objective: race northbound up the dirt road off the twisted broken bridge ramp and clear the water onto the grass and street (watch the mid-air twist).',
+  },
+  unique_stunt_18: {
+    ptBR: 'Objetivo: dentro do pátio da garagem Import/Export de Pike Creek (sentido Leste), pegue a rampa de madeira encostada no muro oeste e pouse na área atrás dos galpões da Fudge Packing Corp.',
+    en: 'Objective: inside the Pike Creek Import/Export garage yard (eastbound), launch off the wooden ramp against the west perimeter wall down behind the Fudge Packing Corp buildings.',
+  },
+  unique_stunt_19: {
+    ptBR: 'Objetivo: no canto sudoeste do pátio da garagem Import/Export de Pike Creek (sentido Sul), pegue a rampa de madeira encostada no muro e pouse em cima do telhado da delegacia (LCPD Compound).',
+    en: 'Objective: from the southwest corner of the Pike Creek Import/Export yard (southbound), launch off the wooden ramp onto the Pike Creek LCPD Compound roof.',
+  },
+  unique_stunt_20: {
+    ptBR: 'Objetivo: siga para o Oeste em direção à Represa Cochrane, vá reto na curva fechada usando o penhasco gramado como rampa e salte por cima da água até o parque lá embaixo.',
+    en: 'Objective: head westbound toward Cochrane Dam, go straight at the hairpin off the grassy cliff ramp, and jump over the water to the park below.',
+  },
+};
+
 function cleanDesc(raw) {
   if (!raw || typeof raw !== 'string') return '';
   return raw.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
@@ -296,7 +379,9 @@ async function downloadAndNormalizeData() {
     const key = group.key;
     group.locations.forEach((loc, idx) => {
       const id = loc.key || `${key}_${idx + 1}`;
-      const isAltRampage = key === 'rampage' && id.endsWith('_f');
+      // In jeanropke/GTA3Map, `_f` denotes the FIRST (primary) rampage trigger;
+      // the entry without `_f` is the alternate (second) spawn after failing.
+      const isAltRampage = key === 'rampage' && !id.endsWith('_f');
       const pairBaseId = key === 'rampage' ? id.replace(/_f$/, '') : undefined;
       const numMatch = (pairBaseId || id).match(/(\d+)$/);
       const num = numMatch ? Number(numMatch[1]) : idx + 1;
@@ -325,6 +410,8 @@ async function downloadAndNormalizeData() {
 
       const missableWarning = getMissableWarning(world.x, world.y, key);
 
+      const stuntObj = key === 'unique_stunt' ? STUNT_OBJECTIVES[id] : undefined;
+
       const marker = {
         id,
         category: key === 'challanges' ? 'challenges' : key,
@@ -339,7 +426,7 @@ async function downloadAndNormalizeData() {
         worldX: world.x,
         worldY: world.y,
         title: { ptBR: titlePt, en: titleEn },
-        description: {
+        description: stuntObj ?? {
           ptBR: descEn || `Localização em ${island === 'portland' ? 'Portland' : island === 'staunton' ? 'Staunton Island' : 'Shoreside Vale'}.`,
           en: descEn || `Located in ${island === 'portland' ? 'Portland' : island === 'staunton' ? 'Staunton Island' : 'Shoreside Vale'}.`,
         },

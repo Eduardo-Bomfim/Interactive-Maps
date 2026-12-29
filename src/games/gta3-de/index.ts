@@ -8,17 +8,42 @@ import { gta3MapToWorld, gta3WorldToMap } from '@/games/gta3-de/coordinates';
 import { GTA3_COLLECTIBLE_GUIDES } from '@/games/gta3-de/data/collectible-guides';
 import { GTA3_GARAGES } from '@/games/gta3-de/data/garages';
 import { GTA3_MARKERS } from '@/games/gta3-de/data/generated-markers';
+import { GTA3_WORLD_LOCATIONS } from '@/games/gta3-de/data/world-locations';
 
-const ENRICHED_GTA3_MARKERS = GTA3_MARKERS.map((marker) => {
-  const guide = GTA3_COLLECTIBLE_GUIDES[marker.id];
-  if (!guide) return marker;
-  return {
-    ...marker,
-    locationHint: guide.hint,
-    wikiUrl: guide.wikiUrl,
-    ...(guide.imageUrl ? { imageUrl: guide.imageUrl } : {}),
-  };
-});
+const BOMB_SHOP_DESCRIPTIONS: Readonly<Record<string, { ptBR: string; en: string }>> = {
+  bomb_shop_1: {
+    ptBR: 'Oficina 8-Ball (Harwood): instala Bomba de Ignição ($1.000) — detona quando alguém liga o motor do veículo.',
+    en: '8-Ball Autos (Harwood): installs Ignition Bomb ($1,000) — detonates when someone starts the engine.',
+  },
+  bomb_shop_2: {
+    ptBR: 'Oficina 8-Ball (Newport): instala Bomba Temporizada ($1.000) — detona 10 segundos após ser armada.',
+    en: '8-Ball Autos (Newport): installs Timed Bomb ($1,000) — detonates 10 seconds after arming.',
+  },
+  bomb_shop_3: {
+    ptBR: 'Oficina 8-Ball (Pike Creek): instala Bomba de Controle Remoto ($1.000) — acione à distância com o detonador.',
+    en: '8-Ball Autos (Pike Creek): installs Remote Detonation Bomb ($1,000) — trigger manually with the detonator.',
+  },
+};
+
+const ENRICHED_GTA3_MARKERS = [
+  ...GTA3_MARKERS.map((marker) => {
+    const guide = GTA3_COLLECTIBLE_GUIDES[marker.id];
+    const bombDesc = BOMB_SHOP_DESCRIPTIONS[marker.id];
+    if (!guide && !bombDesc) return marker;
+    return {
+      ...marker,
+      ...(bombDesc ? { description: bombDesc } : {}),
+      ...(guide
+        ? {
+            locationHint: guide.hint,
+            wikiUrl: guide.wikiUrl,
+            ...(guide.imageUrl ? { imageUrl: guide.imageUrl } : {}),
+          }
+        : {}),
+    };
+  }),
+  ...GTA3_WORLD_LOCATIONS,
+];
 
 export const GTA3_LAYERS: readonly MapLayerConfig[] = [
   {
@@ -103,6 +128,69 @@ export const GTA3_CATEGORIES: readonly MarkerCategoryDefinition[] = [
     countsTowardCompletion: true,
   },
   {
+    id: 'main_missions',
+    group: 'challenges',
+    color: '#FACC15',
+    icon: 'flag',
+    label: { ptBR: 'Missões Principais', en: 'Main Missions' },
+    defaultVisible: true,
+    countsTowardCompletion: false,
+  },
+  {
+    id: 'phone_missions',
+    group: 'challenges',
+    color: '#22D3EE',
+    icon: 'phone',
+    label: { ptBR: 'Missões de Telefone', en: 'Phone Missions' },
+    defaultVisible: true,
+    countsTowardCompletion: false,
+  },
+  {
+    id: 'districts',
+    group: 'world',
+    color: '#CBD5E1',
+    icon: 'map',
+    label: { ptBR: 'Distritos', en: 'Districts' },
+    defaultVisible: true,
+    countsTowardCompletion: false,
+  },
+  {
+    id: 'subway',
+    group: 'world',
+    color: '#38BDF8',
+    icon: 'train',
+    label: { ptBR: 'Entradas do Metrô & Trem', en: 'Subway & El Entrances' },
+    defaultVisible: true,
+    countsTowardCompletion: false,
+  },
+  {
+    id: 'police_stations',
+    group: 'world',
+    color: '#3B82F6',
+    icon: 'shield-alert',
+    label: { ptBR: 'Delegacias (LCPD)', en: 'Police Stations (LCPD)' },
+    defaultVisible: true,
+    countsTowardCompletion: false,
+  },
+  {
+    id: 'hospitals',
+    group: 'world',
+    color: '#F43F5E',
+    icon: 'cross',
+    label: { ptBR: 'Hospitais', en: 'Hospitals' },
+    defaultVisible: true,
+    countsTowardCompletion: false,
+  },
+  {
+    id: 'fire_stations',
+    group: 'world',
+    color: '#F97316',
+    icon: 'flame',
+    label: { ptBR: 'Corpo de Bombeiros', en: 'Fire Stations' },
+    defaultVisible: true,
+    countsTowardCompletion: false,
+  },
+  {
     id: 'garages',
     group: 'services',
     color: '#10B981',
@@ -170,8 +258,8 @@ export const GTA3_CATEGORIES: readonly MarkerCategoryDefinition[] = [
     group: 'services',
     color: '#F97316',
     icon: 'crosshair',
-    label: { ptBR: 'Ammu-Nation', en: 'Ammu-Nation' },
-    defaultVisible: false,
+    label: { ptBR: 'Ammu-Nation & Armas', en: 'Ammu-Nation & Surplus' },
+    defaultVisible: true,
     countsTowardCompletion: false,
   },
   {
@@ -180,7 +268,7 @@ export const GTA3_CATEGORIES: readonly MarkerCategoryDefinition[] = [
     color: '#94A3B8',
     icon: 'bomb',
     label: { ptBR: 'Oficinas de Bombas', en: 'Bomb Shops' },
-    defaultVisible: false,
+    defaultVisible: true,
     countsTowardCompletion: false,
   },
   {

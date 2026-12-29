@@ -9,7 +9,7 @@ import {
   selectActiveProfile,
   useMapStore,
 } from '@/store/useMapStore';
-import { CUSTOM_PIN_COLORS, getMarkerPinHtml } from './marker-icons';
+import { CUSTOM_PIN_COLORS, getDistrictLabelHtml, getMarkerPinHtml } from './marker-icons';
 import type { OptimizedRoute } from './route-optimizer';
 
 export interface MapCanvasController {
@@ -524,25 +524,40 @@ export function LeafletMapCanvas({
       const iconName = cat?.icon ?? 'pin';
       const isCollected = collectedSet.has(marker.id);
 
-      const icon = L.divIcon({
-        className: 'atlas-marker-icon',
-        html: getMarkerPinHtml({
-          iconName,
-          color,
-          collected: isCollected,
-          isAltSpawn: marker.isAltSpawn,
-          hasWarning: Boolean(marker.missableWarning),
-        }),
-        iconSize: marker.isAltSpawn ? [26, 26] : [30, 30],
-        iconAnchor: marker.isAltSpawn ? [13, 13] : [15, 15],
-        popupAnchor: [0, -14],
-      });
+      const isDistrict = marker.category === 'districts';
+      const icon = isDistrict
+        ? L.divIcon({
+            className: 'atlas-district-icon',
+            html: getDistrictLabelHtml(locale === 'pt-BR' ? marker.title.ptBR : marker.title.en),
+            iconSize: [0, 0],
+            iconAnchor: [0, 0],
+            popupAnchor: [0, -10],
+          })
+        : L.divIcon({
+            className: 'atlas-marker-icon',
+            html: getMarkerPinHtml({
+              iconName,
+              color,
+              collected: isCollected,
+              isAltSpawn: marker.isAltSpawn,
+              hasWarning: Boolean(marker.missableWarning),
+            }),
+            iconSize: marker.isAltSpawn ? [26, 26] : [30, 30],
+            iconAnchor: marker.isAltSpawn ? [13, 13] : [15, 15],
+            popupAnchor: [0, -14],
+          });
 
       const leafletMarker = L.marker([marker.lat, marker.lng], {
         icon,
         keyboard: true,
         title: locale === 'pt-BR' ? marker.title.ptBR : marker.title.en,
-        zIndexOffset: isCollected ? -100 : marker.category === 'garages' ? 200 : 50,
+        zIndexOffset: isDistrict
+          ? -200
+          : isCollected
+            ? -100
+            : marker.category === 'garages'
+              ? 200
+              : 50,
       });
 
       const islandLabel =

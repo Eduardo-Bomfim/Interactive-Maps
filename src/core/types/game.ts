@@ -7,7 +7,13 @@ export interface LocalizedText {
 
 export type IslandId = 'portland' | 'staunton' | 'shoreside';
 
-export type MarkerGroupId = 'collectibles' | 'challenges' | 'pickups' | 'services' | 'custom';
+export type MarkerGroupId =
+  | 'collectibles'
+  | 'challenges'
+  | 'world'
+  | 'services'
+  | 'pickups'
+  | 'custom';
 
 export interface MarkerDefinition {
   readonly id: string;

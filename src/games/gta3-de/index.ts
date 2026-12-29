@@ -5,8 +5,20 @@ import type {
   RegionDefinition,
 } from '@/core/types/game';
 import { gta3MapToWorld, gta3WorldToMap } from '@/games/gta3-de/coordinates';
+import { GTA3_COLLECTIBLE_GUIDES } from '@/games/gta3-de/data/collectible-guides';
 import { GTA3_GARAGES } from '@/games/gta3-de/data/garages';
 import { GTA3_MARKERS } from '@/games/gta3-de/data/generated-markers';
+
+const ENRICHED_GTA3_MARKERS = GTA3_MARKERS.map((marker) => {
+  const guide = GTA3_COLLECTIBLE_GUIDES[marker.id];
+  if (!guide) return marker;
+  return {
+    ...marker,
+    locationHint: guide.hint,
+    wikiUrl: guide.wikiUrl,
+    ...(guide.imageUrl ? { imageUrl: guide.imageUrl } : {}),
+  };
+});
 
 export const GTA3_LAYERS: readonly MapLayerConfig[] = [
   {
@@ -207,7 +219,7 @@ export const gta3DeGame: GameDefinition = {
   layers: GTA3_LAYERS,
   regions: GTA3_REGIONS,
   categories: GTA3_CATEGORIES,
-  markers: GTA3_MARKERS,
+  markers: ENRICHED_GTA3_MARKERS,
   garages: GTA3_GARAGES,
   saveHints: {
     acceptedExtensions: ['.sav', '.b'],

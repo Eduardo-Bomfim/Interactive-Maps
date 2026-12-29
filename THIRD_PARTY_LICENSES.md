@@ -8,6 +8,12 @@ AtlasGG is built on top of open-source software and public-domain community data
 - **License:** The Unlicense (Public Domain)
 - **Usage:** Self-hosted raster map tiles (`game` radar and `colorful` tactical layers, zooms 3–6) in `public/tiles/gta3/`, plus base coordinate datasets (`collectables.json`, `locations.json`, `en.json`) normalized and enriched into `src/games/gta3-de/data/`.
 
+## Collectible Location Guides (GTA III)
+
+- **Source:** [GTA Wiki (Fandom)](https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations)
+- **License:** Creative Commons Attribution-ShareAlike 3.0 (CC-BY-SA 3.0)
+- **Usage:** Public MediaWiki API metadata (`locationHint` landmarks, targets, directions, and direct links to the official wiki reference screenshot pages) for all 160 collectibles (100 Hidden Packages, 40 Rampage triggers, 20 Unique Stunt Jumps). No Cloudflare-gated images are hotlinked or scraped; optional user-supplied local images are supported under `public/screenshots/gta3/`.
+
 ## GTA III Save File Structure Reference
 
 - **Source:** [whampson/gta-save-data](https://github.com/whampson/gta-save-data)

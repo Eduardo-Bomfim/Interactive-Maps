@@ -17,8 +17,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #1"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Trenton Sawmill (rooftop)",
+      "en": "Trenton Sawmill (rooftop)"
     },
     "trackable": true,
     "missableWarning": {
@@ -40,8 +40,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #2"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "chinatown (rooftop)",
+      "en": "chinatown (rooftop)"
     },
     "trackable": true,
     "missableWarning": {
@@ -63,8 +63,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #3"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Supasave (rooftop)",
+      "en": "Supasave (rooftop)"
     },
     "trackable": true
   },
@@ -82,8 +82,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #4"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "power plant",
+      "en": "power plant"
     },
     "trackable": true,
     "missableWarning": {
@@ -105,8 +105,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #5"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "chinatown (alleyway)",
+      "en": "chinatown (alleyway)"
     },
     "trackable": true,
     "missableWarning": {
@@ -128,8 +128,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #6"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "chinatown (market)",
+      "en": "chinatown (market)"
     },
     "trackable": true,
     "missableWarning": {
@@ -151,8 +151,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #7"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Redlight (Luigi's)",
+      "en": "Redlight (Luigi's)"
     },
     "trackable": true
   },
@@ -170,8 +170,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #8"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Redlight (rooftop)",
+      "en": "Redlight (rooftop)"
     },
     "trackable": true
   },
@@ -189,8 +189,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #9"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Redlight (rooftop opposite Luigis)",
+      "en": "Redlight (rooftop opposite Luigis)"
     },
     "trackable": true
   },
@@ -208,8 +208,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #10"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Towers",
+      "en": "Towers"
     },
     "trackable": true
   },
@@ -227,8 +227,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #11"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "beach",
+      "en": "beach"
     },
     "trackable": true,
     "missableWarning": {
@@ -250,8 +250,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #12"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Easy Credit Autos",
+      "en": "Easy Credit Autos"
     },
     "trackable": true,
     "missableWarning": {
@@ -273,8 +273,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #13"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Harwood",
+      "en": "Harwood"
     },
     "trackable": true
   },
@@ -292,8 +292,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #14"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "petrol station",
+      "en": "petrol station"
     },
     "trackable": true,
     "missableWarning": {
@@ -315,8 +315,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #15"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Back of building behind petrol station",
+      "en": "Back of building behind petrol station"
     },
     "trackable": true,
     "missableWarning": {
@@ -338,8 +338,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #16"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "little Italy (park)",
+      "en": "little Italy (park)"
     },
     "trackable": true,
     "missableWarning": {
@@ -361,8 +361,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #17"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Towers (Between trees)",
+      "en": "Towers (Between trees)"
     },
     "trackable": true,
     "missableWarning": {
@@ -384,8 +384,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #18"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "little Italy (building site)",
+      "en": "little Italy (building site)"
     },
     "trackable": true,
     "missableWarning": {
@@ -407,8 +407,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #19"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Redlight In building (smash glass)",
+      "en": "Redlight In building (smash glass)"
     },
     "trackable": true,
     "missableWarning": {
@@ -430,8 +430,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #20"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Liberty Pharmaceuticals (roof)",
+      "en": "Liberty Pharmaceuticals (roof)"
     },
     "trackable": true
   },
@@ -449,8 +449,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #21"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "docks 9 (pier)",
+      "en": "docks 9 (pier)"
     },
     "trackable": true
   },
@@ -468,8 +468,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #22"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Radio station (Rooftop)",
+      "en": "Radio station (Rooftop)"
     },
     "trackable": true
   },
@@ -487,8 +487,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #23"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Frankies mansion",
+      "en": "Frankies mansion"
     },
     "trackable": true,
     "missableWarning": {
@@ -510,8 +510,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #24"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "chinatown (near the bridge behind some buildings)",
+      "en": "chinatown (near the bridge behind some buildings)"
     },
     "trackable": true,
     "missableWarning": {
@@ -533,8 +533,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #25"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "dogfood factory",
+      "en": "dogfood factory"
     },
     "trackable": true
   },
@@ -552,8 +552,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #26"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Towers (in bushes)",
+      "en": "Towers (in bushes)"
     },
     "trackable": true
   },
@@ -571,8 +571,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #27"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "fishfactory",
+      "en": "fishfactory"
     },
     "trackable": true
   },
@@ -590,8 +590,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #28"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Trenton (in front of Joeys)",
+      "en": "Trenton (in front of Joeys)"
     },
     "trackable": true
   },
@@ -609,8 +609,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #29"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Docks (rooftop)",
+      "en": "Docks (rooftop)"
     },
     "trackable": true
   },
@@ -628,8 +628,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #30"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "tramp tunnel",
+      "en": "tramp tunnel"
     },
     "trackable": true,
     "missableWarning": {
@@ -651,8 +651,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #31"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Subway Industrial side",
+      "en": "Subway Industrial side"
     },
     "trackable": true
   },
@@ -670,8 +670,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #32"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Little Italy (back alley)",
+      "en": "Little Italy (back alley)"
     },
     "trackable": true,
     "missableWarning": {
@@ -693,8 +693,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #33"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Island south ofindustrial",
+      "en": "Island south ofindustrial"
     },
     "trackable": true
   },
@@ -712,8 +712,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #34"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Top of Uncle BJs deli & groceries under suburban bridge",
+      "en": "Top of Uncle BJs deli & groceries under suburban bridge"
     },
     "trackable": true
   },
@@ -731,8 +731,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #35"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Building site (small building)",
+      "en": "Building site (small building)"
     },
     "trackable": true
   },
@@ -750,8 +750,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #36"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Torrington (AMco Roof top)",
+      "en": "Torrington (AMco Roof top)"
     },
     "trackable": true
   },
@@ -769,8 +769,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #37"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Garage at save the OOG bit",
+      "en": "Garage at save the OOG bit"
     },
     "trackable": true
   },
@@ -788,8 +788,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #38"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Far North of map (Phils bit)",
+      "en": "Far North of map (Phils bit)"
     },
     "trackable": true
   },
@@ -807,8 +807,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #39"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Behind Stadium",
+      "en": "Behind Stadium"
     },
     "trackable": true
   },
@@ -826,8 +826,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #40"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Under bridge (In park)",
+      "en": "Under bridge (In park)"
     },
     "trackable": true
   },
@@ -845,8 +845,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #41"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Behind Church",
+      "en": "Behind Church"
     },
     "trackable": true
   },
@@ -864,8 +864,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #42"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Doorway Bedford point (South west)",
+      "en": "Doorway Bedford point (South west)"
     },
     "trackable": true
   },
@@ -883,8 +883,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #43"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Underground carpark Bedford point (South west)",
+      "en": "Underground carpark Bedford point (South west)"
     },
     "trackable": true
   },
@@ -902,8 +902,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #44"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Alley way (South central)",
+      "en": "Alley way (South central)"
     },
     "trackable": true
   },
@@ -921,8 +921,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #45"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Underground carpark Torrington (South east)",
+      "en": "Underground carpark Torrington (South east)"
     },
     "trackable": true
   },
@@ -940,8 +940,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #46"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Behind star statue logo (South east)",
+      "en": "Behind star statue logo (South east)"
     },
     "trackable": true
   },
@@ -959,8 +959,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #47"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Top of Kenji's casino (heli Pad)",
+      "en": "Top of Kenji's casino (heli Pad)"
     },
     "trackable": true
   },
@@ -978,8 +978,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #48"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Behind Police station",
+      "en": "Behind Police station"
     },
     "trackable": true
   },
@@ -997,8 +997,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #49"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Multi story carpark (1st floor)",
+      "en": "Multi story carpark (1st floor)"
     },
     "trackable": true
   },
@@ -1016,8 +1016,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #50"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Garage next to multi story carpark",
+      "en": "Garage next to multi story carpark"
     },
     "trackable": true
   },
@@ -1035,8 +1035,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #51"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Jetty (North of industrial bridge)",
+      "en": "Jetty (North of industrial bridge)"
     },
     "trackable": true
   },
@@ -1054,8 +1054,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #52"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Jetty (South of industrial bridge)",
+      "en": "Jetty (South of industrial bridge)"
     },
     "trackable": true
   },
@@ -1073,8 +1073,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #53"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Upstairs in smashable glass building (Bedford point central)",
+      "en": "Upstairs in smashable glass building (Bedford point central)"
     },
     "trackable": true
   },
@@ -1092,8 +1092,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #54"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "L shaped alley way (Central near industrial bridge)",
+      "en": "L shaped alley way (Central near industrial bridge)"
     },
     "trackable": true
   },
@@ -1111,8 +1111,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #55"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Basketball court",
+      "en": "Basketball court"
     },
     "trackable": true
   },
@@ -1130,8 +1130,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #56"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Behind building in Project like area (South)",
+      "en": "Behind building in Project like area (South)"
     },
     "trackable": true
   },
@@ -1149,8 +1149,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #57"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "on top of small bridge (north east)",
+      "en": "on top of small bridge (north east)"
     },
     "trackable": true
   },
@@ -1168,8 +1168,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #58"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "on roof near poject area (south west)",
+      "en": "on roof near poject area (south west)"
     },
     "trackable": true
   },
@@ -1187,8 +1187,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #59"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "on top of hospital (north east)",
+      "en": "on top of hospital (north east)"
     },
     "trackable": true
   },
@@ -1206,8 +1206,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #60"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "east side of university (north)",
+      "en": "east side of university (north)"
     },
     "trackable": true
   },
@@ -1225,8 +1225,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #61"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Stadium entrance",
+      "en": "Stadium entrance"
     },
     "trackable": true
   },
@@ -1244,8 +1244,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #62"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "alleyway south of stadium",
+      "en": "alleyway south of stadium"
     },
     "trackable": true
   },
@@ -1263,8 +1263,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #63"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "commercial to suburban bridge",
+      "en": "commercial to suburban bridge"
     },
     "trackable": true
   },
@@ -1282,8 +1282,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #64"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "under road tunnel (far west) Bedford point",
+      "en": "under road tunnel (far west) Bedford point"
     },
     "trackable": true
   },
@@ -1301,8 +1301,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #65"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "just outside Police station",
+      "en": "just outside Police station"
     },
     "trackable": true
   },
@@ -1320,8 +1320,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #66"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "ped walk way (south central)",
+      "en": "ped walk way (south central)"
     },
     "trackable": true
   },
@@ -1339,8 +1339,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #67"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Construction site",
+      "en": "Construction site"
     },
     "trackable": true
   },
@@ -1358,8 +1358,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #68"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "museum",
+      "en": "museum"
     },
     "trackable": true
   },
@@ -1377,8 +1377,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #69"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Pier south west coast (behind rocks)",
+      "en": "Pier south west coast (behind rocks)"
     },
     "trackable": true
   },
@@ -1396,8 +1396,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #70"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Industrial estate (Behind Burke)",
+      "en": "Industrial estate (Behind Burke)"
     },
     "trackable": true
   },
@@ -1415,8 +1415,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #71"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Industrial estate (Behind import/export garage)",
+      "en": "Industrial estate (Behind import/export garage)"
     },
     "trackable": true,
     "missableWarning": {
@@ -1438,8 +1438,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #72"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Industrial estate (Behind Liberty Pharmaceuticals)",
+      "en": "Industrial estate (Behind Liberty Pharmaceuticals)"
     },
     "trackable": true
   },
@@ -1457,8 +1457,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #73"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Industrial estate (Behind Turtel Head Fish Co)",
+      "en": "Industrial estate (Behind Turtel Head Fish Co)"
     },
     "trackable": true
   },
@@ -1476,8 +1476,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #74"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Industrial estate on roof (Behind Turtel Head Fish Co)",
+      "en": "Industrial estate on roof (Behind Turtel Head Fish Co)"
     },
     "trackable": true
   },
@@ -1495,8 +1495,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #75"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Behind the furthest west Swank house",
+      "en": "Behind the furthest west Swank house"
     },
     "trackable": true,
     "missableWarning": {
@@ -1518,8 +1518,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #76"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Behind the 2nd furthest west Swank house",
+      "en": "Behind the 2nd furthest west Swank house"
     },
     "trackable": true,
     "missableWarning": {
@@ -1541,8 +1541,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #77"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "I front of 3rd furthest west Swank house",
+      "en": "I front of 3rd furthest west Swank house"
     },
     "trackable": true,
     "missableWarning": {
@@ -1564,8 +1564,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #78"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "columbian mansion (swimming pool)",
+      "en": "columbian mansion (swimming pool)"
     },
     "trackable": true
   },
@@ -1583,8 +1583,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #79"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Left Dam dome",
+      "en": "Left Dam dome"
     },
     "trackable": true
   },
@@ -1602,8 +1602,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #80"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "right Dam dome",
+      "en": "right Dam dome"
     },
     "trackable": true
   },
@@ -1621,8 +1621,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #81"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "First lower Dam Tower",
+      "en": "First lower Dam Tower"
     },
     "trackable": true,
     "missableWarning": {
@@ -1644,8 +1644,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #82"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Just to the west of the Dam",
+      "en": "Just to the west of the Dam"
     },
     "trackable": true,
     "missableWarning": {
@@ -1667,8 +1667,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #83"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Lower dam (last mission heli pad bit)",
+      "en": "Lower dam (last mission heli pad bit)"
     },
     "trackable": true,
     "missableWarning": {
@@ -1690,8 +1690,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #84"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "behind hospital",
+      "en": "behind hospital"
     },
     "trackable": true
   },
@@ -1709,8 +1709,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #85"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "behind cop station on roof",
+      "en": "behind cop station on roof"
     },
     "trackable": true
   },
@@ -1728,8 +1728,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #86"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Picnic Park (Shoreside vale)",
+      "en": "Picnic Park (Shoreside vale)"
     },
     "trackable": true
   },
@@ -1747,8 +1747,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #87"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "in tunnel behind save house",
+      "en": "in tunnel behind save house"
     },
     "trackable": true,
     "missableWarning": {
@@ -1770,8 +1770,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #88"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "under twisted bridge",
+      "en": "under twisted bridge"
     },
     "trackable": true
   },
@@ -1789,8 +1789,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #89"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Subway",
+      "en": "Subway"
     },
     "trackable": true
   },
@@ -1808,8 +1808,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #90"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Projects",
+      "en": "Projects"
     },
     "trackable": true
   },
@@ -1827,8 +1827,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #91"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Projects (behind save house)",
+      "en": "Projects (behind save house)"
     },
     "trackable": true
   },
@@ -1846,8 +1846,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #92"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Projects (door way)",
+      "en": "Projects (door way)"
     },
     "trackable": true
   },
@@ -1865,8 +1865,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #93"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Airport (west side of Dome)",
+      "en": "Airport (west side of Dome)"
     },
     "trackable": true
   },
@@ -1884,8 +1884,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #94"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Airport (end of a runway)",
+      "en": "Airport (end of a runway)"
     },
     "trackable": true
   },
@@ -1903,8 +1903,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #95"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Airport (Heli Pad)",
+      "en": "Airport (Heli Pad)"
     },
     "trackable": true
   },
@@ -1922,8 +1922,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #96"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Airport under plane (furthest west)",
+      "en": "Airport under plane (furthest west)"
     },
     "trackable": true
   },
@@ -1941,8 +1941,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #97"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "In front of Airport (behind billbords)",
+      "en": "In front of Airport (behind billbords)"
     },
     "trackable": true
   },
@@ -1960,8 +1960,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #98"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Airport under plane (furthest south)",
+      "en": "Airport under plane (furthest south)"
     },
     "trackable": true
   },
@@ -1979,8 +1979,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #99"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Airport Far south by shore",
+      "en": "Airport Far south by shore"
     },
     "trackable": true
   },
@@ -1998,8 +1998,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Hidden Package #100"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Airport next to car park (firestation)",
+      "en": "Airport next to car park (firestation)"
     },
     "trackable": true
   },
@@ -2017,8 +2017,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #1"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Murder 30 Diablo members in 2 minutes using an M-16.",
+      "en": "Murder 30 Diablo members in 2 minutes using an M-16."
     },
     "trackable": true,
     "pairId": "rampage_1",
@@ -2042,8 +2042,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #1 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Murder 30 Diablo members in 2 minutes using an M-16.",
+      "en": "Murder 30 Diablo members in 2 minutes using an M-16."
     },
     "trackable": true,
     "pairId": "rampage_1",
@@ -2063,8 +2063,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #2"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Destroy 13 vehicles in 2 minutes using a Rocket Launcher.",
+      "en": "Destroy 13 vehicles in 2 minutes using a Rocket Launcher."
     },
     "trackable": true,
     "pairId": "rampage_2",
@@ -2088,8 +2088,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #2 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Destroy 13 vehicles in 2 minutes using a Rocket Launcher.",
+      "en": "Destroy 13 vehicles in 2 minutes using a Rocket Launcher."
     },
     "trackable": true,
     "pairId": "rampage_2",
@@ -2113,8 +2113,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #3"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Kill 20 Mafia members in 2 minutes using an AK-47.",
+      "en": "Kill 20 Mafia members in 2 minutes using an AK-47."
     },
     "trackable": true,
     "pairId": "rampage_3",
@@ -2138,8 +2138,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #3 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Kill 20 Mafia members in 2 minutes using an AK-47.",
+      "en": "Kill 20 Mafia members in 2 minutes using an AK-47."
     },
     "trackable": true,
     "pairId": "rampage_3",
@@ -2163,8 +2163,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #4"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Kill 25 Triad members in 2 minutes using an Uzi.",
+      "en": "Kill 25 Triad members in 2 minutes using an Uzi."
     },
     "trackable": true,
     "pairId": "rampage_4",
@@ -2184,8 +2184,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #4 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Kill 25 Triad members in 2 minutes using an Uzi.",
+      "en": "Kill 25 Triad members in 2 minutes using an Uzi."
     },
     "trackable": true,
     "pairId": "rampage_4",
@@ -2209,8 +2209,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #5"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Kill 20 Triad members in 2 minutes using a Shotgun.",
+      "en": "Kill 20 Triad members in 2 minutes using a Shotgun."
     },
     "trackable": true,
     "pairId": "rampage_5",
@@ -2230,8 +2230,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #5 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Kill 20 Triad members in 2 minutes using a Shotgun.",
+      "en": "Kill 20 Triad members in 2 minutes using a Shotgun."
     },
     "trackable": true,
     "pairId": "rampage_5",
@@ -2251,8 +2251,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #6"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Destroy 10 vehicles in 2 minutes using Grenades.",
+      "en": "Destroy 10 vehicles in 2 minutes using Grenades."
     },
     "trackable": true,
     "pairId": "rampage_6",
@@ -2276,8 +2276,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #6 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Destroy 10 vehicles in 2 minutes using Grenades.",
+      "en": "Destroy 10 vehicles in 2 minutes using Grenades."
     },
     "trackable": true,
     "pairId": "rampage_6",
@@ -2301,8 +2301,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #7"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Pop 17 Yardie heads in 2 minutes using a Sniper Rifle.",
+      "en": "Pop 17 Yardie heads in 2 minutes using a Sniper Rifle."
     },
     "trackable": true,
     "pairId": "rampage_7",
@@ -2322,8 +2322,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #7 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Pop 17 Yardie heads in 2 minutes using a Sniper Rifle.",
+      "en": "Pop 17 Yardie heads in 2 minutes using a Sniper Rifle."
     },
     "trackable": true,
     "pairId": "rampage_7",
@@ -2343,8 +2343,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #8"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Burn 25 Yakuza members in 2 minutes using a Flamethrower.",
+      "en": "Burn 25 Yakuza members in 2 minutes using a Flamethrower."
     },
     "trackable": true,
     "pairId": "rampage_8",
@@ -2364,8 +2364,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #8 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Burn 25 Yakuza members in 2 minutes using a Flamethrower.",
+      "en": "Burn 25 Yakuza members in 2 minutes using a Flamethrower."
     },
     "trackable": true,
     "pairId": "rampage_8",
@@ -2385,8 +2385,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #9"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Destroy 8 vehicles in 2 minutes using a Shotgun.",
+      "en": "Destroy 8 vehicles in 2 minutes using a Shotgun."
     },
     "trackable": true,
     "pairId": "rampage_9",
@@ -2406,8 +2406,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #9 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Destroy 8 vehicles in 2 minutes using a Shotgun.",
+      "en": "Destroy 8 vehicles in 2 minutes using a Shotgun."
     },
     "trackable": true,
     "pairId": "rampage_9",
@@ -2427,8 +2427,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #10"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Destroy 15 vehicles in 2 minutes using an M-16.",
+      "en": "Destroy 15 vehicles in 2 minutes using an M-16."
     },
     "trackable": true,
     "pairId": "rampage_10",
@@ -2448,8 +2448,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #10 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Destroy 15 vehicles in 2 minutes using an M-16.",
+      "en": "Destroy 15 vehicles in 2 minutes using an M-16."
     },
     "trackable": true,
     "pairId": "rampage_10",
@@ -2469,8 +2469,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #11"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Annihialate 30 Yardies in 2 minutes using a Rocket Launcher.",
+      "en": "Annihialate 30 Yardies in 2 minutes using a Rocket Launcher."
     },
     "trackable": true,
     "pairId": "rampage_11",
@@ -2490,8 +2490,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #11 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Annihialate 30 Yardies in 2 minutes using a Rocket Launcher.",
+      "en": "Annihialate 30 Yardies in 2 minutes using a Rocket Launcher."
     },
     "trackable": true,
     "pairId": "rampage_11",
@@ -2511,8 +2511,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #12"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Torch 16 Yakuza members in 2 minutes using Molotov Cocktails.",
+      "en": "Torch 16 Yakuza members in 2 minutes using Molotov Cocktails."
     },
     "trackable": true,
     "pairId": "rampage_12",
@@ -2532,8 +2532,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #12 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Torch 16 Yakuza members in 2 minutes using Molotov Cocktails.",
+      "en": "Torch 16 Yakuza members in 2 minutes using Molotov Cocktails."
     },
     "trackable": true,
     "pairId": "rampage_12",
@@ -2553,8 +2553,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #13"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Explode 25 Yardies in 2 minutes using Grenades.",
+      "en": "Explode 25 Yardies in 2 minutes using Grenades."
     },
     "trackable": true,
     "pairId": "rampage_13",
@@ -2574,8 +2574,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #13 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Explode 25 Yardies in 2 minutes using Grenades.",
+      "en": "Explode 25 Yardies in 2 minutes using Grenades."
     },
     "trackable": true,
     "pairId": "rampage_13",
@@ -2595,8 +2595,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #14"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Fry 20 Colombian members in 2 minutes using a Flamethrower.",
+      "en": "Fry 20 Colombian members in 2 minutes using a Flamethrower."
     },
     "trackable": true,
     "pairId": "rampage_14",
@@ -2620,8 +2620,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #14 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Fry 20 Colombian members in 2 minutes using a Flamethrower.",
+      "en": "Fry 20 Colombian members in 2 minutes using a Flamethrower."
     },
     "trackable": true,
     "pairId": "rampage_14",
@@ -2645,8 +2645,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #15"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Splatter 20 Southside Hoods in 2 minutes using a Shotgun.",
+      "en": "Splatter 20 Southside Hoods in 2 minutes using a Shotgun."
     },
     "trackable": true,
     "pairId": "rampage_15",
@@ -2666,8 +2666,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #15 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Splatter 20 Southside Hoods in 2 minutes using a Shotgun.",
+      "en": "Splatter 20 Southside Hoods in 2 minutes using a Shotgun."
     },
     "trackable": true,
     "pairId": "rampage_15",
@@ -2687,8 +2687,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #16"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Destroy 15 vehicles in 2 minutes using the Rocket Launcher.",
+      "en": "Destroy 15 vehicles in 2 minutes using the Rocket Launcher."
     },
     "trackable": true,
     "pairId": "rampage_16",
@@ -2708,8 +2708,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #16 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Destroy 15 vehicles in 2 minutes using the Rocket Launcher.",
+      "en": "Destroy 15 vehicles in 2 minutes using the Rocket Launcher."
     },
     "trackable": true,
     "pairId": "rampage_16",
@@ -2729,8 +2729,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #17"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Splatter 20 Colombian members in 2 minutes using a car.",
+      "en": "Splatter 20 Colombian members in 2 minutes using a car."
     },
     "trackable": true,
     "pairId": "rampage_17",
@@ -2750,8 +2750,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #17 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Splatter 20 Colombian members in 2 minutes using a car.",
+      "en": "Splatter 20 Colombian members in 2 minutes using a car."
     },
     "trackable": true,
     "pairId": "rampage_17",
@@ -2771,8 +2771,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #18"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Destroy 7 vehicles in 2 minutes by Drive-by.",
+      "en": "Destroy 7 vehicles in 2 minutes by Drive-by."
     },
     "trackable": true,
     "pairId": "rampage_18",
@@ -2796,8 +2796,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #18 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Destroy 7 vehicles in 2 minutes by Drive-by.",
+      "en": "Destroy 7 vehicles in 2 minutes by Drive-by."
     },
     "trackable": true,
     "pairId": "rampage_18",
@@ -2817,8 +2817,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #19"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Remove 15 Colombian heads in 2 minutes using the Sniper Rifle.",
+      "en": "Remove 15 Colombian heads in 2 minutes using the Sniper Rifle."
     },
     "trackable": true,
     "pairId": "rampage_19",
@@ -2838,8 +2838,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #19 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Remove 15 Colombian heads in 2 minutes using the Sniper Rifle.",
+      "en": "Remove 15 Colombian heads in 2 minutes using the Sniper Rifle."
     },
     "trackable": true,
     "pairId": "rampage_19",
@@ -2859,8 +2859,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #20"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Behead 20 Southside Hoods in 2 minutes using an M-16.",
+      "en": "Behead 20 Southside Hoods in 2 minutes using an M-16."
     },
     "trackable": true,
     "pairId": "rampage_20",
@@ -2884,8 +2884,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Rampage #20 (Alternate Trigger)"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Behead 20 Southside Hoods in 2 minutes using an M-16.",
+      "en": "Behead 20 Southside Hoods in 2 minutes using an M-16."
     },
     "trackable": true,
     "pairId": "rampage_20",
@@ -3457,8 +3457,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #1"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true,
     "missableWarning": {
@@ -3480,8 +3480,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #2"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true,
     "missableWarning": {
@@ -3503,8 +3503,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #3"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3522,8 +3522,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #4"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true,
     "missableWarning": {
@@ -3545,8 +3545,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #5"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true,
     "missableWarning": {
@@ -3568,8 +3568,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #6"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3587,8 +3587,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #7"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3606,8 +3606,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #8"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true,
     "missableWarning": {
@@ -3629,8 +3629,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #9"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3648,8 +3648,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #10"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3667,8 +3667,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #11"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3686,8 +3686,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #12"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true,
     "missableWarning": {
@@ -3709,8 +3709,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #13"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3728,8 +3728,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #14"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3747,8 +3747,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #15"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3766,8 +3766,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #16"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3785,8 +3785,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #17"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3804,8 +3804,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #18"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3823,8 +3823,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #19"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3842,8 +3842,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #20"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3861,8 +3861,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #21"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3880,8 +3880,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #22"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3899,8 +3899,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #23"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3918,8 +3918,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #24"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3937,8 +3937,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #25"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3956,8 +3956,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #26"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3975,8 +3975,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #27"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -3994,8 +3994,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #28"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -4013,8 +4013,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #29"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true,
     "missableWarning": {
@@ -4036,8 +4036,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #30"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true,
     "missableWarning": {
@@ -4059,8 +4059,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #31"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -4078,8 +4078,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #32"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -4097,8 +4097,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #33"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -4116,8 +4116,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #34"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -4135,8 +4135,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #35"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -4154,8 +4154,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #36"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true
   },
@@ -4173,8 +4173,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Health Pickup #37"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers.",
+      "en": "Health pickups can be found in front of all hospitals and scattered throughout Liberty City, often in recreational areas such as rest stops, parks, and shopping centers."
     },
     "trackable": true,
     "missableWarning": {
@@ -4196,8 +4196,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #1"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4215,8 +4215,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #2"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4234,8 +4234,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #3"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4253,8 +4253,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #4"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4272,8 +4272,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #5"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4291,8 +4291,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #6"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true,
     "missableWarning": {
@@ -4314,8 +4314,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #7"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true,
     "missableWarning": {
@@ -4337,8 +4337,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #8"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4356,8 +4356,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #9"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4375,8 +4375,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #10"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4394,8 +4394,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #11"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4413,8 +4413,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #12"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4432,8 +4432,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #13"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4451,8 +4451,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #14"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4470,8 +4470,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #15"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4489,8 +4489,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #16"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4508,8 +4508,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #17"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4527,8 +4527,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #18"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4546,8 +4546,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #19"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4565,8 +4565,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #20"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4584,8 +4584,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #21"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true,
     "missableWarning": {
@@ -4607,8 +4607,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Body Armor #22"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire.",
+      "en": "Body Armor is a pickup that serves primarily to protect the player's health from specific forms of damage, most notably gunfire."
     },
     "trackable": true
   },
@@ -4626,8 +4626,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #1"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4645,8 +4645,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #2"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true,
     "missableWarning": {
@@ -4668,8 +4668,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #3"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4687,8 +4687,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #4"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true,
     "missableWarning": {
@@ -4710,8 +4710,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #5"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4729,8 +4729,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #6"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true,
     "missableWarning": {
@@ -4752,8 +4752,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #7"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true,
     "missableWarning": {
@@ -4775,8 +4775,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #8"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true,
     "missableWarning": {
@@ -4798,8 +4798,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #9"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4817,8 +4817,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #10"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4836,8 +4836,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #11"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4855,8 +4855,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #12"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4874,8 +4874,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #13"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4893,8 +4893,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #14"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4912,8 +4912,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #15"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4931,8 +4931,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #16"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4950,8 +4950,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #17"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4969,8 +4969,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #18"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -4988,8 +4988,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #19"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true,
     "missableWarning": {
@@ -5011,8 +5011,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #20"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -5030,8 +5030,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #21"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -5049,8 +5049,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #22"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -5068,8 +5068,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #23"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -5087,8 +5087,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #24"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true
   },
@@ -5106,8 +5106,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Police Bribe #25"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view.",
+      "en": "Police bribe locations vary widely, with some showing up in obvious locations, while others are well hidden from plain view."
     },
     "trackable": true,
     "missableWarning": {
@@ -5129,8 +5129,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #1"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5148,8 +5148,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #2"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true,
     "missableWarning": {
@@ -5171,8 +5171,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #3"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5190,8 +5190,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #4"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5209,8 +5209,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #5"
     },
     "description": {
-      "ptBR": "Localização em Portland.",
-      "en": "Located in Portland."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5228,8 +5228,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #6"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5247,8 +5247,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #7"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5266,8 +5266,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #8"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5285,8 +5285,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #9"
     },
     "description": {
-      "ptBR": "Localização em Staunton Island.",
-      "en": "Located in Staunton Island."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5304,8 +5304,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #10"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true,
     "missableWarning": {
@@ -5327,8 +5327,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #11"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5346,8 +5346,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #12"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5365,8 +5365,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #13"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },
@@ -5384,8 +5384,8 @@ export const GTA3_MARKERS: readonly MarkerDefinition[] = [
       "en": "Adrenaline Pill #14"
     },
     "description": {
-      "ptBR": "Localização em Shoreside Vale.",
-      "en": "Located in Shoreside Vale."
+      "ptBR": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time.",
+      "en": "Adrenaline pills are items scattered around Liberty City that boosts the player's strength and slows down the game's time."
     },
     "trackable": true
   },

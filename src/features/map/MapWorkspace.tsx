@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { Upload } from 'lucide-react';
-import type { GameDefinition, IslandId } from '@/core/types/game';
+import type { GameDefinition, IslandId, MarkerDefinition } from '@/core/types/game';
 import { TRANSLATIONS } from '@/i18n/translations';
 import {
   type IslandFilter,
@@ -17,6 +17,7 @@ import {
 import { MapHudBar } from './MapHudBar';
 import { MapSidebar } from './MapSidebar';
 import { computeOptimizedRoute } from './route-optimizer';
+import { ScreenshotLightbox } from './ScreenshotLightbox';
 import { ShortcutsModal } from './ShortcutsModal';
 
 interface MapWorkspaceProps {
@@ -47,6 +48,7 @@ export function MapWorkspace({
   const toggleSidebar = useMapStore((s) => s.toggleSidebar);
   const toggleHideCollected = useMapStore((s) => s.toggleHideCollected);
   const toggleRouteEnabled = useMapStore((s) => s.toggleRouteEnabled);
+  const toggleMarkerCollected = useMapStore((s) => s.toggleMarkerCollected);
   const profile = useMapStore(selectActiveProfile);
 
   const t = TRANSLATIONS[locale];
@@ -56,6 +58,7 @@ export function MapWorkspace({
   const [telemetryOpen, setTelemetryOpen] = useState(false);
   const [garagesOpen, setGaragesOpen] = useState(false);
   const [selectedGarageId, setSelectedGarageId] = useState<string | null>(null);
+  const [lightboxMarker, setLightboxMarker] = useState<MarkerDefinition | null>(null);
   const [shortcutsOpen, setShortcutsOpen] = useState(false);
   const [windowDragActive, setWindowDragActive] = useState(false);
   const [droppedFile, setDroppedFile] = useState<File | null>(null);
@@ -260,6 +263,7 @@ export function MapWorkspace({
         optimizedRoute={optimizedRoute}
         onCursorMove={setCursorCoords}
         onOpenGarage={handleOpenGarage}
+        onOpenLightbox={setLightboxMarker}
         onNotify={notify}
         onReady={(controller) => {
           mapControllerRef.current = controller;
@@ -338,6 +342,13 @@ export function MapWorkspace({
       />
 
       <ShortcutsModal open={shortcutsOpen} onClose={() => setShortcutsOpen(false)} />
+
+      <ScreenshotLightbox
+        marker={lightboxMarker}
+        isCollected={lightboxMarker ? collectedSet.has(lightboxMarker.id) : false}
+        onToggleCollected={(marker) => toggleMarkerCollected(marker.id)}
+        onClose={() => setLightboxMarker(null)}
+      />
 
       {/* Toast Notification */}
       {toast ? (

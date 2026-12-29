@@ -445,7 +445,7 @@ export function LeafletMapCanvas({
         window.setTimeout(() => {
           const handle = markerHandlesRef.current.get(markerId);
           handle?.openPopup();
-        }, 420);
+        }, 720);
       },
       focusCoords: (lat, lng, zoom = 6) => {
         map.flyTo([lat, lng], zoom, { duration: 0.65 });
@@ -606,7 +606,7 @@ export function LeafletMapCanvas({
           }),
         {
           closeButton: true,
-          autoPanPaddingTopLeft: [window.innerWidth >= 1024 ? 344 : 20, 88],
+          autoPanPaddingTopLeft: [window.innerWidth >= 1024 ? 344 : 20, 112],
           autoPanPaddingBottomRight: [48, 56],
         }
       );
@@ -624,9 +624,9 @@ export function LeafletMapCanvas({
         const def = game.markers.find((m) => m.id === markerId);
         if (def) {
           deepLinkHandledRef.current = true;
-          mapRef.current.flyTo([def.lat, def.lng], 6, { duration: 0.7 });
+          mapRef.current.flyTo([def.lat, def.lng], 6, { duration: 0.65 });
           if (handle) {
-            window.setTimeout(() => handle.openPopup(), 450);
+            window.setTimeout(() => handle.openPopup(), 720);
           }
         }
       } else {

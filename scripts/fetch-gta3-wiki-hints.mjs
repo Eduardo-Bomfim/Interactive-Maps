@@ -171,12 +171,12 @@ const STATIC_SERVICE_GUIDES = {
   },
   bomb_shop_1: {
     fileName: '8-BallAutos-GTA3-Harwood.jpg',
-    hint: 'Portland · Harwood · 8-Ball Autos (Timed car bomb)',
+    hint: 'Portland · Harwood · 8-Ball Autos (Ignition car bomb — $1,000)',
     guideUrl: 'https://gta.fandom.com/wiki/Eightballs_Autoyard',
   },
   bomb_shop_2: {
     fileName: '8BallsAutoyard-GTAIII-Newport.jpg',
-    hint: 'Staunton Island · Newport · 8-Ball Autos (Ignition car bomb)',
+    hint: 'Staunton Island · Newport · 8-Ball Autos (Timed car bomb — $1,000)',
     guideUrl: 'https://gta.fandom.com/wiki/Eightballs_Autoyard',
   },
   bomb_shop_3: {

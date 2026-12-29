@@ -70,6 +70,9 @@ export interface GarageVehicle {
   readonly name: string;
   readonly imageUrl: string;
   readonly wikiUrl: string;
+  readonly spawnHint: LocalizedText;
+  readonly spawnMarkerId?: string;
+  readonly spawnCount: number;
 }
 
 export interface GarageDefinition {

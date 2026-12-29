@@ -8,6 +8,7 @@ import { gta3MapToWorld, gta3WorldToMap } from '@/games/gta3-de/coordinates';
 import { GTA3_COLLECTIBLE_GUIDES } from '@/games/gta3-de/data/collectible-guides';
 import { GTA3_GARAGES } from '@/games/gta3-de/data/garages';
 import { GTA3_MARKERS } from '@/games/gta3-de/data/generated-markers';
+import { GTA3_VEHICLE_SPAWNS } from '@/games/gta3-de/data/vehicle-spawns';
 import { GTA3_WORLD_LOCATIONS } from '@/games/gta3-de/data/world-locations';
 
 const BOMB_SHOP_DESCRIPTIONS: Readonly<Record<string, { ptBR: string; en: string }>> = {
@@ -43,6 +44,7 @@ const ENRICHED_GTA3_MARKERS = [
     };
   }),
   ...GTA3_WORLD_LOCATIONS,
+  ...GTA3_VEHICLE_SPAWNS,
 ];
 
 export const GTA3_LAYERS: readonly MapLayerConfig[] = [
@@ -197,6 +199,15 @@ export const GTA3_CATEGORIES: readonly MarkerCategoryDefinition[] = [
     icon: 'warehouse',
     label: { ptBR: 'Garagens Import/Export', en: 'Import/Export Garages' },
     defaultVisible: true,
+    countsTowardCompletion: false,
+  },
+  {
+    id: 'vehicle_spawns',
+    group: 'services',
+    color: '#2DD4BF',
+    icon: 'car',
+    label: { ptBR: 'Spawns de Veículos (I/E)', en: 'Import/Export Vehicle Spawns' },
+    defaultVisible: false,
     countsTowardCompletion: false,
   },
   {

@@ -967,5 +967,893 @@ export const GTA3_COLLECTIBLE_GUIDES: Readonly<Record<string, CollectibleGuideEn
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-19.png",
     "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
     "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/6e/UniqueStuntJumps-GTAIII-Locations-19.png/revision/latest/scale-to-width-down/640?cb=20250604143723"
+  },
+  "health_1": {
+    "hint": "Portland · Health Pickup #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/07/Items%26Weapons-GTAIII-Health-2.png/revision/latest/scale-to-width-down/640?cb=20230913210055"
+  },
+  "health_2": {
+    "hint": "Portland · Health Pickup #2 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Healthpickup-GTA3.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/81/Healthpickup-GTA3.jpg/revision/latest?cb=20100228190845"
+  },
+  "health_3": {
+    "hint": "Portland · Health Pickup #3",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/db/Items%26Weapons-GTAIII-Health-3.png/revision/latest/scale-to-width-down/640?cb=20230913210056"
+  },
+  "health_4": {
+    "hint": "Portland · Health Pickup #4",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-6.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/19/Items%26Weapons-GTAIII-Health-6.png/revision/latest/scale-to-width-down/640?cb=20230913210100"
+  },
+  "health_5": {
+    "hint": "Portland · Health Pickup #5",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-5.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/74/Items%26Weapons-GTAIII-Health-5.png/revision/latest/scale-to-width-down/640?cb=20230913210058"
+  },
+  "health_6": {
+    "hint": "Portland · Health Pickup #6",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-7.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/4e/Items%26Weapons-GTAIII-Health-7.png/revision/latest/scale-to-width-down/640?cb=20230913210101"
+  },
+  "health_7": {
+    "hint": "Portland · Health Pickup #7",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-4.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f5/Items%26Weapons-GTAIII-Health-4.png/revision/latest/scale-to-width-down/640?cb=20230913210057"
+  },
+  "health_8": {
+    "hint": "Portland · Health Pickup #8",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-9.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/23/Items%26Weapons-GTAIII-Health-9.png/revision/latest/scale-to-width-down/640?cb=20230913210105"
+  },
+  "health_9": {
+    "hint": "Portland · Health Pickup #9",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-11.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/52/Items%26Weapons-GTAIII-Health-11.png/revision/latest/scale-to-width-down/640?cb=20230913210205"
+  },
+  "health_10": {
+    "hint": "Portland · Health Pickup #10",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-12.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/63/Items%26Weapons-GTAIII-Health-12.png/revision/latest/scale-to-width-down/640?cb=20230913210109"
+  },
+  "health_11": {
+    "hint": "Portland · Health Pickup #11",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-10.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/81/Items%26Weapons-GTAIII-Health-10.png/revision/latest/scale-to-width-down/640?cb=20230913210106"
+  },
+  "health_12": {
+    "hint": "Portland · Health Pickup #12",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-8.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/af/Items%26Weapons-GTAIII-Health-8.png/revision/latest/scale-to-width-down/640?cb=20230913210102"
+  },
+  "health_13": {
+    "hint": "Staunton Island · Health Pickup #13",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-13.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/3c/Items%26Weapons-GTAIII-Health-13.png/revision/latest/scale-to-width-down/640?cb=20230913210207"
+  },
+  "health_14": {
+    "hint": "Staunton Island · Health Pickup #14",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-14.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/75/Items%26Weapons-GTAIII-Health-14.png/revision/latest/scale-to-width-down/640?cb=20230913210113"
+  },
+  "health_15": {
+    "hint": "Staunton Island · Health Pickup #15",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-16.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/bd/Items%26Weapons-GTAIII-Health-16.png/revision/latest/scale-to-width-down/640?cb=20230913210209"
+  },
+  "health_16": {
+    "hint": "Staunton Island · Health Pickup #16",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-24.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a8/Items%26Weapons-GTAIII-Health-24.png/revision/latest/scale-to-width-down/640?cb=20230913210130"
+  },
+  "health_17": {
+    "hint": "Staunton Island · Health Pickup #17",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-18.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/72/Items%26Weapons-GTAIII-Health-18.png/revision/latest/scale-to-width-down/640?cb=20230913210120"
+  },
+  "health_18": {
+    "hint": "Staunton Island · Health Pickup #18",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-19.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/30/Items%26Weapons-GTAIII-Health-19.png/revision/latest/scale-to-width-down/640?cb=20230913210122"
+  },
+  "health_19": {
+    "hint": "Staunton Island · Health Pickup #19",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-23.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/68/Items%26Weapons-GTAIII-Health-23.png/revision/latest/scale-to-width-down/640?cb=20230913210128"
+  },
+  "health_20": {
+    "hint": "Staunton Island · Health Pickup #20",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-22.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/22/Items%26Weapons-GTAIII-Health-22.png/revision/latest/scale-to-width-down/640?cb=20230913210127"
+  },
+  "health_21": {
+    "hint": "Staunton Island · Health Pickup #21",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-25.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/3a/Items%26Weapons-GTAIII-Health-25.png/revision/latest/scale-to-width-down/640?cb=20230913210131"
+  },
+  "health_22": {
+    "hint": "Staunton Island · Health Pickup #22",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-21.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d6/Items%26Weapons-GTAIII-Health-21.png/revision/latest/scale-to-width-down/640?cb=20230913210126"
+  },
+  "health_23": {
+    "hint": "Staunton Island · Health Pickup #23",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-20.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/df/Items%26Weapons-GTAIII-Health-20.png/revision/latest/scale-to-width-down/640?cb=20230913210124"
+  },
+  "health_24": {
+    "hint": "Staunton Island · Health Pickup #24",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-17.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c9/Items%26Weapons-GTAIII-Health-17.png/revision/latest/scale-to-width-down/640?cb=20230913210211"
+  },
+  "health_25": {
+    "hint": "Staunton Island · Health Pickup #25",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-15.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7d/Items%26Weapons-GTAIII-Health-15.png/revision/latest/scale-to-width-down/640?cb=20230913210208"
+  },
+  "health_26": {
+    "hint": "Shoreside Vale · Health Pickup #26",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-28.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/4c/Items%26Weapons-GTAIII-Health-28.png/revision/latest/scale-to-width-down/640?cb=20230913210135"
+  },
+  "health_27": {
+    "hint": "Shoreside Vale · Health Pickup #27",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-27.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/dc/Items%26Weapons-GTAIII-Health-27.png/revision/latest/scale-to-width-down/640?cb=20230913210134"
+  },
+  "health_28": {
+    "hint": "Shoreside Vale · Health Pickup #28",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-32.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9f/Items%26Weapons-GTAIII-Health-32.png/revision/latest/scale-to-width-down/640?cb=20230913210141"
+  },
+  "health_29": {
+    "hint": "Shoreside Vale · Health Pickup #29",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-31.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/ec/Items%26Weapons-GTAIII-Health-31.png/revision/latest/scale-to-width-down/640?cb=20230913210140"
+  },
+  "health_30": {
+    "hint": "Shoreside Vale · Health Pickup #30",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-30.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/74/Items%26Weapons-GTAIII-Health-30.png/revision/latest/scale-to-width-down/640?cb=20230913210138"
+  },
+  "health_31": {
+    "hint": "Shoreside Vale · Health Pickup #31",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-29.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/90/Items%26Weapons-GTAIII-Health-29.png/revision/latest/scale-to-width-down/640?cb=20230913210137"
+  },
+  "health_32": {
+    "hint": "Shoreside Vale · Health Pickup #32",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-26.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/31/Items%26Weapons-GTAIII-Health-26.png/revision/latest/scale-to-width-down/640?cb=20230913210132"
+  },
+  "health_33": {
+    "hint": "Shoreside Vale · Health Pickup #33",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-33.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/0f/Items%26Weapons-GTAIII-Health-33.png/revision/latest/scale-to-width-down/640?cb=20230913210143"
+  },
+  "health_34": {
+    "hint": "Portland · Health Pickup #34 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Healthpickup-GTA3.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/81/Healthpickup-GTA3.jpg/revision/latest?cb=20100228190845"
+  },
+  "health_35": {
+    "hint": "Staunton Island · Health Pickup #35 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Healthpickup-GTA3.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/81/Healthpickup-GTA3.jpg/revision/latest?cb=20100228190845"
+  },
+  "health_36": {
+    "hint": "Shoreside Vale · Health Pickup #36 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Healthpickup-GTA3.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/81/Healthpickup-GTA3.jpg/revision/latest?cb=20100228190845"
+  },
+  "health_37": {
+    "hint": "Portland · Health Pickup #37",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Health-1.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Health",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/46/Items%26Weapons-GTAIII-Health-1.png/revision/latest/scale-to-width-down/640?cb=20230913210054"
+  },
+  "bodyarmour_1": {
+    "hint": "Staunton Island · Body Armor #1 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:BodyArmor-GTAIII.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/ae/BodyArmor-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20241231213235"
+  },
+  "bodyarmour_2": {
+    "hint": "Portland · Body Armor #2",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-6.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/50/Items%26Weapons-GTAIII-Armor-6.png/revision/latest/scale-to-width-down/640?cb=20230913212555"
+  },
+  "bodyarmour_3": {
+    "hint": "Portland · Body Armor #3",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/6a/Items%26Weapons-GTAIII-Armor-3.png/revision/latest/scale-to-width-down/640?cb=20230913212424"
+  },
+  "bodyarmour_4": {
+    "hint": "Portland · Body Armor #4",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a6/Items%26Weapons-GTAIII-Armor-2.png/revision/latest/scale-to-width-down/640?cb=20230913212422"
+  },
+  "bodyarmour_5": {
+    "hint": "Portland · Body Armor #5",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-4.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a7/Items%26Weapons-GTAIII-Armor-4.png/revision/latest/scale-to-width-down/640?cb=20230913212426"
+  },
+  "bodyarmour_6": {
+    "hint": "Portland · Body Armor #6",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-5.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/88/Items%26Weapons-GTAIII-Armor-5.png/revision/latest/scale-to-width-down/640?cb=20230913212428"
+  },
+  "bodyarmour_7": {
+    "hint": "Portland · Body Armor #7",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-1.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/32/Items%26Weapons-GTAIII-Armor-1.png/revision/latest/scale-to-width-down/640?cb=20230913212421"
+  },
+  "bodyarmour_8": {
+    "hint": "Staunton Island · Body Armor #8",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-12.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/23/Items%26Weapons-GTAIII-Armor-12.png/revision/latest/scale-to-width-down/640?cb=20230913212629"
+  },
+  "bodyarmour_9": {
+    "hint": "Staunton Island · Body Armor #9",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-9.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/eb/Items%26Weapons-GTAIII-Armor-9.png/revision/latest/scale-to-width-down/640?cb=20230913212559"
+  },
+  "bodyarmour_10": {
+    "hint": "Staunton Island · Body Armor #10",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-10.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/13/Items%26Weapons-GTAIII-Armor-10.png/revision/latest/scale-to-width-down/640?cb=20230913212601"
+  },
+  "bodyarmour_11": {
+    "hint": "Staunton Island · Body Armor #11",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-7.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/3c/Items%26Weapons-GTAIII-Armor-7.png/revision/latest/scale-to-width-down/640?cb=20230913212556"
+  },
+  "bodyarmour_12": {
+    "hint": "Staunton Island · Body Armor #12",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-11.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/fb/Items%26Weapons-GTAIII-Armor-11.png/revision/latest/scale-to-width-down/640?cb=20230913212628"
+  },
+  "bodyarmour_13": {
+    "hint": "Staunton Island · Body Armor #13",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-8.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/38/Items%26Weapons-GTAIII-Armor-8.png/revision/latest/scale-to-width-down/640?cb=20230913212558"
+  },
+  "bodyarmour_14": {
+    "hint": "Shoreside Vale · Body Armor #14",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-16.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9c/Items%26Weapons-GTAIII-Armor-16.png/revision/latest/scale-to-width-down/640?cb=20230913212531"
+  },
+  "bodyarmour_15": {
+    "hint": "Shoreside Vale · Body Armor #15",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-13.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/5b/Items%26Weapons-GTAIII-Armor-13.png/revision/latest/scale-to-width-down/640?cb=20230913212630"
+  },
+  "bodyarmour_16": {
+    "hint": "Shoreside Vale · Body Armor #16",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-15.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7c/Items%26Weapons-GTAIII-Armor-15.png/revision/latest/scale-to-width-down/640?cb=20230913212633"
+  },
+  "bodyarmour_17": {
+    "hint": "Shoreside Vale · Body Armor #17",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Armor-14.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f0/Items%26Weapons-GTAIII-Armor-14.png/revision/latest/scale-to-width-down/640?cb=20230913212632"
+  },
+  "bodyarmour_18": {
+    "hint": "Portland · Body Armor #18 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:BodyArmor-GTAIII.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/ae/BodyArmor-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20241231213235"
+  },
+  "bodyarmour_19": {
+    "hint": "Staunton Island · Body Armor #19 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:BodyArmor-GTAIII.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/ae/BodyArmor-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20241231213235"
+  },
+  "bodyarmour_20": {
+    "hint": "Shoreside Vale · Body Armor #20 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:BodyArmor-GTAIII.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/ae/BodyArmor-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20241231213235"
+  },
+  "bodyarmour_21": {
+    "hint": "Portland · Body Armor #21 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:BodyArmor-GTAIII.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/ae/BodyArmor-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20241231213235"
+  },
+  "bodyarmour_22": {
+    "hint": "Staunton Island · Body Armor #22 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:BodyArmor-GTAIII.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Body_Armor",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/ae/BodyArmor-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20241231213235"
+  },
+  "bribe_1": {
+    "hint": "Portland · Police Bribe #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/ef/Items%26Weapons-GTAIII-Bribe-2.png/revision/latest/scale-to-width-down/640?cb=20230913212744"
+  },
+  "bribe_2": {
+    "hint": "Portland · Police Bribe #2",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-4.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7a/Items%26Weapons-GTAIII-Bribe-4.png/revision/latest/scale-to-width-down/640?cb=20230913212749"
+  },
+  "bribe_3": {
+    "hint": "Portland · Police Bribe #3",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-5.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/98/Items%26Weapons-GTAIII-Bribe-5.png/revision/latest/scale-to-width-down/640?cb=20230913212750"
+  },
+  "bribe_4": {
+    "hint": "Portland · Police Bribe #4",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-6.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/1c/Items%26Weapons-GTAIII-Bribe-6.png/revision/latest/scale-to-width-down/640?cb=20230913212751"
+  },
+  "bribe_5": {
+    "hint": "Portland · Police Bribe #5",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-1.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9a/Items%26Weapons-GTAIII-Bribe-1.png/revision/latest/scale-to-width-down/640?cb=20230913212743"
+  },
+  "bribe_6": {
+    "hint": "Portland · Police Bribe #6",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/92/Items%26Weapons-GTAIII-Bribe-3.png/revision/latest/scale-to-width-down/640?cb=20230913212746"
+  },
+  "bribe_7": {
+    "hint": "Portland · Police Bribe #7",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-8.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/40/Items%26Weapons-GTAIII-Bribe-8.png/revision/latest/scale-to-width-down/640?cb=20230913212755"
+  },
+  "bribe_8": {
+    "hint": "Portland · Police Bribe #8",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-7.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/79/Items%26Weapons-GTAIII-Bribe-7.png/revision/latest/scale-to-width-down/640?cb=20230913212753"
+  },
+  "bribe_9": {
+    "hint": "Staunton Island · Police Bribe #9",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-15.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a0/Items%26Weapons-GTAIII-Bribe-15.png/revision/latest/scale-to-width-down/640?cb=20230913212826"
+  },
+  "bribe_10": {
+    "hint": "Staunton Island · Police Bribe #10",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-12.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/39/Items%26Weapons-GTAIII-Bribe-12.png/revision/latest/scale-to-width-down/640?cb=20230913212822"
+  },
+  "bribe_11": {
+    "hint": "Staunton Island · Police Bribe #11",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-9.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/4a/Items%26Weapons-GTAIII-Bribe-9.png/revision/latest/scale-to-width-down/640?cb=20230913212756"
+  },
+  "bribe_12": {
+    "hint": "Staunton Island · Police Bribe #12",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-11.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2a/Items%26Weapons-GTAIII-Bribe-11.png/revision/latest/scale-to-width-down/640?cb=20230913212821"
+  },
+  "bribe_13": {
+    "hint": "Staunton Island · Police Bribe #13",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-14.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/26/Items%26Weapons-GTAIII-Bribe-14.png/revision/latest/scale-to-width-down/640?cb=20230913212825"
+  },
+  "bribe_14": {
+    "hint": "Staunton Island · Police Bribe #14",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-16.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/91/Items%26Weapons-GTAIII-Bribe-16.png/revision/latest/scale-to-width-down/640?cb=20230913212828"
+  },
+  "bribe_15": {
+    "hint": "Staunton Island · Police Bribe #15",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-17.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/65/Items%26Weapons-GTAIII-Bribe-17.png/revision/latest/scale-to-width-down/640?cb=20230913212830"
+  },
+  "bribe_16": {
+    "hint": "Staunton Island · Police Bribe #16",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-18.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/87/Items%26Weapons-GTAIII-Bribe-18.png/revision/latest/scale-to-width-down/640?cb=20230913212831"
+  },
+  "bribe_17": {
+    "hint": "Staunton Island · Police Bribe #17",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-13.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e5/Items%26Weapons-GTAIII-Bribe-13.png/revision/latest/scale-to-width-down/640?cb=20230913212823"
+  },
+  "bribe_18": {
+    "hint": "Staunton Island · Police Bribe #18",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-10.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/38/Items%26Weapons-GTAIII-Bribe-10.png/revision/latest/scale-to-width-down/640?cb=20230913212758"
+  },
+  "bribe_19": {
+    "hint": "Shoreside Vale · Police Bribe #19",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-22.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/17/Items%26Weapons-GTAIII-Bribe-22.png/revision/latest/scale-to-width-down/640?cb=20230913212837"
+  },
+  "bribe_20": {
+    "hint": "Shoreside Vale · Police Bribe #20",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-24.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/1d/Items%26Weapons-GTAIII-Bribe-24.png/revision/latest/scale-to-width-down/640?cb=20230913212840"
+  },
+  "bribe_21": {
+    "hint": "Shoreside Vale · Police Bribe #21",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-23.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c3/Items%26Weapons-GTAIII-Bribe-23.png/revision/latest/scale-to-width-down/640?cb=20230913212839"
+  },
+  "bribe_22": {
+    "hint": "Shoreside Vale · Police Bribe #22",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-19.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/72/Items%26Weapons-GTAIII-Bribe-19.png/revision/latest/scale-to-width-down/640?cb=20230913212832"
+  },
+  "bribe_23": {
+    "hint": "Shoreside Vale · Police Bribe #23",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-20.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/bf/Items%26Weapons-GTAIII-Bribe-20.png/revision/latest/scale-to-width-down/640?cb=20230913212834"
+  },
+  "bribe_24": {
+    "hint": "Shoreside Vale · Police Bribe #24",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Bribe-21.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/79/Items%26Weapons-GTAIII-Bribe-21.png/revision/latest/scale-to-width-down/640?cb=20230913212835"
+  },
+  "bribe_25": {
+    "hint": "Portland · Police Bribe #25 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Policebribe-GTA3.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Police_Bribe",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7e/Policebribe-GTA3.jpg/revision/latest?cb=20100312015055"
+  },
+  "adrenaline_1": {
+    "hint": "Portland · Adrenaline Pill #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-5.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f4/Items%26Weapons-GTAIII-Adrenaline-5.png/revision/latest/scale-to-width-down/640?cb=20230913212705"
+  },
+  "adrenaline_2": {
+    "hint": "Portland · Adrenaline Pill #2",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-1.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/06/Items%26Weapons-GTAIII-Adrenaline-1.png/revision/latest/scale-to-width-down/640?cb=20230913212659"
+  },
+  "adrenaline_3": {
+    "hint": "Portland · Adrenaline Pill #3",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-4.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d3/Items%26Weapons-GTAIII-Adrenaline-4.png/revision/latest/scale-to-width-down/640?cb=20230913212703"
+  },
+  "adrenaline_4": {
+    "hint": "Portland · Adrenaline Pill #4",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/8c/Items%26Weapons-GTAIII-Adrenaline-3.png/revision/latest/scale-to-width-down/640?cb=20230913212702"
+  },
+  "adrenaline_5": {
+    "hint": "Portland · Adrenaline Pill #5",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/af/Items%26Weapons-GTAIII-Adrenaline-2.png/revision/latest/scale-to-width-down/640?cb=20230913212701"
+  },
+  "adrenaline_6": {
+    "hint": "Staunton Island · Adrenaline Pill #6",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-7.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f4/Items%26Weapons-GTAIII-Adrenaline-7.png/revision/latest/scale-to-width-down/640?cb=20230913212708"
+  },
+  "adrenaline_7": {
+    "hint": "Staunton Island · Adrenaline Pill #7",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-9.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/b2/Items%26Weapons-GTAIII-Adrenaline-9.png/revision/latest/scale-to-width-down/640?cb=20230913212711"
+  },
+  "adrenaline_8": {
+    "hint": "Staunton Island · Adrenaline Pill #8",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-6.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e0/Items%26Weapons-GTAIII-Adrenaline-6.png/revision/latest/scale-to-width-down/640?cb=20230913212706"
+  },
+  "adrenaline_9": {
+    "hint": "Staunton Island · Adrenaline Pill #9",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-8.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f2/Items%26Weapons-GTAIII-Adrenaline-8.png/revision/latest/scale-to-width-down/640?cb=20230913212709"
+  },
+  "adrenaline_10": {
+    "hint": "Shoreside Vale · Adrenaline Pill #10",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-14.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/51/Items%26Weapons-GTAIII-Adrenaline-14.png/revision/latest/scale-to-width-down/640?cb=20230913212717"
+  },
+  "adrenaline_11": {
+    "hint": "Shoreside Vale · Adrenaline Pill #11",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-10.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e0/Items%26Weapons-GTAIII-Adrenaline-10.png/revision/latest/scale-to-width-down/640?cb=20230913212712"
+  },
+  "adrenaline_12": {
+    "hint": "Shoreside Vale · Adrenaline Pill #12",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-12.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/15/Items%26Weapons-GTAIII-Adrenaline-12.png/revision/latest/scale-to-width-down/640?cb=20230913212715"
+  },
+  "adrenaline_13": {
+    "hint": "Shoreside Vale · Adrenaline Pill #13",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-11.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f2/Items%26Weapons-GTAIII-Adrenaline-11.png/revision/latest/scale-to-width-down/640?cb=20230913212713"
+  },
+  "adrenaline_14": {
+    "hint": "Shoreside Vale · Adrenaline Pill #14",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Adrenaline-13.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Adrenaline",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/02/Items%26Weapons-GTAIII-Adrenaline-13.png/revision/latest/scale-to-width-down/640?cb=20230913212716"
+  },
+  "ak47_1": {
+    "hint": "Staunton Island · AK-47 #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-AK47-3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/AK-47",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/77/Items%26Weapons-GTAIII-Weapons-AK47-3.png/revision/latest/scale-to-width-down/640?cb=20230913213027"
+  },
+  "ak47_2": {
+    "hint": "Portland · AK-47 #2",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-AK47-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/AK-47",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a8/Items%26Weapons-GTAIII-Weapons-AK47-2.png/revision/latest/scale-to-width-down/640?cb=20230913213028"
+  },
+  "ak47_3": {
+    "hint": "Portland · AK-47 #3",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-AK47-1.png",
+    "guideUrl": "https://gta.fandom.com/wiki/AK-47",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a5/Items%26Weapons-GTAIII-Weapons-AK47-1.png/revision/latest/scale-to-width-down/640?cb=20230913213029"
+  },
+  "ak47_4": {
+    "hint": "Staunton Island · AK-47 #4",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-AK47-4.png",
+    "guideUrl": "https://gta.fandom.com/wiki/AK-47",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f5/Items%26Weapons-GTAIII-Weapons-AK47-4.png/revision/latest/scale-to-width-down/640?cb=20230913213026"
+  },
+  "ak47_5": {
+    "hint": "Shoreside Vale · AK-47 #5",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-AK47-5.png",
+    "guideUrl": "https://gta.fandom.com/wiki/AK-47",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/17/Items%26Weapons-GTAIII-Weapons-AK47-5.png/revision/latest/scale-to-width-down/640?cb=20230913213024"
+  },
+  "baseball_bat_1": {
+    "hint": "Portland · Baseball Bat #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-BaseballBat-1.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Baseball_Bat",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/5f/Items%26Weapons-GTAIII-Weapons-BaseballBat-1.png/revision/latest/scale-to-width-down/640?cb=20230913213249"
+  },
+  "baseball_bat_2": {
+    "hint": "Staunton Island · Baseball Bat #2",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-BaseballBat-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Baseball_Bat",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/bb/Items%26Weapons-GTAIII-Weapons-BaseballBat-2.png/revision/latest/scale-to-width-down/640?cb=20230913213251"
+  },
+  "baseball_bat_3": {
+    "hint": "Shoreside Vale · Baseball Bat #3",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-BaseballBat-3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Baseball_Bat",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/73/Items%26Weapons-GTAIII-Weapons-BaseballBat-3.png/revision/latest/scale-to-width-down/640?cb=20230913213252"
+  },
+  "flame_thrower_1": {
+    "hint": "Portland · Flamethrower #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Flamethrower-1.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Flamethrower",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/58/Items%26Weapons-GTAIII-Weapons-Flamethrower-1.png/revision/latest/scale-to-width-down/640?cb=20230913213318"
+  },
+  "flame_thrower_2": {
+    "hint": "Shoreside Vale · Flamethrower #2",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Flamethrower-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Flamethrower",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/18/Items%26Weapons-GTAIII-Weapons-Flamethrower-2.png/revision/latest/scale-to-width-down/640?cb=20230913213315"
+  },
+  "m16_1": {
+    "hint": "Staunton Island · M16 #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-M16-1.png",
+    "guideUrl": "https://gta.fandom.com/wiki/M16",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2b/Items%26Weapons-GTAIII-Weapons-M16-1.png/revision/latest/scale-to-width-down/640?cb=20230913213218"
+  },
+  "m16_2": {
+    "hint": "Shoreside Vale · M16 #2",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-M16-3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/M16",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/37/Items%26Weapons-GTAIII-Weapons-M16-3.png/revision/latest/scale-to-width-down/640?cb=20230913213215"
+  },
+  "m16_3": {
+    "hint": "Shoreside Vale · M16 #3",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-M16-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/M16",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f6/Items%26Weapons-GTAIII-Weapons-M16-2.png/revision/latest/scale-to-width-down/640?cb=20230913213217"
+  },
+  "molotov_1": {
+    "hint": "Staunton Island · Molotov Cocktail #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-MolotovCocktails.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Molotov_Cocktails",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/1b/Items%26Weapons-GTAIII-Weapons-MolotovCocktails.png/revision/latest/scale-to-width-down/640?cb=20230913213317"
+  },
+  "pistol_1": {
+    "hint": "Portland · Pistol #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Pistol.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Pistol",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/31/Items%26Weapons-GTAIII-Weapons-Pistol.png/revision/latest/scale-to-width-down/640?cb=20230913212956"
+  },
+  "pistol_2": {
+    "hint": "Portland · Pistol #2 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Pistol-GTA3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Pistol",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/63/Pistol-GTA3.png/revision/latest/scale-to-width-down/640?cb=20240609031533"
+  },
+  "pistol_3": {
+    "hint": "Portland · Pistol #3 pickup",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Pistol-GTA3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Pistol",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/63/Pistol-GTA3.png/revision/latest/scale-to-width-down/640?cb=20240609031533"
+  },
+  "rocket_launcher_1": {
+    "hint": "Shoreside Vale · Rocket Launcher #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-RocketLauncher.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Rocket_Launcher",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/30/Items%26Weapons-GTAIII-Weapons-RocketLauncher.png/revision/latest/scale-to-width-down/640?cb=20230913213314"
+  },
+  "shotgun_1": {
+    "hint": "Portland · Shotgun #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Shotgun-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Shotgun",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/b1/Items%26Weapons-GTAIII-Weapons-Shotgun-2.png/revision/latest/scale-to-width-down/640?cb=20230913213141"
+  },
+  "shotgun_2": {
+    "hint": "Portland · Shotgun #2",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Shotgun-1.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Shotgun",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/fa/Items%26Weapons-GTAIII-Weapons-Shotgun-1.png/revision/latest/scale-to-width-down/640?cb=20230913213142"
+  },
+  "shotgun_3": {
+    "hint": "Staunton Island · Shotgun #3",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Shotgun-3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Shotgun",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c4/Items%26Weapons-GTAIII-Weapons-Shotgun-3.png/revision/latest/scale-to-width-down/640?cb=20230913213109"
+  },
+  "shotgun_4": {
+    "hint": "Staunton Island · Shotgun #4",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Shotgun-4.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Shotgun",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/67/Items%26Weapons-GTAIII-Weapons-Shotgun-4.png/revision/latest/scale-to-width-down/640?cb=20230913213139"
+  },
+  "shotgun_5": {
+    "hint": "Shoreside Vale · Shotgun #5",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Shotgun-5.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Shotgun",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/48/Items%26Weapons-GTAIII-Weapons-Shotgun-5.png/revision/latest/scale-to-width-down/640?cb=20230913213105"
+  },
+  "sniper_rifle_1": {
+    "hint": "Shoreside Vale · Sniper Rifle #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-SniperRifle-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Sniper_Rifle",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a9/Items%26Weapons-GTAIII-Weapons-SniperRifle-2.png/revision/latest/scale-to-width-down/640?cb=20230913212933"
+  },
+  "uzi_1": {
+    "hint": "Portland · Uzi #1",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Uzi-3.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Micro_Uzi",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/53/Items%26Weapons-GTAIII-Weapons-Uzi-3.png/revision/latest/scale-to-width-down/640?cb=20230913212955"
+  },
+  "uzi_2": {
+    "hint": "Portland · Uzi #2",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Uzi-2.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Micro_Uzi",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/ed/Items%26Weapons-GTAIII-Weapons-Uzi-2.png/revision/latest/scale-to-width-down/640?cb=20230913212958"
+  },
+  "uzi_3": {
+    "hint": "Portland · Uzi #3",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Items%26Weapons-GTAIII-Weapons-Uzi-1.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Micro_Uzi",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/5d/Items%26Weapons-GTAIII-Weapons-Uzi-1.png/revision/latest/scale-to-width-down/640?cb=20230913212959"
+  },
+  "challange_1": {
+    "hint": "Portland · Portland View / Portland Beach · Off-Road checkpoint challenge (Patriot)",
+    "wikiUrl": "https://gta.fandom.com/wiki/Patriot_Playground",
+    "guideUrl": "https://gta.fandom.com/wiki/Patriot_Playground",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/52/PatriotPlayground-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20150328144000"
+  },
+  "challange_2": {
+    "hint": "Staunton Island · Belleville Park · Off-Road checkpoint challenge (Landstalker)",
+    "wikiUrl": "https://gta.fandom.com/wiki/A_Ride_in_the_Park",
+    "guideUrl": "https://gta.fandom.com/wiki/A_Ride_in_the_Park",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d1/ARideInThePark-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20181005185823"
+  },
+  "challange_3": {
+    "hint": "Staunton Island · Newport Multistory Car Park · Off-Road checkpoint challenge (Stallion)",
+    "wikiUrl": "https://gta.fandom.com/wiki/Multistorey_Mayhem",
+    "guideUrl": "https://gta.fandom.com/wiki/Multistorey_Mayhem",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2b/MultistoreyMayhem-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20150328150427"
+  },
+  "challange_4": {
+    "hint": "Shoreside Vale · Wichita Gardens · Off-Road checkpoint challenge (Patriot)",
+    "wikiUrl": "https://gta.fandom.com/wiki/Gripped!",
+    "guideUrl": "https://gta.fandom.com/wiki/Gripped!",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7c/Gripped-SideMission-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20150904133645"
+  },
+  "challange_5": {
+    "hint": "Portland · Hepburn Heights · RC Toyz van challenge (destroy Diablo Stallions)",
+    "wikiUrl": "https://gta.fandom.com/wiki/Diablo_Destruction",
+    "guideUrl": "https://gta.fandom.com/wiki/Diablo_Destruction",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/cc/DiabloDestruction-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20150328151614"
+  },
+  "challange_6": {
+    "hint": "Portland · Saint Mark's · RC Toyz van challenge (destroy Mafia Sentinels)",
+    "wikiUrl": "https://gta.fandom.com/wiki/Mafia_Massacre",
+    "guideUrl": "https://gta.fandom.com/wiki/Mafia_Massacre",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/45/MafiaMassacre-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20150328153924"
+  },
+  "challange_7": {
+    "hint": "Staunton Island · Torrington · RC Toyz van challenge (destroy Yakuza Stingers)",
+    "wikiUrl": "https://gta.fandom.com/wiki/Casino_Calamity",
+    "guideUrl": "https://gta.fandom.com/wiki/Casino_Calamity",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/36/CasinoCalamity-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20150328155716"
+  },
+  "challange_8": {
+    "hint": "Shoreside Vale · Wichita Gardens · RC Toyz van challenge (destroy Hoods Rumpo XLs)",
+    "wikiUrl": "https://gta.fandom.com/wiki/Rumpo_Rampage",
+    "guideUrl": "https://gta.fandom.com/wiki/Rumpo_Rampage",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/cf/RumpoRampage-GTAIII.png/revision/latest/scale-to-width-down/640?cb=20150328161336"
+  },
+  "safehouse_1": {
+    "hint": "Portland · Red Light District safehouse (garage + save point)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:PortlandIslandsafehouse-GTA3-exterior.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Portland_Hideout",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/eb/PortlandIslandsafehouse-GTA3-exterior.jpg/revision/latest/scale-to-width-down/640?cb=20091108093202"
+  },
+  "safehouse_2": {
+    "hint": "Staunton Island · Belleville Park safehouse (garage + save point)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:StauntonIslandsafehouse-GTA3-exterior.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Staunton_Island_Hideout",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a3/StauntonIslandsafehouse-GTA3-exterior.jpg/revision/latest/scale-to-width-down/640?cb=20091108094458"
+  },
+  "safehouse_3": {
+    "hint": "Shoreside Vale · Wichita Gardens safehouse (garage + save point)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:ShoresideValesafehouse-GTA3-exterior.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Shoreside_Vale_Hideout",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c4/ShoresideValesafehouse-GTA3-exterior.jpg/revision/latest/scale-to-width-down/640?cb=20100520090857"
+  },
+  "garage_1": {
+    "hint": "Portland Harbor · Emergency Vehicle Crane (7 emergency vehicles)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:EmergencyVehicleCrane-GTAIII.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Emergency_Vehicle_Crane",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7f/EmergencyVehicleCrane-GTAIII.jpg/revision/latest/scale-to-width-down/640?cb=20161116133735"
+  },
+  "garage_2": {
+    "hint": "Portland Harbor · Import/Export Garage (16 vehicles)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:ImportExport-PortlandGarage.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Import/Export_(GTA_III)",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7c/ImportExport-PortlandGarage.jpg/revision/latest/scale-to-width-down/640?cb=20161116133540"
+  },
+  "garage_3": {
+    "hint": "Shoreside Vale · Pike Creek Import/Export Garage (16 vehicles)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:ImportExport-GTAIII-ShoresideVale-garage.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Import/Export_(GTA_III)",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f8/ImportExport-GTAIII-ShoresideVale-garage.jpg/revision/latest/scale-to-width-down/640?cb=20161116133903"
+  },
+  "bomb_shop_1": {
+    "hint": "Portland · Harwood · 8-Ball Autos (Timed car bomb)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:8-BallAutos-GTA3-Harwood.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Eightballs_Autoyard",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/00/8-BallAutos-GTA3-Harwood.jpg/revision/latest/scale-to-width-down/640?cb=20100202055344"
+  },
+  "bomb_shop_2": {
+    "hint": "Staunton Island · Newport · 8-Ball Autos (Ignition car bomb)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:8BallsAutoyard-GTAIII-Newport.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Eightballs_Autoyard",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/dc/8BallsAutoyard-GTAIII-Newport.jpg/revision/latest/scale-to-width-down/640?cb=20220423111118"
+  },
+  "bomb_shop_3": {
+    "hint": "Shoreside Vale · Pike Creek · 8-Ball Autos (Remote-detonated car bomb)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:8BallsAutoyard-GTAIII-PikeCreek.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Eightballs_Autoyard",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a5/8BallsAutoyard-GTAIII-PikeCreek.jpg/revision/latest/scale-to-width-down/640?cb=20220423111121"
+  },
+  "paynspray_1": {
+    "hint": "Portland · Red Light District · Pay 'n' Spray ($1,000 respray & repair)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:PaynSpray-GTAIII-RedLightDistrict.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Pay_%27n%27_Spray",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/33/PaynSpray-GTAIII-RedLightDistrict.png/revision/latest/scale-to-width-down/640?cb=20211206094011"
+  },
+  "paynspray_2": {
+    "hint": "Staunton Island · Newport · Pay 'n' Spray ($1,000 respray & repair)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:PaynSpray-GTAIII-Newport.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Pay_%27n%27_Spray",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/08/PaynSpray-GTAIII-Newport.png/revision/latest/scale-to-width-down/640?cb=20211206093953"
+  },
+  "paynspray_3": {
+    "hint": "Shoreside Vale · Pike Creek · Pay 'n' Spray ($1,000 respray & repair)",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:PaynSpray-GTAIII-PikeCreek.png",
+    "guideUrl": "https://gta.fandom.com/wiki/Pay_%27n%27_Spray",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/76/PaynSpray-GTAIII-PikeCreek.png/revision/latest/scale-to-width-down/640?cb=20211206094002"
+  },
+  "ammunation_1": {
+    "hint": "Portland · Red Light District · Ammu-Nation weapon shop",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Ammu-Nation-GTA3-Portland-exterior.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Ammu-Nation",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/81/Ammu-Nation-GTA3-Portland-exterior.jpg/revision/latest/scale-to-width-down/640?cb=20241207231039"
+  },
+  "ammunation_2": {
+    "hint": "Staunton Island · Newport · Ammu-Nation weapon shop",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Ammu-Nation-GTAIII-Staunton-exterior.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Ammu-Nation",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/72/Ammu-Nation-GTAIII-Staunton-exterior.jpg/revision/latest/scale-to-width-down/640?cb=20241207231056"
+  },
+  "ammunation_3": {
+    "hint": "Shoreside Vale · Pike Creek · Weapon shop",
+    "wikiUrl": "https://gta.fandom.com/wiki/File:Ammu-Nation-GTAIII-shopping.jpg",
+    "guideUrl": "https://gta.fandom.com/wiki/Ammu-Nation",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/00/Ammu-Nation-GTAIII-shopping.jpg/revision/latest/scale-to-width-down/640?cb=20161101083354"
   }
 } as const;

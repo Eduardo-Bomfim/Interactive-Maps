@@ -8,11 +8,13 @@ import {
   ShieldCheck,
   Sparkles,
   Upload,
+  User,
 } from 'lucide-react';
 import { ProgressRing } from '@/components/ProgressRing';
 import { gta3DeGame } from '@/games/gta3-de';
 import { ROADMAP_GAMES } from '@/games/registry';
 import { TRANSLATIONS } from '@/i18n/translations';
+import { getUserInitials, useAuthStore } from '@/store/useAuthStore';
 import { selectActiveProfile, useMapStore } from '@/store/useMapStore';
 import { computeCompletionistSummary, countGarageVehicles } from '../map/marker-icons';
 
@@ -24,7 +26,12 @@ export function GameHubPage({ onOpenMap }: GameHubPageProps) {
   const locale = useMapStore((s) => s.locale);
   const setLocale = useMapStore((s) => s.setLocale);
   const profile = useMapStore(selectActiveProfile);
+  const user = useAuthStore((s) => s.user);
+  const openAuthModal = useAuthStore((s) => s.openAuthModal);
+  const openSecurityModal = useAuthStore((s) => s.openSecurityModal);
   const t = TRANSLATIONS[locale];
+  const isPt = locale === 'pt-BR';
+  const userInitials = getUserInitials(user);
 
   const collectedSet = useMemo(
     () => new Set(profile.collectedIds),
@@ -72,21 +79,61 @@ export function GameHubPage({ onOpenMap }: GameHubPageProps) {
             </span>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5 sm:gap-2">
+            <button
+              type="button"
+              onClick={() => openSecurityModal('posture')}
+              aria-label={isPt ? 'Segurança e CVSS' : 'Security & CVSS'}
+              className="inline-flex items-center gap-1.5 rounded-full border border-[#10B981]/30 bg-[#10B981]/10 px-2.5 py-1.5 text-xs font-semibold text-[#6EE7B7] transition-colors hover:border-[#10B981]/60 hover:bg-[#10B981]/18 sm:px-3"
+            >
+              <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span className="hidden md:inline">{isPt ? 'Segurança / CVSS' : 'Security / CVSS'}</span>
+            </button>
+
+            <button
+              type="button"
+              onClick={() =>
+                user ? openSecurityModal('account') : openAuthModal('login')
+              }
+              aria-label={
+                user
+                  ? `${isPt ? 'Conta' : 'Account'}: ${user.displayName}`
+                  : isPt
+                    ? 'Entrar ou criar conta'
+                    : 'Sign in or create account'
+              }
+              className={`inline-flex items-center gap-1.5 rounded-full border px-2.5 py-1.5 text-xs font-semibold transition-colors sm:px-3 ${
+                user
+                  ? 'border-[#F5A623]/45 bg-[#F5A623]/15 text-[#FDE68A] hover:bg-[#F5A623]/25'
+                  : 'border-white/15 bg-[#1B2230]/90 text-white hover:border-[#F5A623]/50'
+              }`}
+            >
+              {user ? (
+                <span className="font-mono-num flex h-4 w-4 items-center justify-center rounded-full bg-[#F5A623] text-[9px] font-bold text-[#0B0E14]">
+                  {userInitials}
+                </span>
+              ) : (
+                <User className="h-3.5 w-3.5 shrink-0 text-[#F5A623]" aria-hidden="true" />
+              )}
+              <span className="hidden sm:inline">
+                {user ? (isPt ? 'Conta' : 'Account') : isPt ? 'Entrar' : 'Sign In'}
+              </span>
+            </button>
+
             <button
               type="button"
               onClick={() => setLocale(locale === 'pt-BR' ? 'en' : 'pt-BR')}
               aria-label={locale === 'pt-BR' ? 'Switch to English' : 'Mudar para Português'}
-              className="font-mono-num rounded-full border border-white/12 bg-[#1B2230]/80 px-3 py-1.5 text-xs font-semibold text-[#E2E8F0] transition-colors hover:border-[#F5A623]/50 hover:text-[#FBBF24]"
+              className="font-mono-num rounded-full border border-white/12 bg-[#1B2230]/80 px-2.5 py-1.5 text-xs font-semibold text-[#E2E8F0] transition-colors hover:border-[#F5A623]/50 hover:text-[#FBBF24] sm:px-3"
             >
-              {locale === 'pt-BR' ? 'PT-BR' : 'EN'}
+              {locale === 'pt-BR' ? 'PT' : 'EN'}
             </button>
             <a
               href="https://github.com"
               target="_blank"
               rel="noreferrer"
               aria-label={t.brand.githubAria}
-              className="flex h-8 w-8 items-center justify-center rounded-full border border-white/12 bg-[#1B2230]/80 text-[#CBD5E1] transition-colors hover:border-white/30 hover:text-white"
+              className="hidden h-8 w-8 items-center justify-center rounded-full border border-white/12 bg-[#1B2230]/80 text-[#CBD5E1] transition-colors hover:border-white/30 hover:text-white sm:flex"
             >
               <Github className="h-4 w-4" aria-hidden="true" />
             </a>

@@ -154,22 +154,28 @@ body,
 }
 
 .leaflet-popup-close-button {
-  color: #94A3B8 !important;
+  z-index: 20;
+  color: #F1F5F9 !important;
+  background: rgba(11, 14, 20, 0.82) !important;
+  border: 1px solid rgba(255, 255, 255, 0.16) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
   width: 28px !important;
   height: 28px !important;
-  top: 8px !important;
-  right: 8px !important;
+  top: 10px !important;
+  right: 10px !important;
   display: flex !important;
   align-items: center;
   justify-content: center;
   border-radius: 9999px;
   font-size: 18px !important;
-  transition: background-color 180ms ease, color 180ms ease;
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
 }
 
 .leaflet-popup-close-button:hover {
-  background: rgba(255, 255, 255, 0.08) !important;
-  color: #F8FAFC !important;
+  background: rgba(245, 166, 35, 0.25) !important;
+  border-color: rgba(245, 166, 35, 0.6) !important;
+  color: #FFFFFF !important;
 }
 
 /* Custom marker pins */

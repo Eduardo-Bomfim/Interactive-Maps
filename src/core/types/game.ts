@@ -62,6 +62,8 @@ export interface MapLayerConfig {
 export interface GarageVehicle {
   readonly bitIndex: number;
   readonly name: string;
+  readonly imageUrl: string;
+  readonly wikiUrl: string;
 }
 
 export interface GarageDefinition {

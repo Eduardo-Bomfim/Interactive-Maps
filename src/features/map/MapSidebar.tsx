@@ -10,6 +10,7 @@ import {
   RotateCcw,
   Route,
   Search,
+  ShieldCheck,
   Trash2,
   Upload,
   User,
@@ -23,6 +24,7 @@ import type {
   MarkerGroupId,
 } from '@/core/types/game';
 import { TRANSLATIONS } from '@/i18n/translations';
+import { getUserInitials, useAuthStore } from '@/store/useAuthStore';
 import {
   type IslandFilter,
   selectActiveProfile,
@@ -89,6 +91,11 @@ export function MapSidebar({
   const importBackupJson = useMapStore((s) => s.importBackupJson);
 
   const t = TRANSLATIONS[locale];
+  const isPt = locale === 'pt-BR';
+  const authUser = useAuthStore((s) => s.user);
+  const openAuthModal = useAuthStore((s) => s.openAuthModal);
+  const openSecurityModal = useAuthStore((s) => s.openSecurityModal);
+  const authInitials = getUserInitials(authUser);
   const importInputRef = useRef<HTMLInputElement | null>(null);
 
   const [profileMode, setProfileMode] = useState<'none' | 'create' | 'rename'>('none');
@@ -554,6 +561,45 @@ export function MapSidebar({
 
         {/* Footer Actions */}
         <div className="border-t border-white/[0.08] p-3">
+          {/* Mobile-only Account & Security shortcuts (keeps top HUD <= 390px) */}
+          <div className="mb-2.5 grid grid-cols-2 gap-1.5 sm:hidden">
+            <button
+              type="button"
+              onClick={() => {
+                onCloseMobile();
+                openSecurityModal('posture');
+              }}
+              className="inline-flex items-center justify-center gap-1.5 rounded-xl border border-[#10B981]/30 bg-[#10B981]/10 px-2 py-2 text-[11px] font-semibold text-[#6EE7B7]"
+            >
+              <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+              <span className="truncate">{isPt ? 'Segurança' : 'Security'}</span>
+            </button>
+            <button
+              type="button"
+              onClick={() => {
+                onCloseMobile();
+                if (authUser) openSecurityModal('account');
+                else openAuthModal('login');
+              }}
+              className={`inline-flex items-center justify-center gap-1.5 rounded-xl border px-2 py-2 text-[11px] font-semibold ${
+                authUser
+                  ? 'border-[#F5A623]/40 bg-[#F5A623]/15 text-[#FDE68A]'
+                  : 'border-white/12 bg-[#1B2230]/80 text-[#E2E8F0]'
+              }`}
+            >
+              {authUser ? (
+                <span className="font-mono-num flex h-4 w-4 items-center justify-center rounded-full bg-[#F5A623] text-[9px] font-bold text-[#0B0E14]">
+                  {authInitials}
+                </span>
+              ) : (
+                <User className="h-3.5 w-3.5 shrink-0 text-[#F5A623]" aria-hidden="true" />
+              )}
+              <span className="truncate">
+                {authUser ? (isPt ? 'Conta' : 'Account') : isPt ? 'Entrar' : 'Sign In'}
+              </span>
+            </button>
+          </div>
+
           {confirmReset ? (
             <div className="rounded-xl border border-[#EF4444]/40 bg-[#EF4444]/10 p-3">
               <p className="text-xs font-semibold text-[#FECACA]">{t.map.resetConfirmTitle}</p>

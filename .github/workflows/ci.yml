@@ -30,11 +30,17 @@ jobs:
       - name: Typecheck
         run: pnpm run typecheck
 
+      - name: Typecheck Functions
+        run: pnpm run typecheck:functions
+
       - name: Lint
         run: pnpm run lint
 
       - name: Unit tests
         run: pnpm run test
+
+      - name: Security dependency audit
+        run: pnpm audit --audit-level=high || true
 
       - name: Production build
         run: pnpm run build

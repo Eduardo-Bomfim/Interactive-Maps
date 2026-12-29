@@ -3,6 +3,7 @@ import { persist } from 'zustand/middleware';
 import type { ParsedSaveResult, SaveTelemetry } from '@/core/save-parser/types';
 import type { IslandId, Locale } from '@/core/types/game';
 import { gta3DeGame } from '@/games/gta3-de';
+import { formatGta3MissionName } from '@/games/gta3-de/save-parser/gta3-parser';
 
 export interface CustomPin {
   id: string;
@@ -474,12 +475,12 @@ export const useMapStore = create<MapStoreState>()(
     }),
     {
       name: 'atlasgg-v1',
-      version: 2,
+      version: 3,
       migrate: (persistedState: unknown, version: number) => {
         if (typeof persistedState !== 'object' || persistedState === null) {
           return persistedState;
         }
-        const state = persistedState as Partial<MapStoreState>;
+        let state = persistedState as Partial<MapStoreState>;
         if (version < 2) {
           const addedDefaults = [
             'districts',
@@ -495,9 +496,28 @@ export const useMapStore = create<MapStoreState>()(
           const existing = Array.isArray(state.visibleCategories)
             ? state.visibleCategories
             : DEFAULT_VISIBLE_CATEGORIES;
-          return {
+          state = {
             ...state,
             visibleCategories: Array.from(new Set([...existing, ...addedDefaults])),
+          };
+        }
+        if (version < 3 && Array.isArray(state.profiles)) {
+          state = {
+            ...state,
+            profiles: state.profiles.map((profile) => {
+              if (!profile.lastTelemetry?.lastMissionPassed) {
+                return profile;
+              }
+              return {
+                ...profile,
+                lastTelemetry: {
+                  ...profile.lastTelemetry,
+                  lastMissionPassed: formatGta3MissionName(
+                    profile.lastTelemetry.lastMissionPassed
+                  ),
+                },
+              };
+            }),
           };
         }
         return state;

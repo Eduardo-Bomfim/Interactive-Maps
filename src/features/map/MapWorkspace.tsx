@@ -61,6 +61,15 @@ export function MapWorkspace({
   const [droppedFile, setDroppedFile] = useState<File | null>(null);
   const [toast, setToast] = useState<ToastState | null>(null);
 
+  // Start with the sidebar collapsed on compact mobile viewports so the map shines
+  useEffect(() => {
+    if (window.innerWidth < 1024 && sidebarOpen) {
+      setSidebarOpen(false);
+    }
+    // Only run once on initial mount
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
+
   const mapControllerRef = useRef<MapCanvasController | null>(null);
   const searchInputRef = useRef<HTMLInputElement | null>(null);
   const toastTimerRef = useRef<number | null>(null);

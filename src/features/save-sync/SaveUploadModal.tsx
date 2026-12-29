@@ -245,7 +245,7 @@ export function SaveUploadModal({
                 </div>
 
                 {/* Sync stat pills */}
-                <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-5">
+                <div className="mt-5 grid grid-cols-2 gap-2.5 sm:grid-cols-3">
                   {[
                     {
                       label: t.saveModal.summaryPackages,
@@ -272,6 +272,11 @@ export function SaveUploadModal({
                       value: `${summary.result.telemetry.garageVehiclesDelivered}/${summary.result.telemetry.totalGarageVehicles}`,
                       color: '#10B981',
                     },
+                    {
+                      label: t.telemetry.money,
+                      value: `$${summary.result.telemetry.money.toLocaleString(locale)}`,
+                      color: '#34D399',
+                    },
                   ].map((item) => (
                     <div
                       key={item.label}
@@ -286,6 +291,22 @@ export function SaveUploadModal({
                       </div>
                     </div>
                   ))}
+                </div>
+                <div className="mt-3 flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/[0.06] bg-[#0B0E14]/45 px-3 py-2 text-xs text-[#CBD5E1]">
+                  <span>
+                    <span className="text-[#94A3B8]">{t.telemetry.currentIsland}: </span>
+                    <strong className="text-white">
+                      {t.islands[summary.result.telemetry.currentIsland]}
+                    </strong>
+                  </span>
+                  {summary.result.telemetry.lastMissionPassed ? (
+                    <span>
+                      <span className="text-[#94A3B8]">{t.telemetry.lastMission}: </span>
+                      <strong className="text-[#F5A623]">
+                        {summary.result.telemetry.lastMissionPassed}
+                      </strong>
+                    </span>
+                  ) : null}
                 </div>
               </div>
 

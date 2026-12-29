@@ -55,22 +55,22 @@ export function MapHudBar({
   return (
     <>
       {/* Top Floating Cockpit Bar */}
-      <header className="pointer-events-none fixed inset-x-0 top-0 z-30 flex items-center justify-between gap-2 p-2.5 sm:p-3.5">
+      <header className="pointer-events-none fixed inset-x-0 top-0 z-30 flex items-center justify-between gap-1.5 p-2 sm:gap-2 sm:p-3.5">
         {/* Left group */}
-        <div className="glass-panel pointer-events-auto flex items-center gap-1.5 rounded-2xl p-1.5">
+        <div className="glass-panel pointer-events-auto flex shrink-0 items-center gap-1 rounded-2xl p-1 sm:gap-1.5 sm:p-1.5">
           <button
             type="button"
             onClick={onNavigateHub}
             aria-label={t.brand.backToHub}
-            className="inline-flex items-center gap-1.5 rounded-xl px-2.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-white/10"
+            className="inline-flex items-center gap-1 rounded-xl px-1.5 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-white/10 sm:gap-1.5 sm:px-2.5"
           >
-            <ChevronLeft className="h-4 w-4 text-[#F5A623]" aria-hidden="true" />
-            <span className="font-display tracking-tight">
+            <ChevronLeft className="h-4 w-4 shrink-0 text-[#F5A623]" aria-hidden="true" />
+            <span className="font-display hidden tracking-tight min-[420px]:inline">
               Atlas<span className="text-[#F5A623]">GG</span>
             </span>
           </button>
 
-          <span className="h-5 w-px bg-white/10" aria-hidden="true" />
+          <span className="hidden h-5 w-px bg-white/10 sm:inline-block" aria-hidden="true" />
 
           <button
             type="button"
@@ -92,11 +92,11 @@ export function MapHudBar({
         </div>
 
         {/* Center/Right tactical actions */}
-        <div className="glass-panel pointer-events-auto flex items-center gap-1.5 rounded-2xl p-1.5">
+        <div className="glass-panel pointer-events-auto flex min-w-0 items-center gap-1 rounded-2xl p-1 sm:gap-1.5 sm:p-1.5">
           <button
             type="button"
             onClick={onOpenUpload}
-            className="inline-flex items-center gap-1.5 rounded-xl bg-[#F5A623] px-3 py-1.5 text-xs font-bold text-[#0B0E14] shadow-sm transition-transform hover:brightness-105 active:scale-[0.98]"
+            className="inline-flex shrink-0 items-center gap-1 rounded-xl bg-[#F5A623] px-2.5 py-1.5 text-xs font-bold text-[#0B0E14] shadow-sm transition-transform hover:brightness-105 active:scale-[0.98] sm:gap-1.5 sm:px-3"
           >
             <Upload className="h-3.5 w-3.5" aria-hidden="true" />
             <span className="hidden md:inline">{t.map.importSave}</span>
@@ -107,7 +107,7 @@ export function MapHudBar({
             type="button"
             onClick={onOpenTelemetry}
             aria-label={t.map.telemetry}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-[#1B2230]/80 px-2.5 py-1.5 text-xs font-medium text-[#E2E8F0] transition-colors hover:border-white/25 hover:text-white"
+            className="inline-flex shrink-0 items-center gap-1 rounded-xl border border-white/10 bg-[#1B2230]/80 px-2 py-1.5 text-xs font-medium text-[#E2E8F0] transition-colors hover:border-white/25 hover:text-white sm:gap-1.5 sm:px-2.5"
           >
             <Activity className="h-3.5 w-3.5 text-[#38BDF8]" aria-hidden="true" />
             <span className="hidden lg:inline">{t.map.telemetry}</span>
@@ -122,7 +122,7 @@ export function MapHudBar({
             type="button"
             onClick={onOpenGarages}
             aria-label={`${t.map.garages} (${garageCounts.delivered}/${garageCounts.total})`}
-            className="inline-flex items-center gap-1.5 rounded-xl border border-white/10 bg-[#1B2230]/80 px-2.5 py-1.5 text-xs font-medium text-[#E2E8F0] transition-colors hover:border-[#10B981]/40 hover:text-[#6EE7B7]"
+            className="inline-flex shrink-0 items-center gap-1 rounded-xl border border-white/10 bg-[#1B2230]/80 px-2 py-1.5 text-xs font-medium text-[#E2E8F0] transition-colors hover:border-[#10B981]/40 hover:text-[#6EE7B7] sm:gap-1.5 sm:px-2.5"
           >
             <Warehouse className="h-3.5 w-3.5 text-[#10B981]" aria-hidden="true" />
             <span className="hidden xl:inline">{t.map.garages}</span>

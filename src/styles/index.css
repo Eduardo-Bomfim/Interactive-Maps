@@ -93,6 +93,9 @@ body,
 
 /* Leaflet Dark Nocturne overrides */
 .leaflet-container {
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
   background: var(--bg-void);
   font-family: var(--font-sans);
   outline: none;

@@ -1,5 +1,12 @@
 {
   "name": "atlasgg",
   "compatibility_date": "2026-12-01",
-  "pages_build_output_dir": "./dist"
+  "pages_build_output_dir": "./dist",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "atlasgg-auth-db",
+      "database_id": "c2a1d93b-171d-4879-973a-3e7914231110"
+    }
+  ]
 }

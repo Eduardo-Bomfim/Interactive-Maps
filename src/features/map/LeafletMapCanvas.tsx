@@ -303,7 +303,7 @@ export function LeafletMapCanvas({
       maxBoundsViscosity: 0.75,
       center: [game.initialCenter[0], game.initialCenter[1]],
       zoom: game.initialZoom,
-      zoomSnap: 0.5,
+      zoomSnap: 1,
       wheelPxPerZoomLevel: 90,
     });
 
@@ -415,7 +415,9 @@ export function LeafletMapCanvas({
     const tileLayer = L.tileLayer(layerConfig.urlTemplate, {
       minZoom: layerConfig.minZoom,
       maxZoom: layerConfig.maxZoom,
+      minNativeZoom: layerConfig.minZoom,
       maxNativeZoom: layerConfig.maxNativeZoom,
+      keepBuffer: 4,
       noWrap: true,
       bounds: [
         [game.bounds[0][0], game.bounds[0][1]],

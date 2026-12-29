@@ -1,0 +1,5 @@
+Contact: mailto:eduardo.a.junior.dev@gmail.com
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: pt-BR, en
+Policy: https://atlasgg-4te.pages.dev/SECURITY.md
+Canonical: https://atlasgg-4te.pages.dev/.well-known/security.txt

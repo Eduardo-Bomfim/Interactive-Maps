@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#151C28"/>
+      <stop offset="100%" stop-color="#0B0E14"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="20" y1="10" x2="44" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="55%" stop-color="#F5A623"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#F5A623" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#F5A623" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Squircle dark harbor base -->
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#bgGrad)"/>
+  <rect x="2.75" y="2.75" width="58.5" height="58.5" rx="15.25" stroke="#F5A623" stroke-opacity="0.38" stroke-width="1.5"/>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#amberGlow)"/>
+
+  <!-- Subtle cartographic grid crosshair -->
+  <line x1="32" y1="9" x2="32" y2="15" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="32" y1="49" x2="32" y2="55" stroke="#94A3B8" stroke-opacity="0.25" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="9" y1="32" x2="15" y2="32" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="49" y1="32" x2="55" y2="32" stroke="#94A3B8" stroke-opacity="0.35" stroke-width="1.5" stroke-linecap="round"/>
+
+  <!-- Subtle radar ring -->
+  <circle cx="32" cy="30" r="19" stroke="#F5A623" stroke-opacity="0.2" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Bold map pin / compass silhouette (ultra crisp at 16x16 & 32x32) -->
+  <path d="M32 10C22.611 10 15 17.611 15 27c0 12.1 14.3 25.1 15.9 26.5a1.65 1.65 0 0 0 2.2 0C34.7 52.1 49 39.1 49 27c0-9.389-7.611-17-17-17Z" fill="url(#amberGrad)"/>
+
+  <!-- Inner compass diamond cut-out -->
+  <circle cx="32" cy="27" r="9.5" fill="#0B0E14"/>
+
+  <!-- Compass star / active emerald target dot -->
+  <path d="M32 19.5 34.4 24.6 39.5 27 34.4 29.4 32 34.5 29.6 29.4 24.5 27 29.6 24.6Z" fill="#F5A623"/>
+  <circle cx="32" cy="27" r="2.9" fill="#10B981"/>
+</svg>

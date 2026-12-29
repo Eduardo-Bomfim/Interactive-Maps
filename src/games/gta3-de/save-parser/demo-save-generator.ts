@@ -1,7 +1,12 @@
 import { GVAS_MAGIC, RENDERWARE_SCRIPT_MAGIC } from '@/core/save-parser/gvas-unwrapper';
 import type { IslandId, MarkerDefinition } from '@/core/types/game';
 import { GTA3_MARKERS } from '../data/generated-markers';
-import { GTA3_CHALLENGE_OFFSETS, GTA3_JUMP_IDS } from './gta3-parser';
+import {
+  GSG_DE_MAGIC,
+  GTA3_CHALLENGE_OFFSETS,
+  GTA3_DE_CHALLENGE_OFFSETS,
+  GTA3_JUMP_IDS,
+} from './gta3-parser';
 
 export type DemoSavePreset = 'fresh' | 'midgame-68' | 'near-100';
 
@@ -392,6 +397,128 @@ export function generateDemoGvasSave(
       classicPayload,
       encodeFString('None')
     );
+  }
+
+  return concatBuffers(chunks);
+}
+
+/**
+ * Generates a realistic GTA III: The Definitive Edition PC save matching the
+ * verified Grove Street Games `0xFF00FF00` binary format (tested against GTA3sf6.sav).
+ */
+export function generateDemoGsgDeSave(preset: DemoSavePreset): ArrayBuffer {
+  const config = PRESET_CONFIGS[preset];
+  const collectedPackages = selectCollectedPackages(config);
+  const primaryRampages = getPrimaryRampageMarkers();
+
+  // Header (0x00..0x60)
+  const missionCode =
+    preset === 'midgame-68' ? 'LOVE3' : preset === 'near-100' ? 'CAT1' : '';
+  const missionBytes = new Uint8Array(missionCode.length + 1);
+  for (let i = 0; i < missionCode.length; i++) {
+    missionBytes[i] = missionCode.charCodeAt(i) & 0x7f;
+  }
+  const headerLen = 0x28 + missionBytes.byteLength + 40;
+  const header = new Uint8Array(headerLen);
+  const hView = new DataView(header.buffer);
+  hView.setUint32(0x00, GSG_DE_MAGIC, true);
+  hView.setUint32(0x24, missionBytes.byteLength, true);
+  header.set(missionBytes, 0x28);
+  const after = 0x28 + missionBytes.byteLength;
+  hView.setUint32(after + 4, config.islandLevel, true);
+  hView.setUint8(after + 28, config.clockHours);
+  hView.setUint8(after + 29, config.clockMinutes);
+
+  // SCR\0 block (magic + scrBlockSize + varSize + 8B header + scriptSpace)
+  const variableSize = 0x448c;
+  const scrBlockSize = 12 + variableSize;
+  const scr = new Uint8Array(8 + scrBlockSize);
+  const scrView = new DataView(scr.buffer);
+  scrView.setUint32(0, RENDERWARE_SCRIPT_MAGIC, true);
+  scrView.setUint32(4, scrBlockSize, true);
+  scrView.setUint32(8, variableSize, true);
+  const scriptSpace = 20;
+  scrView.setFloat32(scriptSpace + 0, 0.0625, true);
+  scrView.setFloat32(scriptSpace + 4, 0.03125, true);
+  scrView.setFloat32(scriptSpace + 8, 0.015625, true);
+  for (let index = 0; index < config.stuntsCompleted; index++) {
+    const scriptId = GTA3_JUMP_IDS[index];
+    if (scriptId !== undefined) {
+      scrView.setInt32(scriptSpace + 3192 + (scriptId - 1) * 4, 1, true);
+    }
+  }
+  for (let i = 0; i < config.rampagesCompleted; i++) {
+    scrView.setInt32(scriptSpace + 3512 + i * 4, 1, true);
+  }
+
+  // Block 1: Garages (no inner 4B size header)
+  const blockGarages = new Uint8Array(64);
+  const gView = new DataView(blockGarages.buffer);
+  gView.setUint32(24, config.garage2Mask & 0xffff, true);
+  gView.setUint32(28, config.garage3Mask & 0xffff, true);
+
+  // Block 5: Cranes
+  const blockCranes = new Uint8Array(32);
+  new DataView(blockCranes.buffer).setUint32(4, config.garage1Mask & 0x7f, true);
+
+  // Block 6: Pickups (336 * 0x1C bytes — active-only for uncollected HPs & rampages)
+  const blockPickups = new Uint8Array(336 * 0x1c);
+  const pView = new DataView(blockPickups.buffer);
+  let slot = 0;
+  for (const hp of GTA3_MARKERS) {
+    if (hp.category !== 'hidden_packages') continue;
+    if (!collectedPackages.has(hp.id) && slot < 336) {
+      const base = slot * 0x1c;
+      pView.setUint8(base, 5); // PICKUP_COLLECTABLE1
+      pView.setUint8(base + 1, 0); // uncollected
+      pView.setInt16(base + 12, 1321, true);
+      pView.setFloat32(base + 16, hp.worldX, true);
+      pView.setFloat32(base + 20, hp.worldY, true);
+      slot += 1;
+    }
+  }
+  for (let i = config.rampagesCompleted; i < primaryRampages.length && slot < 336; i++) {
+    const ramp = primaryRampages[i];
+    if (!ramp) continue;
+    const base = slot * 0x1c;
+    pView.setUint8(base, 3); // PICKUP_ONCE
+    pView.setUint8(base + 1, 0); // active
+    pView.setInt16(base + 12, 1392, true);
+    pView.setFloat32(base + 16, ramp.worldX, true);
+    pView.setFloat32(base + 20, ramp.worldY, true);
+    slot += 1;
+  }
+
+  // Block 15: PlayerInfo
+  const blockPlayerInfo = new Uint8Array(64);
+  new DataView(blockPlayerInfo.buffer).setInt32(0, config.money, true);
+
+  // Block 16: Stats
+  const blockStats = new Uint8Array(468);
+  const sView = new DataView(blockStats.buffer);
+  sView.setInt32(0, config.peopleKilled, true);
+  sView.setInt32(112, config.progressMade, true);
+  sView.setInt32(116, config.totalProgress, true);
+  sView.setInt32(148, config.daysPassed, true);
+  sView.setInt32(176, config.stuntsCompleted, true);
+  sView.setInt32(180, 20, true);
+  sView.setInt32(188, config.missionsPassed, true);
+  sView.setInt32(264, config.rampagesCompleted, true);
+  sView.setInt32(268, 20, true);
+  sView.setInt32(272, config.totalMissions, true);
+  for (let i = 0; i < config.challengesCompleted; i++) {
+    const off = GTA3_DE_CHALLENGE_OFFSETS[i];
+    if (off !== undefined) sView.setInt32(off, 100 + i, true);
+  }
+
+  const chunks: Uint8Array[] = [header, scr];
+  for (let i = 0; i <= 16; i++) {
+    if (i === 1) chunks.push(wrapBlock(blockGarages));
+    else if (i === 5) chunks.push(wrapBlock(blockCranes));
+    else if (i === 6) chunks.push(wrapBlock(blockPickups));
+    else if (i === 15) chunks.push(wrapBlock(blockPlayerInfo));
+    else if (i === 16) chunks.push(wrapBlock(blockStats));
+    else chunks.push(wrapBlock(new Uint8Array(16)));
   }
 
   return concatBuffers(chunks);

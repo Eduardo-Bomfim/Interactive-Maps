@@ -16,7 +16,7 @@ import {
   User,
   X,
 } from 'lucide-react';
-import { evaluatePasswordStrength } from '@/core/security/cvss';
+import { evaluatePasswordStrength } from '@/core/security/password-policy';
 import { AuthApiError, type SsoProviderId } from '@/services/auth-client';
 import { useAuthStore } from '@/store/useAuthStore';
 import { useMapStore } from '@/store/useMapStore';

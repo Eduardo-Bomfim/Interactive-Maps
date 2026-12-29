@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import {
   Activity,
   Check,
@@ -12,24 +12,11 @@ import {
   LogOut,
   MonitorSmartphone,
   Shield,
-  ShieldAlert,
   ShieldCheck,
   Smartphone,
   UserCheck,
   X,
 } from 'lucide-react';
-import {
-  ATLASGG_THREAT_MATRIX,
-  calculateCvssV31,
-  type CvssAttackComplexity,
-  type CvssAttackVector,
-  type CvssImpact,
-  type CvssMetrics,
-  type CvssPrivilegesRequired,
-  type CvssScope,
-  type CvssSeverity,
-  type CvssUserInteraction,
-} from '@/core/security/cvss';
 import { useDialogA11y } from '@/features/auth/useDialogA11y';
 import { AuthApiError, type MfaSetupResponse } from '@/services/auth-client';
 import { type SecurityModalTab, useAuthStore } from '@/store/useAuthStore';
@@ -37,34 +24,6 @@ import { useMapStore } from '@/store/useMapStore';
 
 interface SecurityCenterModalProps {
   onNotify?: (message: string, tone?: 'amber' | 'emerald' | 'crimson') => void;
-}
-
-const DEFAULT_METRICS: CvssMetrics = {
-  AV: 'N',
-  AC: 'L',
-  PR: 'N',
-  UI: 'N',
-  S: 'U',
-  C: 'H',
-  I: 'H',
-  A: 'H',
-};
-
-const SEVERITY_BADGE_STYLES: Readonly<Record<CvssSeverity, string>> = {
-  None: 'border-white/15 bg-white/5 text-[#94A3B8]',
-  Low: 'border-[#38BDF8]/40 bg-[#38BDF8]/12 text-[#7DD3FC]',
-  Medium: 'border-[#F5A623]/40 bg-[#F5A623]/12 text-[#FBBF24]',
-  High: 'border-[#FB923C]/45 bg-[#FB923C]/12 text-[#FDBA74]',
-  Critical: 'border-[#EF4444]/50 bg-[#EF4444]/15 text-[#FCA5A5]',
-};
-
-function severityLabel(severity: CvssSeverity, isPt: boolean): string {
-  if (!isPt) return severity;
-  if (severity === 'None') return 'Nenhum';
-  if (severity === 'Low') return 'Baixo';
-  if (severity === 'Medium') return 'Médio';
-  if (severity === 'High') return 'Alto';
-  return 'Crítico';
 }
 
 function summarizeUserAgent(ua: string | null, isPt: boolean): string {
@@ -93,49 +52,6 @@ function formatDateTime(iso: string | null, locale: 'pt-BR' | 'en'): string {
     dateStyle: 'short',
     timeStyle: 'short',
   });
-}
-
-function SegmentedMetric<T extends string>({
-  code,
-  label,
-  value,
-  options,
-  onChange,
-}: {
-  code: string;
-  label: string;
-  value: T;
-  options: readonly { value: T; label: string }[];
-  onChange: (next: T) => void;
-}) {
-  return (
-    <div className="rounded-xl border border-white/[0.08] bg-[#0B0E14]/65 p-2.5">
-      <div className="mb-1.5 flex items-center justify-between gap-2">
-        <span className="text-[11px] font-medium text-[#CBD5E1]">{label}</span>
-        <span className="font-mono-num text-[10px] font-bold text-[#64748B]">{code}</span>
-      </div>
-      <div className="flex flex-wrap gap-1" role="group" aria-label={label}>
-        {options.map((opt) => {
-          const active = value === opt.value;
-          return (
-            <button
-              key={opt.value}
-              type="button"
-              aria-pressed={active}
-              onClick={() => onChange(opt.value)}
-              className={`flex-1 rounded-lg border px-2 py-1 text-[10px] font-semibold whitespace-nowrap transition-colors ${
-                active
-                  ? 'border-[#F5A623]/60 bg-[#F5A623]/20 text-[#FDE68A]'
-                  : 'border-white/[0.06] bg-[#131823] text-[#94A3B8] hover:border-white/20 hover:text-white'
-              }`}
-            >
-              {opt.label}
-            </button>
-          );
-        })}
-      </div>
-    </div>
-  );
 }
 
 export function SecurityCenterModal({ onNotify }: SecurityCenterModalProps) {
@@ -170,10 +86,6 @@ export function SecurityCenterModal({ onNotify }: SecurityCenterModalProps) {
   const pushCloudSync = useAuthStore((s) => s.pushCloudSync);
   const pullCloudSync = useAuthStore((s) => s.pullCloudSync);
 
-  const [metrics, setMetrics] = useState<CvssMetrics>(DEFAULT_METRICS);
-  const [selectedThreatId, setSelectedThreatId] = useState<string>('T3');
-  const [copiedVector, setCopiedVector] = useState(false);
-
   const [mfaSetupData, setMfaSetupData] = useState<MfaSetupResponse | null>(null);
   const [mfaCodeInput, setMfaCodeInput] = useState('');
   const [mfaDisablePassword, setMfaDisablePassword] = useState('');
@@ -187,20 +99,13 @@ export function SecurityCenterModal({ onNotify }: SecurityCenterModalProps) {
 
   const { containerRef, initialFocusRef } = useDialogA11y(open, close, true);
 
-  const cvssResult = useMemo(() => calculateCvssV31(metrics), [metrics]);
-
   if (!open) return null;
 
   const tabs: readonly { id: SecurityModalTab; label: string; icon: typeof ShieldCheck }[] = [
     {
       id: 'posture',
-      label: isPt ? 'Postura & Controles' : 'Posture & Controls',
+      label: isPt ? 'Privacidade & Proteção' : 'Privacy & Protection',
       icon: ShieldCheck,
-    },
-    {
-      id: 'cvss',
-      label: isPt ? 'Calculadora & Matriz CVSS v3.1' : 'CVSS v3.1 Calculator & Matrix',
-      icon: ShieldAlert,
     },
     {
       id: 'account',
@@ -208,16 +113,6 @@ export function SecurityCenterModal({ onNotify }: SecurityCenterModalProps) {
       icon: MonitorSmartphone,
     },
   ];
-
-  const handleCopyVector = async () => {
-    try {
-      await navigator.clipboard.writeText(cvssResult.vector);
-      setCopiedVector(true);
-      window.setTimeout(() => setCopiedVector(false), 1800);
-    } catch {
-      // Clipboard fallback ignored
-    }
-  };
 
   const handleCopySecret = async (text: string) => {
     try {
@@ -402,7 +297,7 @@ export function SecurityCenterModal({ onNotify }: SecurityCenterModalProps) {
                 id="security-center-title"
                 className="font-display mt-2 text-lg font-bold tracking-tight text-white sm:text-2xl"
               >
-                {isPt ? 'Centro de Segurança & CVSS v3.1' : 'Security Center & CVSS v3.1'}
+                {isPt ? 'Centro de Segurança' : 'Security Center'}
               </h2>
             </div>
             <button
@@ -560,253 +455,7 @@ export function SecurityCenterModal({ onNotify }: SecurityCenterModalProps) {
               </div>
             ) : null}
 
-            {/* TAB 2: CVSS v3.1 CALCULATOR & MATRIX */}
-            {tab === 'cvss' ? (
-              <div role="tabpanel" className="space-y-6">
-                {/* Score Banner */}
-                <div className="flex flex-col gap-4 rounded-2xl border border-white/10 bg-[#0B0E14]/80 p-4 sm:flex-row sm:items-center sm:justify-between">
-                  <div className="flex items-center gap-4">
-                    <div
-                      className={`font-mono-num flex h-16 w-20 shrink-0 flex-col items-center justify-center rounded-2xl border ${SEVERITY_BADGE_STYLES[cvssResult.severity]}`}
-                    >
-                      <span className="text-2xl font-bold leading-none">
-                        {cvssResult.score.toFixed(1)}
-                      </span>
-                      <span className="mt-1 text-[9px] font-bold uppercase tracking-wider">
-                        {severityLabel(cvssResult.severity, isPt)}
-                      </span>
-                    </div>
-                    <div className="min-w-0">
-                      <div className="text-xs font-semibold text-white">
-                        {isPt ? 'Base Score CVSS v3.1 (FIRST.org)' : 'CVSS v3.1 Base Score (FIRST.org)'}
-                      </div>
-                      <div className="font-mono-num mt-1 flex flex-wrap gap-3 text-[11px] text-[#94A3B8]">
-                        <span>
-                          {isPt ? 'Impacto' : 'Impact'}:{' '}
-                          <strong className="text-[#E2E8F0]">{cvssResult.impact.toFixed(1)}</strong>
-                        </span>
-                        <span>
-                          {isPt ? 'Explorabilidade' : 'Exploitability'}:{' '}
-                          <strong className="text-[#E2E8F0]">
-                            {cvssResult.exploitability.toFixed(1)}
-                          </strong>
-                        </span>
-                      </div>
-                      <code className="font-mono-num mt-1.5 block truncate text-[11px] text-[#FBBF24]">
-                        {cvssResult.vector}
-                      </code>
-                    </div>
-                  </div>
-                  <button
-                    type="button"
-                    onClick={() => void handleCopyVector()}
-                    className="inline-flex shrink-0 items-center justify-center gap-1.5 rounded-full border border-white/15 bg-[#1B2230] px-4 py-2 text-xs font-semibold text-white hover:border-[#F5A623]/50"
-                  >
-                    {copiedVector ? (
-                      <Check className="h-3.5 w-3.5 text-[#10B981]" aria-hidden="true" />
-                    ) : (
-                      <Copy className="h-3.5 w-3.5 text-[#F5A623]" aria-hidden="true" />
-                    )}
-                    <span>{copiedVector ? (isPt ? 'Copiado!' : 'Copied!') : isPt ? 'Copiar Vetor' : 'Copy Vector'}</span>
-                  </button>
-                </div>
-
-                {/* Metric Pill Selectors */}
-                <div className="grid grid-cols-1 gap-2.5 sm:grid-cols-2 lg:grid-cols-4">
-                  <SegmentedMetric<CvssAttackVector>
-                    code="AV"
-                    label={isPt ? 'Vetor de Ataque' : 'Attack Vector'}
-                    value={metrics.AV}
-                    options={[
-                      { value: 'N', label: 'Network' },
-                      { value: 'A', label: 'Adjacent' },
-                      { value: 'L', label: 'Local' },
-                      { value: 'P', label: 'Physical' },
-                    ]}
-                    onChange={(AV) => setMetrics((m) => ({ ...m, AV }))}
-                  />
-                  <SegmentedMetric<CvssAttackComplexity>
-                    code="AC"
-                    label={isPt ? 'Complexidade' : 'Attack Complexity'}
-                    value={metrics.AC}
-                    options={[
-                      { value: 'L', label: isPt ? 'Baixa (L)' : 'Low (L)' },
-                      { value: 'H', label: isPt ? 'Alta (H)' : 'High (H)' },
-                    ]}
-                    onChange={(AC) => setMetrics((m) => ({ ...m, AC }))}
-                  />
-                  <SegmentedMetric<CvssPrivilegesRequired>
-                    code="PR"
-                    label={isPt ? 'Privilégios' : 'Privileges Req.'}
-                    value={metrics.PR}
-                    options={[
-                      { value: 'N', label: isPt ? 'Nenhum' : 'None' },
-                      { value: 'L', label: isPt ? 'Baixo' : 'Low' },
-                      { value: 'H', label: isPt ? 'Alto' : 'High' },
-                    ]}
-                    onChange={(PR) => setMetrics((m) => ({ ...m, PR }))}
-                  />
-                  <SegmentedMetric<CvssUserInteraction>
-                    code="UI"
-                    label={isPt ? 'Interação' : 'User Interaction'}
-                    value={metrics.UI}
-                    options={[
-                      { value: 'N', label: isPt ? 'Nenhuma' : 'None' },
-                      { value: 'R', label: isPt ? 'Requerida' : 'Required' },
-                    ]}
-                    onChange={(UI) => setMetrics((m) => ({ ...m, UI }))}
-                  />
-                  <SegmentedMetric<CvssScope>
-                    code="S"
-                    label={isPt ? 'Escopo' : 'Scope'}
-                    value={metrics.S}
-                    options={[
-                      { value: 'U', label: isPt ? 'Inalterado (U)' : 'Unchanged (U)' },
-                      { value: 'C', label: isPt ? 'Alterado (C)' : 'Changed (C)' },
-                    ]}
-                    onChange={(S) => setMetrics((m) => ({ ...m, S }))}
-                  />
-                  <SegmentedMetric<CvssImpact>
-                    code="C"
-                    label={isPt ? 'Confidencialidade' : 'Confidentiality'}
-                    value={metrics.C}
-                    options={[
-                      { value: 'N', label: 'N' },
-                      { value: 'L', label: 'L' },
-                      { value: 'H', label: 'H' },
-                    ]}
-                    onChange={(C) => setMetrics((m) => ({ ...m, C }))}
-                  />
-                  <SegmentedMetric<CvssImpact>
-                    code="I"
-                    label={isPt ? 'Integridade' : 'Integrity'}
-                    value={metrics.I}
-                    options={[
-                      { value: 'N', label: 'N' },
-                      { value: 'L', label: 'L' },
-                      { value: 'H', label: 'H' },
-                    ]}
-                    onChange={(I) => setMetrics((m) => ({ ...m, I }))}
-                  />
-                  <SegmentedMetric<CvssImpact>
-                    code="A"
-                    label={isPt ? 'Disponibilidade' : 'Availability'}
-                    value={metrics.A}
-                    options={[
-                      { value: 'N', label: 'N' },
-                      { value: 'L', label: 'L' },
-                      { value: 'H', label: 'H' },
-                    ]}
-                    onChange={(A) => setMetrics((m) => ({ ...m, A }))}
-                  />
-                </div>
-
-                {/* 10-Row Verified Threat Matrix */}
-                <div>
-                  <div className="mb-2.5 flex flex-wrap items-center justify-between gap-2">
-                    <h3 className="font-display text-sm font-bold text-white">
-                      {isPt
-                        ? 'Matriz de Ameaças AtlasGG (10 Vetores Auditados)'
-                        : 'AtlasGG Threat Matrix (10 Audited Vectors)'}
-                    </h3>
-                    <span className="text-[11px] text-[#94A3B8]">
-                      {isPt
-                        ? 'Clique em uma ameaça para carregar o vetor na calculadora'
-                        : 'Click any row to load its vector into the calculator'}
-                    </span>
-                  </div>
-
-                  <div className="overflow-hidden rounded-2xl border border-white/10 bg-[#0B0E14]/65">
-                    <div className="overflow-x-auto">
-                      <table className="w-full min-w-[720px] border-collapse text-left text-xs">
-                        <thead>
-                          <tr className="border-b border-white/10 bg-[#0B0E14] text-[10px] uppercase tracking-wider text-[#94A3B8]">
-                            <th scope="col" className="px-3.5 py-2.5 font-semibold">
-                              ID / CWE
-                            </th>
-                            <th scope="col" className="px-3.5 py-2.5 font-semibold">
-                              {isPt ? 'Ameaça & Controles' : 'Threat & Controls'}
-                            </th>
-                            <th scope="col" className="px-3.5 py-2.5 font-semibold">
-                              {isPt ? 'Inerente' : 'Inherent'}
-                            </th>
-                            <th scope="col" className="px-3.5 py-2.5 font-semibold">
-                              {isPt ? 'Residual' : 'Residual'}
-                            </th>
-                          </tr>
-                        </thead>
-                        <tbody className="divide-y divide-white/[0.06]">
-                          {ATLASGG_THREAT_MATRIX.map((entry) => {
-                            const selected = selectedThreatId === entry.id;
-                            return (
-                              <tr
-                                key={entry.id}
-                                className={`transition-colors ${
-                                  selected ? 'bg-[#F5A623]/[0.08]' : 'hover:bg-white/[0.025]'
-                                }`}
-                              >
-                                <td className="px-3.5 py-3 align-top whitespace-nowrap">
-                                  <button
-                                    type="button"
-                                    onClick={() => {
-                                      setSelectedThreatId(entry.id);
-                                      setMetrics(entry.metrics);
-                                    }}
-                                    className="text-left focus-visible:outline-none"
-                                  >
-                                    <span className="font-mono-num block font-bold text-[#FBBF24]">
-                                      {entry.id}
-                                    </span>
-                                    <span className="font-mono-num block text-[10px] text-[#94A3B8]">
-                                      {entry.cwe}
-                                    </span>
-                                    <span className="font-mono-num block text-[10px] text-[#64748B]">
-                                      {entry.owasp}
-                                    </span>
-                                  </button>
-                                </td>
-                                <td className="px-3.5 py-3 align-top">
-                                  <button
-                                    type="button"
-                                    onClick={() => {
-                                      setSelectedThreatId(entry.id);
-                                      setMetrics(entry.metrics);
-                                    }}
-                                    className="text-left"
-                                  >
-                                    <div className="font-semibold text-white">
-                                      {isPt ? entry.title.ptBR : entry.title.en}
-                                    </div>
-                                    <p className="mt-0.5 text-[11px] leading-relaxed text-[#94A3B8]">
-                                      {isPt ? entry.controls.ptBR : entry.controls.en}
-                                    </p>
-                                  </button>
-                                </td>
-                                <td className="px-3.5 py-3 align-top whitespace-nowrap">
-                                  <span
-                                    className={`font-mono-num inline-flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-bold ${SEVERITY_BADGE_STYLES[entry.inherentSeverity]}`}
-                                  >
-                                    {entry.inherentScore.toFixed(1)} ·{' '}
-                                    {severityLabel(entry.inherentSeverity, isPt)}
-                                  </span>
-                                </td>
-                                <td className="px-3.5 py-3 align-top whitespace-nowrap">
-                                  <span className="inline-flex rounded-full border border-[#10B981]/35 bg-[#10B981]/12 px-2.5 py-0.5 text-[10px] font-semibold text-[#6EE7B7]">
-                                    {isPt ? entry.residualRisk.ptBR : entry.residualRisk.en}
-                                  </span>
-                                </td>
-                              </tr>
-                            );
-                          })}
-                        </tbody>
-                      </table>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            ) : null}
-
-            {/* TAB 3: CLOUD SYNC, MFA & SESSIONS */}
+            {/* TAB 2: CLOUD SYNC, MFA & SESSIONS */}
             {tab === 'account' ? (
               <div role="tabpanel" className="space-y-5">
                 {!user ? (

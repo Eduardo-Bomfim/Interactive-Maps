@@ -1,0 +1,333 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+@theme {
+  --font-display: "Space Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-void: #0B0E14;
+  --color-surface: #131823;
+  --color-elevated: #1B2230;
+  --color-amber: #F5A623;
+  --color-emerald: #10B981;
+  --color-crimson: #EF4444;
+  --color-sky: #38BDF8;
+}
+
+:root {
+  color-scheme: dark;
+  --bg-void: #0B0E14;
+  --bg-surface: #131823;
+  --bg-elevated: #1B2230;
+  --accent-amber: #F5A623;
+  --accent-emerald: #10B981;
+  --accent-crimson: #EF4444;
+  --accent-sky: #38BDF8;
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --text-primary: #F1F5F9;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+  background-color: var(--bg-void);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle fixed film grain / grid atmosphere */
+.atlas-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.glass-panel {
+  background: rgba(19, 24, 35, 0.84);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid var(--border-subtle);
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.06),
+    0 20px 50px -20px rgba(0, 0, 0, 0.72);
+}
+
+/* Custom thin dark scrollbars */
+.atlas-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.atlas-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.atlas-scroll::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+}
+
+.atlas-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 166, 35, 0.5);
+}
+
+.atlas-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(148, 163, 184, 0.22) transparent;
+}
+
+/* Leaflet Dark Nocturne overrides */
+.leaflet-container {
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
+  background: var(--bg-void);
+  font-family: var(--font-sans);
+  outline: none;
+}
+
+.leaflet-tile-pane {
+  filter: contrast(1.04) saturate(0.96);
+}
+
+.leaflet-control-attribution {
+  background: rgba(11, 14, 20, 0.72) !important;
+  color: rgba(148, 163, 184, 0.78) !important;
+  font-size: 10px !important;
+  padding: 2px 8px !important;
+  border-top-left-radius: 8px;
+  border-top: 1px solid rgba(255, 255, 255, 0.06);
+  border-left: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(8px);
+}
+
+.leaflet-control-attribution a {
+  color: #F5A623 !important;
+  text-decoration: none;
+}
+
+.leaflet-popup-content-wrapper {
+  background: rgba(19, 24, 35, 0.94);
+  color: var(--text-primary);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    0 24px 64px -16px rgba(0, 0, 0, 0.85);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  padding: 0;
+  overflow: hidden;
+}
+
+.leaflet-popup-content {
+  margin: 0 !important;
+  width: 284px !important;
+  line-height: 1.45;
+}
+
+.leaflet-popup-tip-container {
+  width: 20px;
+  height: 10px;
+}
+
+.leaflet-popup-tip {
+  background: rgba(19, 24, 35, 0.94);
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow: none;
+}
+
+.leaflet-popup-close-button {
+  color: #94A3B8 !important;
+  width: 28px !important;
+  height: 28px !important;
+  top: 8px !important;
+  right: 8px !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  font-size: 18px !important;
+  transition: background-color 180ms ease, color 180ms ease;
+}
+
+.leaflet-popup-close-button:hover {
+  background: rgba(255, 255, 255, 0.08) !important;
+  color: #F8FAFC !important;
+}
+
+/* Custom marker pins */
+.atlas-marker-icon {
+  background: transparent !important;
+  border: none !important;
+}
+
+.atlas-pin {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9999px;
+  background: #131823;
+  border: 2px solid var(--pin-color, #F5A623);
+  color: var(--pin-color, #F5A623);
+  box-shadow:
+    0 6px 18px -4px rgba(0, 0, 0, 0.8),
+    0 0 0 3px rgba(11, 14, 20, 0.65);
+  transition: transform 220ms cubic-bezier(0.32, 0.72, 0, 1), opacity 220ms ease, box-shadow 220ms ease;
+  will-change: transform;
+}
+
+.atlas-pin:hover,
+.atlas-pin--focused {
+  transform: translateY(-4px) scale(1.18);
+  z-index: 900;
+  box-shadow:
+    0 12px 26px -6px rgba(0, 0, 0, 0.9),
+    0 0 0 4px rgba(245, 166, 35, 0.25);
+}
+
+.atlas-pin--alt {
+  border-style: dashed;
+  width: 26px;
+  height: 26px;
+}
+
+.atlas-pin--collected {
+  opacity: 0.42;
+  border-color: #10B981;
+  color: #10B981;
+  background: #0D1B18;
+  transform: scale(0.9);
+}
+
+.atlas-pin--collected:hover {
+  opacity: 0.95;
+  transform: translateY(-3px) scale(1.08);
+}
+
+.atlas-pin__check {
+  position: absolute;
+  top: -4px;
+  right: -4px;
+  width: 13px;
+  height: 13px;
+  border-radius: 9999px;
+  background: #10B981;
+  color: #062118;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #0B0E14;
+}
+
+.atlas-pin__alert {
+  position: absolute;
+  top: -3px;
+  left: -3px;
+  width: 9px;
+  height: 9px;
+  border-radius: 9999px;
+  background: #EF4444;
+  border: 1.5px solid #0B0E14;
+  box-shadow: 0 0 8px rgba(239, 68, 68, 0.75);
+}
+
+/* Route waypoint markers */
+.atlas-waypoint-icon {
+  background: transparent !important;
+  border: none !important;
+}
+
+.atlas-waypoint-badge {
+  width: 18px;
+  height: 18px;
+  border-radius: 9999px;
+  background: #F5A623;
+  color: #0B0E14;
+  font-family: var(--font-mono);
+  font-size: 9px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid #0B0E14;
+  box-shadow: 0 2px 10px rgba(245, 166, 35, 0.45);
+  pointer-events: none;
+}
+
+/* Animated sodium-amber TSP route */
+@keyframes routeDashFlow {
+  from {
+    stroke-dashoffset: 28;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+.atlas-route-line {
+  animation: routeDashFlow 1.4s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-route-line {
+    animation: none;
+  }
+  .atlas-pin,
+  .atlas-pin:hover,
+  .atlas-pin--focused {
+    transition: none;
+  }
+}
+
+/* Focus visibility */
+:focus-visible {
+  outline: 2px solid #F5A623;
+  outline-offset: 2px;
+}
+
+.leaflet-container :focus-visible {
+  outline: 2px solid #F5A623;
+  outline-offset: 2px;
+}
+
+/* Smooth fade-in modal entrance */
+@keyframes atlasFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px) scale(0.985);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.atlas-modal-enter {
+  animation: atlasFadeIn 260ms cubic-bezier(0.32, 0.72, 0, 1) forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .atlas-modal-enter {
+    animation: none;
+  }
+}

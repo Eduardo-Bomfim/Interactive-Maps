@@ -21,7 +21,7 @@ export type AuthModalMode =
   | 'reset'
   | 'recovery-codes';
 
-export type SecurityModalTab = 'posture' | 'cvss' | 'account';
+export type SecurityModalTab = 'posture' | 'account';
 export type SyncStatus = 'idle' | 'syncing' | 'synced' | 'error';
 
 export interface SsoBannerState {

@@ -26,6 +26,14 @@ export function useDialogA11y(
   const initialFocusRef = useRef<HTMLButtonElement | null>(null);
   const previousActiveRef = useRef<HTMLElement | null>(null);
 
+  const onCloseRef = useRef(onClose);
+  const canCloseRef = useRef(canClose);
+
+  useEffect(() => {
+    onCloseRef.current = onClose;
+    canCloseRef.current = canClose;
+  }, [onClose, canClose]);
+
   useEffect(() => {
     if (!open) return;
 
@@ -36,6 +44,13 @@ export function useDialogA11y(
     document.body.style.overflow = 'hidden';
 
     const focusTimer = window.setTimeout(() => {
+      if (
+        containerRef.current &&
+        document.activeElement instanceof HTMLElement &&
+        containerRef.current.contains(document.activeElement)
+      ) {
+        return;
+      }
       if (initialFocusRef.current) {
         initialFocusRef.current.focus();
       } else {
@@ -46,10 +61,10 @@ export function useDialogA11y(
 
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
-        if (canClose) {
+        if (canCloseRef.current) {
           event.preventDefault();
           event.stopPropagation();
-          onClose();
+          onCloseRef.current();
         }
         return;
       }
@@ -83,7 +98,7 @@ export function useDialogA11y(
       document.body.style.overflow = prevOverflow;
       previousActiveRef.current?.focus();
     };
-  }, [open, onClose, canClose]);
+  }, [open]);
 
   return { containerRef, initialFocusRef };
 }

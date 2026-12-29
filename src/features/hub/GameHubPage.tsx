@@ -83,11 +83,11 @@ export function GameHubPage({ onOpenMap }: GameHubPageProps) {
             <button
               type="button"
               onClick={() => openSecurityModal('posture')}
-              aria-label={isPt ? 'Segurança e CVSS' : 'Security & CVSS'}
+              aria-label={isPt ? 'Centro de Segurança' : 'Security Center'}
               className="inline-flex items-center gap-1.5 rounded-full border border-[#10B981]/30 bg-[#10B981]/10 px-2.5 py-1.5 text-xs font-semibold text-[#6EE7B7] transition-colors hover:border-[#10B981]/60 hover:bg-[#10B981]/18 sm:px-3"
             >
               <ShieldCheck className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
-              <span className="hidden md:inline">{isPt ? 'Segurança / CVSS' : 'Security / CVSS'}</span>
+              <span className="hidden md:inline">{isPt ? 'Segurança' : 'Security'}</span>
             </button>
 
             <button

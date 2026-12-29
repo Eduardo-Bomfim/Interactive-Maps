@@ -186,8 +186,8 @@ export function MapHudBar({
           <button
             type="button"
             onClick={() => openSecurityModal('posture')}
-            aria-label={isPt ? 'Segurança e CVSS' : 'Security & CVSS'}
-            title={isPt ? 'Centro de Segurança & CVSS v3.1' : 'Security Center & CVSS v3.1'}
+            aria-label={isPt ? 'Centro de Segurança' : 'Security Center'}
+            title={isPt ? 'Centro de Segurança' : 'Security Center'}
             className="hidden h-8 w-8 items-center justify-center rounded-xl border border-[#10B981]/30 bg-[#10B981]/10 text-[#34D399] transition-colors hover:border-[#10B981]/60 hover:bg-[#10B981]/20 sm:inline-flex"
           >
             <ShieldCheck className="h-4 w-4" aria-hidden="true" />

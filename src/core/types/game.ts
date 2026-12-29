@@ -26,6 +26,9 @@ export interface MarkerDefinition {
   readonly isAltSpawn?: boolean;
   readonly garageId?: string;
   readonly missableWarning?: LocalizedText;
+  readonly locationHint?: string;
+  readonly wikiUrl?: string;
+  readonly imageUrl?: string;
 }
 
 export interface MarkerCategoryDefinition {

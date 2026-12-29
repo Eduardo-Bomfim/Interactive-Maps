@@ -104,4 +104,60 @@ describe('GTA III marker media & guide coverage', () => {
       expect(stat?.withImage, `image coverage for ${category}`).toBe(expectedTotal);
     }
   });
+
+  it('maps rampage primary (*_f) to Location-*a.png and alternate (non-_f) to Location-*b.png', () => {
+    const rampages = markers.filter((m) => m.category === 'rampage');
+    expect(rampages.length).toBe(40);
+
+    const primary = rampages.filter((m) => !m.isAltSpawn);
+    const alternate = rampages.filter((m) => m.isAltSpawn === true);
+    expect(primary.length).toBe(20);
+    expect(alternate.length).toBe(20);
+
+    for (const marker of primary) {
+      expect(marker.id.endsWith('_f'), `primary id ${marker.id}`).toBe(true);
+      expect(marker.title.ptBR).not.toMatch(/Alternativo/i);
+      expect(marker.title.en).not.toMatch(/Alternate/i);
+      expect(marker.wikiUrl).toMatch(/Location-\d+a\.png$/);
+    }
+
+    for (const marker of alternate) {
+      expect(marker.id.endsWith('_f'), `alternate id ${marker.id}`).toBe(false);
+      expect(marker.title.ptBR).toMatch(/Spawn Alternativo/i);
+      expect(marker.title.en).toMatch(/Alternate Trigger/i);
+      expect(marker.wikiUrl).toMatch(/Location-\d+b\.png$/);
+    }
+  });
+
+  it('provides verified GTA III photos and wiki links for all 39 Import/Export vehicles', () => {
+    const vehicles = gta3DeGame.garages.flatMap((g) => g.vehicles);
+    expect(vehicles.length).toBe(39);
+
+    for (const vehicle of vehicles) {
+      expect(
+        vehicle.imageUrl.startsWith('https://static.wikia.nocookie.net/gtawiki/images/'),
+        `invalid imageUrl for ${vehicle.name}`
+      ).toBe(true);
+      expect(
+        vehicle.wikiUrl.startsWith('https://gta.fandom.com/wiki/'),
+        `invalid wikiUrl for ${vehicle.name}`
+      ).toBe(true);
+      expect(
+        UNRELATED_GAME_IMAGE_RE.test(vehicle.imageUrl),
+        `unrelated game image for ${vehicle.name}`
+      ).toBe(false);
+    }
+  });
+
+  it('provides detailed PT-BR and EN objectives for all 20 unique stunt jumps', () => {
+    const stunts = markers.filter((m) => m.category === 'unique_stunt');
+    expect(stunts.length).toBe(20);
+
+    for (const stunt of stunts) {
+      expect(stunt.description.ptBR, `ptBR objective for ${stunt.id}`).toMatch(/^Objetivo:/);
+      expect(stunt.description.ptBR.length, `ptBR length for ${stunt.id}`).toBeGreaterThanOrEqual(50);
+      expect(stunt.description.en, `en objective for ${stunt.id}`).toMatch(/^Objective:/);
+      expect(stunt.description.en.length, `en length for ${stunt.id}`).toBeGreaterThanOrEqual(50);
+    }
+  });
 });

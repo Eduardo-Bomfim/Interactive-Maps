@@ -1,0 +1,32 @@
+name: Bug Report
+description: Reportar um erro no mapa, UI ou parser de save
+title: "fix(<escopo>): "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Descrição do Problema
+      description: O que aconteceu e o que era esperado?
+    validations:
+      required: true
+  - type: dropdown
+    id: game
+    attributes:
+      label: Jogo
+      options:
+        - GTA III: The Definitive Edition
+        - Plataforma / Hub Geral
+    validations:
+      required: true
+  - type: input
+    id: save-format
+    attributes:
+      label: Formato de Save (se aplicável)
+      placeholder: "Ex.: PC Steam .sav (GVAS) / Classic .b"
+  - type: textarea
+    id: steps
+    attributes:
+      label: Passos para Reproduzir
+    validations:
+      required: true

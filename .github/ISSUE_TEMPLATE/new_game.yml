@@ -1,0 +1,24 @@
+name: Sugestão de Novo Jogo
+description: Propor um novo título para a arquitetura multi-game do AtlasGG
+title: "feat(games): adicionar "
+labels: ["enhancement", "new-game"]
+body:
+  - type: input
+    id: game-name
+    attributes:
+      label: Nome do Jogo
+      placeholder: "Ex.: GTA Vice City: The Definitive Edition"
+    validations:
+      required: true
+  - type: textarea
+    id: sources
+    attributes:
+      label: Fontes Públicas / Licença de Tiles e Coordenadas
+      description: Informe fontes em domínio público ou licença permissiva (não utilizamos hotlinking nem dados protegidos).
+    validations:
+      required: true
+  - type: textarea
+    id: save-support
+    attributes:
+      label: Informações sobre o Formato de Save
+      placeholder: "Extensão, formato (GVAS, JSON, binário), se é legível client-side"

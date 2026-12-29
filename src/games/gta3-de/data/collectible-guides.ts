@@ -11,801 +11,961 @@ export const GTA3_COLLECTIBLE_GUIDES: Readonly<Record<string, CollectibleGuideEn
   "hidden_package_36": {
     "hint": "Location: Torrington",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-38.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f1/HiddenPackages-GTAIII-Locations-38.png/revision/latest/scale-to-width-down/640?cb=20250215082324"
   },
   "hidden_package_78": {
     "hint": "Location: Cedar Grove",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-94.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d9/HiddenPackages-GTAIII-Locations-94.png/revision/latest/scale-to-width-down/640?cb=20250215082752"
   },
   "hidden_package_16": {
     "hint": "Location: Saint Mark's",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-9.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/30/HiddenPackages-GTAIII-Locations-9.png/revision/latest/scale-to-width-down/640?cb=20250215082153"
   },
   "hidden_package_22": {
     "hint": "Location: Harwood",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-2.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/56/HiddenPackages-GTAIII-Locations-2.png/revision/latest/scale-to-width-down/640?cb=20250215082143"
   },
   "hidden_package_26": {
     "hint": "Location: Hepburn Heights",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-13.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/ff/HiddenPackages-GTAIII-Locations-13.png/revision/latest/scale-to-width-down/640?cb=20250215082159"
   },
   "hidden_package_91": {
     "hint": "Location: Wichita Gardens",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-97.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2f/HiddenPackages-GTAIII-Locations-97.png/revision/latest/scale-to-width-down/640?cb=20250215082758"
   },
   "hidden_package_96": {
     "hint": "Location: Francis International Airport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-74.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9b/HiddenPackages-GTAIII-Locations-74.png/revision/latest/scale-to-width-down/640?cb=20250215082643"
   },
   "hidden_package_17": {
     "hint": "Location: Hepburn Heights",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-12.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c9/HiddenPackages-GTAIII-Locations-12.png/revision/latest/scale-to-width-down/640?cb=20250215082157"
   },
   "hidden_package_82": {
     "hint": "Location: Cochrane Dam",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-82.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c7/HiddenPackages-GTAIII-Locations-82.png/revision/latest/scale-to-width-down/640?cb=20250215082725"
   },
   "hidden_package_09": {
     "hint": "Location: Red Light District",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-15.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/66/HiddenPackages-GTAIII-Locations-15.png/revision/latest/scale-to-width-down/640?cb=20250215082202"
   },
   "hidden_package_25": {
     "hint": "Location: Trenton",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-25.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/95/HiddenPackages-GTAIII-Locations-25.png/revision/latest/scale-to-width-down/640?cb=20250215082301"
   },
   "hidden_package_51": {
     "hint": "Location: Newport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-51.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/20/HiddenPackages-GTAIII-Locations-51.png/revision/latest/scale-to-width-down/640?cb=20250215082506"
   },
   "hidden_package_53": {
     "hint": "Location: Bedford Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-39.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9c/HiddenPackages-GTAIII-Locations-39.png/revision/latest/scale-to-width-down/640?cb=20250215082327"
   },
   "hidden_package_08": {
     "hint": "Location: Red Light District",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-17.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/57/HiddenPackages-GTAIII-Locations-17.png/revision/latest/scale-to-width-down/640?cb=20250215082205"
   },
   "hidden_package_32": {
     "hint": "Location: Saint Mark's",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-8.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/32/HiddenPackages-GTAIII-Locations-8.png/revision/latest/scale-to-width-down/640?cb=20250215082151"
   },
   "hidden_package_21": {
     "hint": "Location: Atlantic Quays",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-28.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/35/HiddenPackages-GTAIII-Locations-28.png/revision/latest/scale-to-width-down/640?cb=20250215082305"
   },
   "hidden_package_74": {
     "hint": "Location: Pike Creek",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-80.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/95/HiddenPackages-GTAIII-Locations-80.png/revision/latest/scale-to-width-down/640?cb=20250215082654"
   },
   "hidden_package_19": {
     "hint": "Location: Red Light District",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-18.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/97/HiddenPackages-GTAIII-Locations-18.png/revision/latest/scale-to-width-down/640?cb=20250215082206"
   },
   "hidden_package_18": {
     "hint": "Location: Saint Mark's",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-11.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/83/HiddenPackages-GTAIII-Locations-11.png/revision/latest/scale-to-width-down/640?cb=20250215082156"
   },
   "hidden_package_83": {
     "hint": "Location: Cochrane Dam",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-91.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/70/HiddenPackages-GTAIII-Locations-91.png/revision/latest/scale-to-width-down/640?cb=20250215082746"
   },
   "hidden_package_13": {
     "hint": "Location: Harwood",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-1.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c8/HiddenPackages-GTAIII-Locations-1.png/revision/latest/scale-to-width-down/640?cb=20250215082141"
   },
   "hidden_package_11": {
     "hint": "Location: Portland Beach",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-6.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/b9/HiddenPackages-GTAIII-Locations-6.png/revision/latest/scale-to-width-down/640?cb=20250215082149"
   },
   "hidden_package_87": {
     "hint": "Location: Wichita Gardens",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-96.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/65/HiddenPackages-GTAIII-Locations-96.png/revision/latest/scale-to-width-down/640?cb=20250215082755"
   },
   "hidden_package_75": {
     "hint": "Location: Cedar Grove",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-92.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/6d/HiddenPackages-GTAIII-Locations-92.png/revision/latest/scale-to-width-down/640?cb=20250215082748"
   },
   "hidden_package_68": {
     "hint": "Location: Newport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-34.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/48/HiddenPackages-GTAIII-Locations-34.png/revision/latest/scale-to-width-down/640?cb=20250215082317"
   },
   "hidden_package_100": {
     "hint": "Location: Francis International Airport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-72.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9c/HiddenPackages-GTAIII-Locations-72.png/revision/latest/scale-to-width-down/640?cb=20250215082640"
   },
   "hidden_package_28": {
     "hint": "Location: Trenton",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-26.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/b0/HiddenPackages-GTAIII-Locations-26.png/revision/latest/scale-to-width-down/640?cb=20250215082302"
   },
   "hidden_package_92": {
     "hint": "Location: Wichita Gardens",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-99.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/6d/HiddenPackages-GTAIII-Locations-99.png/revision/latest/scale-to-width-down/640?cb=20250215082802"
   },
   "hidden_package_97": {
     "hint": "Location: Francis International Airport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-70.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/34/HiddenPackages-GTAIII-Locations-70.png/revision/latest/scale-to-width-down/640?cb=20250215082637"
   },
   "hidden_package_47": {
     "hint": "Location: Torrington",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-49.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/cc/HiddenPackages-GTAIII-Locations-49.png/revision/latest/scale-to-width-down/640?cb=20250215082501"
   },
   "hidden_package_14": {
     "hint": "Location: Saint Mark's",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-3.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/10/HiddenPackages-GTAIII-Locations-3.png/revision/latest/scale-to-width-down/640?cb=20250215082144"
   },
   "hidden_package_45": {
     "hint": "Location: Torrington",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-37.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/16/HiddenPackages-GTAIII-Locations-37.png/revision/latest/scale-to-width-down/640?cb=20250215082321"
   },
   "hidden_package_85": {
     "hint": "Location: Pike Creek",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-85.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c5/HiddenPackages-GTAIII-Locations-85.png/revision/latest/scale-to-width-down/640?cb=20250215082731"
   },
   "hidden_package_24": {
     "hint": "Location: Trenton",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-30.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/56/HiddenPackages-GTAIII-Locations-30.png/revision/latest/scale-to-width-down/640?cb=20250215082311"
   },
   "hidden_package_06": {
     "hint": "Location: Chinatown",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-20.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/89/HiddenPackages-GTAIII-Locations-20.png/revision/latest/scale-to-width-down/640?cb=20250215082209"
   },
   "hidden_package_02": {
     "hint": "Location: Chinatown",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-21.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/6b/HiddenPackages-GTAIII-Locations-21.png/revision/latest/scale-to-width-down/640?cb=20250215082255"
   },
   "hidden_package_20": {
     "hint": "Location: Trenton",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-24.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/26/HiddenPackages-GTAIII-Locations-24.png/revision/latest/scale-to-width-down/640?cb=20250215082300"
   },
   "hidden_package_59": {
     "hint": "Location: Rockford",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-60.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/3a/HiddenPackages-GTAIII-Locations-60.png/revision/latest/scale-to-width-down/640?cb=20250215082527"
   },
   "hidden_package_66": {
     "hint": "Location: Bedford Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-47.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c0/HiddenPackages-GTAIII-Locations-47.png/revision/latest/scale-to-width-down/640?cb=20250215082453"
   },
   "hidden_package_33": {
     "hint": "Location: Portland",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-52.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/1f/HiddenPackages-GTAIII-Locations-52.png/revision/latest/scale-to-width-down/640?cb=20250215082508"
   },
   "hidden_package_38": {
     "hint": "Location: Rockford",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-58.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/be/HiddenPackages-GTAIII-Locations-58.png/revision/latest/scale-to-width-down/640?cb=20250215082523"
   },
   "hidden_package_73": {
     "hint": "Location: Pike Creek",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-81.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/0d/HiddenPackages-GTAIII-Locations-81.png/revision/latest/scale-to-width-down/640?cb=20250215082723"
   },
   "hidden_package_10": {
     "hint": "Location: Hepburn Heights",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-14.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2d/HiddenPackages-GTAIII-Locations-14.png/revision/latest/scale-to-width-down/640?cb=20250215082200"
   },
   "hidden_package_55": {
     "hint": "Location: Belleville Park",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-67.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2d/HiddenPackages-GTAIII-Locations-67.png/revision/latest/scale-to-width-down/640?cb=20250215082632"
   },
   "hidden_package_37": {
     "hint": "Location: Aspatria",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-63.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/fc/HiddenPackages-GTAIII-Locations-63.png/revision/latest/scale-to-width-down/640?cb=20250215082622"
   },
   "hidden_package_15": {
     "hint": "Location: Saint Mark's",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-10.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/93/HiddenPackages-GTAIII-Locations-10.png/revision/latest/scale-to-width-down/640?cb=20250215082154"
   },
   "hidden_package_35": {
     "hint": "Location: Fort Staunton",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-56.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e8/HiddenPackages-GTAIII-Locations-56.png/revision/latest/scale-to-width-down/640?cb=20250215082517"
   },
   "hidden_package_48": {
     "hint": "Location: Torrington",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-36.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/b3/HiddenPackages-GTAIII-Locations-36.png/revision/latest/scale-to-width-down/640?cb=20250215082320"
   },
   "hidden_package_84": {
     "hint": "Location: Pike Creek",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-84.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7b/HiddenPackages-GTAIII-Locations-84.png/revision/latest/scale-to-width-down/640?cb=20250215082728"
   },
   "hidden_package_04": {
     "hint": "Location: Callahan Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-32.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/fd/HiddenPackages-GTAIII-Locations-32.png/revision/latest/scale-to-width-down/640?cb=20250215082314"
   },
   "hidden_package_57": {
     "hint": "Location: Fort Staunton",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-57.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/fb/HiddenPackages-GTAIII-Locations-57.png/revision/latest/scale-to-width-down/640?cb=20250215082521"
   },
   "hidden_package_29": {
     "hint": "Location: Portland Harbor",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-27.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/bc/HiddenPackages-GTAIII-Locations-27.png/revision/latest/scale-to-width-down/640?cb=20250215082304"
   },
   "hidden_package_54": {
     "hint": "Location: Newport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-33.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/6a/HiddenPackages-GTAIII-Locations-33.png/revision/latest/scale-to-width-down/640?cb=20250215082315"
   },
   "hidden_package_49": {
     "hint": "Location: Newport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-53.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/db/HiddenPackages-GTAIII-Locations-53.png/revision/latest/scale-to-width-down/640?cb=20250215082510"
   },
   "hidden_package_72": {
     "hint": "Location: Pike Creek",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-86.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c5/HiddenPackages-GTAIII-Locations-86.png/revision/latest/scale-to-width-down/640?cb=20250215082734"
   },
   "hidden_package_62": {
     "hint": "Location: Belleville Park",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-64.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f3/HiddenPackages-GTAIII-Locations-64.png/revision/latest/scale-to-width-down/640?cb=20250215082625"
   },
   "hidden_package_81": {
     "hint": "Location: Cochrane Dam",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-90.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e8/HiddenPackages-GTAIII-Locations-90.png/revision/latest/scale-to-width-down/640?cb=20250215082744"
   },
   "hidden_package_42": {
     "hint": "Location: Bedford Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-42.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f6/HiddenPackages-GTAIII-Locations-42.png/revision/latest/scale-to-width-down/640?cb=20250215082443"
   },
   "hidden_package_69": {
     "hint": "Location: Bedford Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-46.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2b/HiddenPackages-GTAIII-Locations-46.png/revision/latest/scale-to-width-down/640?cb=20250215082451"
   },
   "hidden_package_07": {
     "hint": "Location: Red Light District",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-16.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c0/HiddenPackages-GTAIII-Locations-16.png/revision/latest/scale-to-width-down/640?cb=20250215082203"
   },
   "hidden_package_52": {
     "hint": "Location: Torrington",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-50.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/12/HiddenPackages-GTAIII-Locations-50.png/revision/latest/scale-to-width-down/640?cb=20250215082504"
   },
   "hidden_package_71": {
     "hint": "Location: Cochrane Dam",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-87.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d9/HiddenPackages-GTAIII-Locations-87.png/revision/latest/scale-to-width-down/640?cb=20250215082738"
   },
   "hidden_package_27": {
     "hint": "Location: Callahan Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-31.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/0b/HiddenPackages-GTAIII-Locations-31.png/revision/latest/scale-to-width-down/640?cb=20250215082312"
   },
   "hidden_package_46": {
     "hint": "Location: Torrington",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-48.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7b/HiddenPackages-GTAIII-Locations-48.png/revision/latest/scale-to-width-down/640?cb=20250215082455"
   },
   "hidden_package_05": {
     "hint": "Location: Chinatown",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-22.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/38/HiddenPackages-GTAIII-Locations-22.png/revision/latest/scale-to-width-down/640?cb=20250215082256"
   },
   "hidden_package_60": {
     "hint": "Location: Liberty Campus",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-61.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2b/HiddenPackages-GTAIII-Locations-61.png/revision/latest/scale-to-width-down/640?cb=20250215082617"
   },
   "hidden_package_58": {
     "hint": "Location: Bedford Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-44.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/18/HiddenPackages-GTAIII-Locations-44.png/revision/latest/scale-to-width-down/640?cb=20250215082447"
   },
   "hidden_package_40": {
     "hint": "Location: Belleville Park",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-68.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/bc/HiddenPackages-GTAIII-Locations-68.png/revision/latest/scale-to-width-down/640?cb=20250215082634"
   },
   "hidden_package_64": {
     "hint": "Location: Belleville Park",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-65.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/0f/HiddenPackages-GTAIII-Locations-65.png/revision/latest/scale-to-width-down/640?cb=20250215082628"
   },
   "hidden_package_01": {
     "hint": "Location: Atlantic Quays",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-29.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/4c/HiddenPackages-GTAIII-Locations-29.png/revision/latest/scale-to-width-down/640?cb=20250215082308"
   },
   "hidden_package_63": {
     "hint": "Location: Shoreside Vale",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-69.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a5/HiddenPackages-GTAIII-Locations-69.png/revision/latest/scale-to-width-down/640?cb=20250215082636"
   },
   "hidden_package_86": {
     "hint": "Location: Cedar Grove",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-100.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/b3/HiddenPackages-GTAIII-Locations-100.png/revision/latest/scale-to-width-down/640?cb=20250215082803"
   },
   "hidden_package_67": {
     "hint": "Location: Fort Staunton",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-55.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/13/HiddenPackages-GTAIII-Locations-55.png/revision/latest/scale-to-width-down/640?cb=20250215082513"
   },
   "hidden_package_44": {
     "hint": "Location: Bedford Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-40.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d5/HiddenPackages-GTAIII-Locations-40.png/revision/latest/scale-to-width-down/640?cb=20250215082332"
   },
   "hidden_package_23": {
     "hint": "Location: Portland Beach",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-7.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/48/HiddenPackages-GTAIII-Locations-7.png/revision/latest/scale-to-width-down/640?cb=20250215082150"
   },
   "hidden_package_90": {
     "hint": "Location: Wichita Gardens",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-98.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7f/HiddenPackages-GTAIII-Locations-98.png/revision/latest/scale-to-width-down/640?cb=20250215082800"
   },
   "hidden_package_39": {
     "hint": "Location: Aspatria",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-59.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/1e/HiddenPackages-GTAIII-Locations-59.png/revision/latest/scale-to-width-down/640?cb=20250215082525"
   },
   "hidden_package_99": {
     "hint": "Location: Francis International Airport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-77.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f8/HiddenPackages-GTAIII-Locations-77.png/revision/latest/scale-to-width-down/640?cb=20250215082647"
   },
   "hidden_package_76": {
     "hint": "Location: Cedar Grove",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-93.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/4d/HiddenPackages-GTAIII-Locations-93.png/revision/latest/scale-to-width-down/640?cb=20250215082750"
   },
   "hidden_package_93": {
     "hint": "Location: Francis International Airport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-73.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/0c/HiddenPackages-GTAIII-Locations-73.png/revision/latest/scale-to-width-down/640?cb=20250215082642"
   },
   "hidden_package_79": {
     "hint": "Location: Cochrane Dam",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-88.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a3/HiddenPackages-GTAIII-Locations-88.png/revision/latest/scale-to-width-down/640?cb=20250215082740"
   },
   "hidden_package_70": {
     "hint": "Location: Pike Creek",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-83.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/ad/HiddenPackages-GTAIII-Locations-83.png/revision/latest/scale-to-width-down/640?cb=20250215082726"
   },
   "hidden_package_34": {
     "hint": "Location: Belleville Park",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-66.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/5c/HiddenPackages-GTAIII-Locations-66.png/revision/latest/scale-to-width-down/640?cb=20250215082630"
   },
   "hidden_package_41": {
     "hint": "Location: Bedford Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-41.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/34/HiddenPackages-GTAIII-Locations-41.png/revision/latest/scale-to-width-down/640?cb=20250215082439"
   },
   "hidden_package_56": {
     "hint": "Location: Bedford Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-45.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/4b/HiddenPackages-GTAIII-Locations-45.png/revision/latest/scale-to-width-down/640?cb=20250215082449"
   },
   "hidden_package_80": {
     "hint": "Location: Cochrane Dam",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-89.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a7/HiddenPackages-GTAIII-Locations-89.png/revision/latest/scale-to-width-down/640?cb=20250215082742"
   },
   "hidden_package_89": {
     "hint": "Location: Francis International Airport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-71.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/af/HiddenPackages-GTAIII-Locations-71.png/revision/latest/scale-to-width-down/640?cb=20250215082639"
   },
   "hidden_package_65": {
     "hint": "Location: Torrington",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-35.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/73/HiddenPackages-GTAIII-Locations-35.png/revision/latest/scale-to-width-down/640?cb=20250215082318"
   },
   "hidden_package_50": {
     "hint": "Location: Newport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-54.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/51/HiddenPackages-GTAIII-Locations-54.png/revision/latest/scale-to-width-down/640?cb=20250215082511"
   },
   "hidden_package_43": {
     "hint": "Location: Bedford Point",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-43.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/cb/HiddenPackages-GTAIII-Locations-43.png/revision/latest/scale-to-width-down/640?cb=20250215082445"
   },
   "hidden_package_95": {
     "hint": "Location: Francis International Airport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-76.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9e/HiddenPackages-GTAIII-Locations-76.png/revision/latest/scale-to-width-down/640?cb=20250215082646"
   },
   "hidden_package_30": {
     "hint": "Location: Saint Mark's",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-5.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/17/HiddenPackages-GTAIII-Locations-5.png/revision/latest/scale-to-width-down/640?cb=20250215082147"
   },
   "hidden_package_12": {
     "hint": "Location: Saint Mark's",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-4.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d1/HiddenPackages-GTAIII-Locations-4.png/revision/latest/scale-to-width-down/640?cb=20250215082146"
   },
   "hidden_package_61": {
     "hint": "Location: Aspatria",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-62.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/69/HiddenPackages-GTAIII-Locations-62.png/revision/latest/scale-to-width-down/640?cb=20250215082619"
   },
   "hidden_package_03": {
     "hint": "Location: Portland View",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-23.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/63/HiddenPackages-GTAIII-Locations-23.png/revision/latest/scale-to-width-down/640?cb=20250215082258"
   },
   "hidden_package_77": {
     "hint": "Location: Cedar Grove",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-95.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/57/HiddenPackages-GTAIII-Locations-95.png/revision/latest/scale-to-width-down/640?cb=20250215082754"
   },
   "hidden_package_31": {
     "hint": "Location: Red Light District",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-19.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/3d/HiddenPackages-GTAIII-Locations-19.png/revision/latest/scale-to-width-down/640?cb=20250215082208"
   },
   "hidden_package_88": {
     "hint": "Location: Pike Creek",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-79.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/dd/HiddenPackages-GTAIII-Locations-79.png/revision/latest/scale-to-width-down/640?cb=20250215082650"
   },
   "hidden_package_94": {
     "hint": "Location: Francis International Airport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-78.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/4b/HiddenPackages-GTAIII-Locations-78.png/revision/latest/scale-to-width-down/640?cb=20250215082649"
   },
   "hidden_package_98": {
     "hint": "Location: Francis International Airport",
     "wikiUrl": "https://gta.fandom.com/wiki/File:HiddenPackages-GTAIII-Locations-75.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations"
+    "guideUrl": "https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/aa/HiddenPackages-GTAIII-Locations-75.png/revision/latest/scale-to-width-down/640?cb=20250215082645"
   },
   "rampage_2_f": {
     "hint": "Location: Trenton · Target: Vehicles (x13) · Weapon: Rocket Launcher · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-5a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/b7/Rampages-GTAIII-Location-5a.png/revision/latest/scale-to-width-down/640?cb=20250717232901"
   },
   "rampage_4": {
     "hint": "Location: Portland View · Target: Triads (x15) · Weapon: Uzi · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-6b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/fe/Rampages-GTAIII-Location-6b.png/revision/latest/scale-to-width-down/640?cb=20250717232908"
   },
   "rampage_3_f": {
     "hint": "Location: Saint Mark's · Target: Mafia (x20) · Weapon: AK47 · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-1a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/b/ba/Rampages-GTAIII-Location-1a.png/revision/latest/scale-to-width-down/640?cb=20250717232838"
   },
   "rampage_19": {
     "hint": "Location: Pike Creek · Target: Colombian Cartel (x20) · Weapon: Sniper Rifle · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-17b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/90/Rampages-GTAIII-Location-17b.png/revision/latest/scale-to-width-down/640?cb=20250717233010"
   },
   "rampage_10_f": {
     "hint": "Location: Liberty Campus · Target: Vehicles (x15) · Weapon: M16 · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-9a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f9/Rampages-GTAIII-Location-9a.png/revision/latest/scale-to-width-down/640?cb=20250717232918"
   },
   "rampage_12_f": {
     "hint": "Location: Newport · Target: Yakuza (x16) · Weapon: Molotov Cocktails · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-10a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7b/Rampages-GTAIII-Location-10a.png/revision/latest/scale-to-width-down/640?cb=20250717232922"
   },
   "rampage_6": {
     "hint": "Location: Trenton · Target: Vehicles (x10) · Weapon: Grenades · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-3b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/99/Rampages-GTAIII-Location-3b.png/revision/latest/scale-to-width-down/640?cb=20250717232855"
   },
   "rampage_9_f": {
     "hint": "Location: Belleville Park · Target: Vehicles (x8) · Weapon: Shotgun · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-7a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/92/Rampages-GTAIII-Location-7a.png/revision/latest/scale-to-width-down/640?cb=20250717232911"
   },
   "rampage_14_f": {
     "hint": "Location: Cedar Grove · Target: Colombian Cartel (x20) · Weapon: Flamethrower · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-18a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/0d/Rampages-GTAIII-Location-18a.png/revision/latest/scale-to-width-down/640?cb=20250717233012"
   },
   "rampage_3": {
     "hint": "Location: Saint Mark's · Target: Mafia (x20) · Weapon: AK47 · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-1b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/af/Rampages-GTAIII-Location-1b.png/revision/latest/scale-to-width-down/640?cb=20250717232841"
   },
   "rampage_18_f": {
     "hint": "Location: Pike Creek · Target: Vehicles (x7) · Weapon: Uzi (Drive-by only) · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-15a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e3/Rampages-GTAIII-Location-15a.png/revision/latest/scale-to-width-down/640?cb=20250717232952"
   },
   "rampage_6_f": {
     "hint": "Location: Saint Mark's · Target: Vehicles (x10) · Weapon: Grenades · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-3a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/63/Rampages-GTAIII-Location-3a.png/revision/latest/scale-to-width-down/640?cb=20250717232852"
   },
   "rampage_11_f": {
     "hint": "Location: Bedford Point · Target: Yardies (x30) · Weapon: Rocket Launcher · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-13a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f0/Rampages-GTAIII-Location-13a.png/revision/latest/scale-to-width-down/640?cb=20250717232942"
   },
   "rampage_12": {
     "hint": "Location: Newport · Target: Yakuza (x16) · Weapon: Molotov Cocktails · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-10b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c3/Rampages-GTAIII-Location-10b.png/revision/latest/scale-to-width-down/640?cb=20250717232925"
   },
   "rampage_9": {
     "hint": "Location: Belleville Park · Target: Vehicles (x8) · Weapon: Shotgun · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-7b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/57/Rampages-GTAIII-Location-7b.png/revision/latest/scale-to-width-down/640?cb=20250717232913"
   },
   "rampage_4_f": {
     "hint": "Location: Chinatown · Target: Triads (x15) · Weapon: Uzi · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-6a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/cb/Rampages-GTAIII-Location-6a.png/revision/latest/scale-to-width-down/640?cb=20250717232906"
   },
   "rampage_19_f": {
     "hint": "Location: Pike Creek · Target: Colombian Cartel (x20) · Weapon: Sniper Rifle · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-17a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e0/Rampages-GTAIII-Location-17a.png/revision/latest/scale-to-width-down/640?cb=20250717233005"
   },
   "rampage_5_f": {
     "hint": "Location: Trenton · Target: Triads (x20) · Weapon: Shotgun · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-4a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9e/Rampages-GTAIII-Location-4a.png/revision/latest/scale-to-width-down/640?cb=20250717232857"
   },
   "rampage_13_f": {
     "hint": "Location: Belleville Park · Target: Yardies (x25) · Weapon: Grenades · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-8a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/48/Rampages-GTAIII-Location-8a.png/revision/latest/scale-to-width-down/640?cb=20250717232915"
   },
   "rampage_15_f": {
     "hint": "Location: Wichita Gardens · Target: Hoods (x20) · Weapon: Shotgun · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-19a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/31/Rampages-GTAIII-Location-19a.png/revision/latest/scale-to-width-down/640?cb=20250717233016"
   },
   "rampage_7_f": {
     "hint": "Location: Torrington · Target: Yardies (x17; Headshots only) · Weapon: Sniper Rifle · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-11a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/63/Rampages-GTAIII-Location-11a.png/revision/latest/scale-to-width-down/640?cb=20250717232927"
   },
   "rampage_10": {
     "hint": "Location: Fort Staunton · Target: Vehicles (x15) · Weapon: M16 · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-9b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e1/Rampages-GTAIII-Location-9b.png/revision/latest/scale-to-width-down/640?cb=20250717232920"
   },
   "rampage_20": {
     "hint": "Location: Wichita Gardens · Target: Hoods (x20; Headshots only) · Weapon: M16 · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-20b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/38/Rampages-GTAIII-Location-20b.png/revision/latest/scale-to-width-down/640?cb=20250717233022"
   },
   "rampage_14": {
     "hint": "Location: Cochrane Dam · Target: Colombian Cartel (x20) · Weapon: Flamethrower · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-18b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/4f/Rampages-GTAIII-Location-18b.png/revision/latest/scale-to-width-down/640?cb=20250717233014"
   },
   "rampage_18": {
     "hint": "Location: Cochrane Dam · Target: Vehicles (x7) · Weapon: Uzi (Drive-by only) · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-15b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/3b/Rampages-GTAIII-Location-15b.png/revision/latest/scale-to-width-down/640?cb=20250717232955"
   },
   "rampage_15": {
     "hint": "Location: Fracis International Airport · Target: Hoods (x20) · Weapon: Shotgun · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-19b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e9/Rampages-GTAIII-Location-19b.png/revision/latest/scale-to-width-down/640?cb=20250717233018"
   },
   "rampage_1": {
     "hint": "Location: Chinatown · Target: Diablos (x30) · Weapon: M16 · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-2b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/77/Rampages-GTAIII-Location-2b.png/revision/latest/scale-to-width-down/640?cb=20250717232846"
   },
   "rampage_16_f": {
     "hint": "Location: Pike Creek · Target: Vehicles (x15) · Weapon: Rocket Launcher · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-16a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/9e/Rampages-GTAIII-Location-16a.png/revision/latest/scale-to-width-down/640?cb=20250717233000"
   },
   "rampage_8_f": {
     "hint": "Location: Bedford Point · Target: Yakuza (x25) · Weapon: Flamethrower · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-12a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c7/Rampages-GTAIII-Location-12a.png/revision/latest/scale-to-width-down/640?cb=20250717232937"
   },
   "rampage_13": {
     "hint": "Location: Liberty Campus · Target: Yardies (x25) · Weapon: Grenades · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-8b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d6/Rampages-GTAIII-Location-8b.png/revision/latest/scale-to-width-down/640?cb=20250717232916"
   },
   "rampage_11": {
     "hint": "Location: Bedford Point · Target: Yardies (x30) · Weapon: Rocket Launcher · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-13b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/77/Rampages-GTAIII-Location-13b.png/revision/latest/scale-to-width-down/640?cb=20250717232945"
   },
   "rampage_17_f": {
     "hint": "Location: Francis International Airport · Target: Colombian Cartel (x20) · Weapon: N/A (Vehicle only) · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-14a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e1/Rampages-GTAIII-Location-14a.png/revision/latest/scale-to-width-down/640?cb=20250717232947"
   },
   "rampage_1_f": {
     "hint": "Location: Red Light District · Target: Diablos (x30) · Weapon: M16 · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-2a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/da/Rampages-GTAIII-Location-2a.png/revision/latest/scale-to-width-down/640?cb=20250717232843"
   },
   "rampage_5": {
     "hint": "Location: Portland View · Target: Triads (x20) · Weapon: Shotgun · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-4b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/15/Rampages-GTAIII-Location-4b.png/revision/latest/scale-to-width-down/640?cb=20250717232859"
   },
   "rampage_20_f": {
     "hint": "Location: Wichita Gardens · Target: Hoods (x20; Headshots only) · Weapon: M16 · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-20a.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/ad/Rampages-GTAIII-Location-20a.png/revision/latest/scale-to-width-down/640?cb=20250717233020"
   },
   "rampage_8": {
     "hint": "Location: Bedford Point · Target: Yakuza (x25) · Weapon: Flamethrower · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-12b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/5/52/Rampages-GTAIII-Location-12b.png/revision/latest/scale-to-width-down/640?cb=20250717232940"
   },
   "rampage_7": {
     "hint": "Location: Torrington · Target: Yardies (x17; Headshots only) · Weapon: Sniper Rifle · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-11b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/d6/Rampages-GTAIII-Location-11b.png/revision/latest/scale-to-width-down/640?cb=20250717232933"
   },
   "rampage_2": {
     "hint": "Location: Callahan Point · Target: Vehicles (x13) · Weapon: Rocket Launcher · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-5b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/81/Rampages-GTAIII-Location-5b.png/revision/latest/scale-to-width-down/640?cb=20250717232904"
   },
   "rampage_16": {
     "hint": "Location: Pike Creek · Target: Vehicles (x15) · Weapon: Rocket Launcher · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-16b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/46/Rampages-GTAIII-Location-16b.png/revision/latest/scale-to-width-down/640?cb=20250717233003"
   },
   "rampage_17": {
     "hint": "Location: Pike Creek · Target: Colombian Cartel (x20) · Weapon: N/A (Vehicle only) · Time Limit: 2:00",
     "wikiUrl": "https://gta.fandom.com/wiki/File:Rampages-GTAIII-Location-14b.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Rampages_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/91/Rampages-GTAIII-Location-14b.png/revision/latest/scale-to-width-down/640?cb=20250717232949"
   },
   "unique_stunt_13": {
     "hint": "Location: Francis International Airport · Direction: West",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-17.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/ac/UniqueStuntJumps-GTAIII-Locations-17.png/revision/latest/scale-to-width-down/640?cb=20250604143721"
   },
   "unique_stunt_12": {
     "hint": "Location: Bedford Point · Direction: West",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-12.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/4/43/UniqueStuntJumps-GTAIII-Locations-12.png/revision/latest/scale-to-width-down/640?cb=20250604143714"
   },
   "unique_stunt_19": {
     "hint": "Location: Pike Creek · Direction: South",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-15.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/8e/UniqueStuntJumps-GTAIII-Locations-15.png/revision/latest/scale-to-width-down/640?cb=20250604143718"
   },
   "unique_stunt_4": {
     "hint": "Location: Atlantic Quays · Direction: East",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-8.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/7/7a/UniqueStuntJumps-GTAIII-Locations-8.png/revision/latest/scale-to-width-down/640?cb=20250604143709"
   },
   "unique_stunt_3": {
     "hint": "Location: Chinatown · Direction: North",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-1.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/af/UniqueStuntJumps-GTAIII-Locations-1.png/revision/latest/scale-to-width-down/640?cb=20250604143659"
   },
   "unique_stunt_20": {
     "hint": "Location: Cedar Grove · Direction: West",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-13.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/8/8d/UniqueStuntJumps-GTAIII-Locations-13.png/revision/latest/scale-to-width-down/640?cb=20250604143715"
   },
   "unique_stunt_10": {
     "hint": "Location: Newport · Direction: South",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-11.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/2b/UniqueStuntJumps-GTAIII-Locations-11.png/revision/latest/scale-to-width-down/640?cb=20250604143713"
   },
   "unique_stunt_9": {
     "hint": "Location: Newport · Direction: South",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-9.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/29/UniqueStuntJumps-GTAIII-Locations-9.png/revision/latest/scale-to-width-down/640?cb=20250604143710"
   },
   "unique_stunt_8": {
     "hint": "Location: Chinatown · Direction: North",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-2.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/3e/UniqueStuntJumps-GTAIII-Locations-2.png/revision/latest/scale-to-width-down/640?cb=20250604143700"
   },
   "unique_stunt_14": {
     "hint": "Location: Francis International Airport · Direction: North",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-18.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/3/38/UniqueStuntJumps-GTAIII-Locations-18.png/revision/latest/scale-to-width-down/640?cb=20250604143722"
   },
   "unique_stunt_6": {
     "hint": "Location: Trenton · Direction: West",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-6.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/9/97/UniqueStuntJumps-GTAIII-Locations-6.png/revision/latest/scale-to-width-down/640?cb=20250604143705"
   },
   "unique_stunt_7": {
     "hint": "Location: Portland Harbor · Direction: South",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-5.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/15/UniqueStuntJumps-GTAIII-Locations-5.png/revision/latest/scale-to-width-down/640?cb=20250604143704"
   },
   "unique_stunt_17": {
     "hint": "Location: Wichita Gardens · Direction: North",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-16.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/1/10/UniqueStuntJumps-GTAIII-Locations-16.png/revision/latest/scale-to-width-down/640?cb=20250604143720"
   },
   "unique_stunt_5": {
     "hint": "Location: Atlantic Quays · Direction: West",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-7.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/c/c9/UniqueStuntJumps-GTAIII-Locations-7.png/revision/latest/scale-to-width-down/640?cb=20250604143707"
   },
   "unique_stunt_2": {
     "hint": "Location: Callahan Bridge · Direction: East",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-4.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/e/e3/UniqueStuntJumps-GTAIII-Locations-4.png/revision/latest/scale-to-width-down/640?cb=20250604143703"
   },
   "unique_stunt_18": {
     "hint": "Location: Pike Creek · Direction: East",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-14.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/a6/UniqueStuntJumps-GTAIII-Locations-14.png/revision/latest/scale-to-width-down/640?cb=20250604143717"
   },
   "unique_stunt_11": {
     "hint": "Location: Newport · Direction: Southwest",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-10.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/2/24/UniqueStuntJumps-GTAIII-Locations-10.png/revision/latest/scale-to-width-down/640?cb=20250604143711"
   },
   "unique_stunt_1": {
     "hint": "Location: Callahan Bridge · Direction: East",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-3.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/6a/UniqueStuntJumps-GTAIII-Locations-3.png/revision/latest/scale-to-width-down/640?cb=20250604143701"
   },
   "unique_stunt_16": {
     "hint": "Location: Francis International Airport · Direction: East",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-20.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/a/af/UniqueStuntJumps-GTAIII-Locations-20.png/revision/latest/scale-to-width-down/640?cb=20250604143725"
   },
   "unique_stunt_15": {
     "hint": "Location: Francis International Airport · Direction: East",
     "wikiUrl": "https://gta.fandom.com/wiki/File:UniqueStuntJumps-GTAIII-Locations-19.png",
-    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III"
+    "guideUrl": "https://gta.fandom.com/wiki/Unique_Stunt_Jumps_in_GTA_III",
+    "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/6/6e/UniqueStuntJumps-GTAIII-Locations-19.png/revision/latest/scale-to-width-down/640?cb=20250604143723"
   }
 } as const;

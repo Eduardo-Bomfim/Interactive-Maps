@@ -12,7 +12,7 @@ AtlasGG is built on top of open-source software and public-domain community data
 
 - **Source:** [GTA Wiki (Fandom)](https://gta.fandom.com/wiki/Hidden_Packages_in_GTA_III/locations)
 - **License:** Creative Commons Attribution-ShareAlike 3.0 (CC-BY-SA 3.0)
-- **Usage:** Public MediaWiki API metadata (`locationHint` landmarks, targets, directions, and direct links to the official wiki reference screenshot pages) for all 160 collectibles (100 Hidden Packages, 40 Rampage triggers, 20 Unique Stunt Jumps). No Cloudflare-gated images are hotlinked or scraped; optional user-supplied local images are supported under `public/screenshots/gta3/`.
+- **Usage:** Public MediaWiki API metadata (`locationHint` landmarks, targets, directions, direct links, and official 640px `thumburl` references loaded lazily with `referrerPolicy="no-referrer"` and attribution) for all 160 collectibles (100 Hidden Packages, 40 Rampage triggers, 20 Unique Stunt Jumps). Local self-hosted overrides under `public/screenshots/gta3/` are automatically preferred when present.
 
 ## GTA III Save File Structure Reference
 

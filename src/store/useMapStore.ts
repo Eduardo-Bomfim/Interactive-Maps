@@ -474,6 +474,34 @@ export const useMapStore = create<MapStoreState>()(
     }),
     {
       name: 'atlasgg-v1',
+      version: 2,
+      migrate: (persistedState: unknown, version: number) => {
+        if (typeof persistedState !== 'object' || persistedState === null) {
+          return persistedState;
+        }
+        const state = persistedState as Partial<MapStoreState>;
+        if (version < 2) {
+          const addedDefaults = [
+            'districts',
+            'subway',
+            'police_stations',
+            'fire_stations',
+            'hospitals',
+            'main_missions',
+            'phone_missions',
+            'ammunations',
+            'bomb_shops',
+          ];
+          const existing = Array.isArray(state.visibleCategories)
+            ? state.visibleCategories
+            : DEFAULT_VISIBLE_CATEGORIES;
+          return {
+            ...state,
+            visibleCategories: Array.from(new Set([...existing, ...addedDefaults])),
+          };
+        }
+        return state;
+      },
       partialize: (state) => ({
         activeGameId: state.activeGameId,
         locale: state.locale,

@@ -77,6 +77,7 @@ export interface TranslationDictionary {
     readonly groupLabels: {
       readonly collectibles: string;
       readonly challenges: string;
+      readonly world: string;
       readonly pickups: string;
       readonly services: string;
       readonly custom: string;
@@ -315,9 +316,10 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       confirm: 'Resetar',
       groupLabels: {
         collectibles: 'Colecionáveis 100%',
-        challenges: 'Desafios',
+        challenges: 'Missões & Desafios',
+        world: 'Transporte, Emergência & Distritos',
         pickups: 'Sobrevivência & Pickups',
-        services: 'Serviços & Armas',
+        services: 'Serviços & Lojas',
         custom: 'Meus Pinos',
       },
       customPinsTitle: 'Pinos Personalizados',
@@ -562,9 +564,10 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       confirm: 'Reset',
       groupLabels: {
         collectibles: '100% Collectibles',
-        challenges: 'Challenges',
+        challenges: 'Missions & Challenges',
+        world: 'Transit, Emergency & Districts',
         pickups: 'Survival & Pickups',
-        services: 'Services & Weapons',
+        services: 'Services & Shops',
         custom: 'My Pins',
       },
       customPinsTitle: 'Custom Pins',

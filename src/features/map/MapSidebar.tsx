@@ -50,8 +50,9 @@ interface MapSidebarProps {
 const GROUP_ORDER: readonly MarkerGroupId[] = [
   'collectibles',
   'challenges',
-  'pickups',
+  'world',
   'services',
+  'pickups',
 ] as const;
 
 export function MapSidebar({

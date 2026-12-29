@@ -1,4 +1,5 @@
 import { describe, it, expect } from 'vitest';
+import { computeCompletionistSummary } from '@/features/map/marker-icons';
 import { gta3DeGame } from '@/games/gta3-de';
 
 const EXPECTED_CATEGORY_COUNTS: Readonly<Record<string, number>> = {
@@ -6,13 +7,20 @@ const EXPECTED_CATEGORY_COUNTS: Readonly<Record<string, number>> = {
   rampage: 40,
   unique_stunt: 20,
   challenges: 8,
+  main_missions: 11,
+  phone_missions: 4,
+  districts: 24,
+  subway: 8,
+  police_stations: 3,
+  hospitals: 3,
+  fire_stations: 3,
   health: 37,
   bodyarmour: 22,
   bribe: 25,
   adrenaline: 14,
   safehouses: 3,
   bomb_shops: 3,
-  ammunations: 3,
+  ammunations: 4,
   paynsprays: 3,
   garages: 3,
   weapons: 27,
@@ -24,12 +32,18 @@ const UNRELATED_GAME_IMAGE_RE =
 describe('GTA III marker media & guide coverage', () => {
   const markers = gta3DeGame.markers;
 
-  it('contains exactly 308 markers across all 14 categories', () => {
-    expect(markers.length).toBe(308);
-    expect(Object.keys(EXPECTED_CATEGORY_COUNTS).length).toBe(14);
+  it('contains exactly 365 markers across all 21 categories', () => {
+    expect(markers.length).toBe(365);
+    expect(Object.keys(EXPECTED_CATEGORY_COUNTS).length).toBe(21);
   });
 
-  it('provides non-empty imageUrl, wikiUrl, and locationHint for every single marker (308/308)', () => {
+  it('keeps the 100% completionist denominator fixed at 148 objectives', () => {
+    const summary = computeCompletionistSummary(gta3DeGame, new Set());
+    expect(summary.total).toBe(148);
+    expect(summary.collected).toBe(0);
+  });
+
+  it('provides non-empty imageUrl, wikiUrl, and locationHint for every single marker (365/365)', () => {
     const missingImage: string[] = [];
     const missingWiki: string[] = [];
     const missingHint: string[] = [];
@@ -83,7 +97,7 @@ describe('GTA III marker media & guide coverage', () => {
     expect(invalidUrls).toEqual([]);
   });
 
-  it('achieves 100% image coverage in all 14 categories with expected counts', () => {
+  it('achieves 100% image coverage in all 21 categories with expected counts', () => {
     const byCategory = new Map<string, { total: number; withImage: number }>();
 
     for (const marker of markers) {
@@ -95,7 +109,7 @@ describe('GTA III marker media & guide coverage', () => {
       byCategory.set(marker.category, current);
     }
 
-    expect(byCategory.size).toBe(14);
+    expect(byCategory.size).toBe(21);
 
     for (const [category, expectedTotal] of Object.entries(EXPECTED_CATEGORY_COUNTS)) {
       const stat = byCategory.get(category);

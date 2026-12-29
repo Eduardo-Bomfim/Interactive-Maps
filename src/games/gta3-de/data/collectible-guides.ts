@@ -1803,13 +1803,13 @@ export const GTA3_COLLECTIBLE_GUIDES: Readonly<Record<string, CollectibleGuideEn
     "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/f/f8/ImportExport-GTAIII-ShoresideVale-garage.jpg/revision/latest/scale-to-width-down/640?cb=20161116133903"
   },
   "bomb_shop_1": {
-    "hint": "Portland · Harwood · 8-Ball Autos (Timed car bomb)",
+    "hint": "Portland · Harwood · 8-Ball Autos (Ignition car bomb — $1,000)",
     "wikiUrl": "https://gta.fandom.com/wiki/File:8-BallAutos-GTA3-Harwood.jpg",
     "guideUrl": "https://gta.fandom.com/wiki/Eightballs_Autoyard",
     "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/0/00/8-BallAutos-GTA3-Harwood.jpg/revision/latest/scale-to-width-down/640?cb=20100202055344"
   },
   "bomb_shop_2": {
-    "hint": "Staunton Island · Newport · 8-Ball Autos (Ignition car bomb)",
+    "hint": "Staunton Island · Newport · 8-Ball Autos (Timed car bomb — $1,000)",
     "wikiUrl": "https://gta.fandom.com/wiki/File:8BallsAutoyard-GTAIII-Newport.jpg",
     "guideUrl": "https://gta.fandom.com/wiki/Eightballs_Autoyard",
     "imageUrl": "https://static.wikia.nocookie.net/gtawiki/images/d/dc/8BallsAutoyard-GTAIII-Newport.jpg/revision/latest/scale-to-width-down/640?cb=20220423111118"

@@ -7,11 +7,14 @@ import {
   Minus,
   PanelLeft,
   Plus,
+  ShieldCheck,
   Upload,
+  User,
   Warehouse,
 } from 'lucide-react';
 import type { GameDefinition } from '@/core/types/game';
 import { TRANSLATIONS } from '@/i18n/translations';
+import { getUserInitials, useAuthStore } from '@/store/useAuthStore';
 import { selectActiveProfile, useMapStore } from '@/store/useMapStore';
 import { countGarageVehicles } from './marker-icons';
 
@@ -47,8 +50,13 @@ export function MapHudBar({
   const sidebarOpen = useMapStore((s) => s.sidebarOpen);
   const toggleSidebar = useMapStore((s) => s.toggleSidebar);
   const profile = useMapStore(selectActiveProfile);
+  const user = useAuthStore((s) => s.user);
+  const openAuthModal = useAuthStore((s) => s.openAuthModal);
+  const openSecurityModal = useAuthStore((s) => s.openSecurityModal);
 
   const t = TRANSLATIONS[locale];
+  const isPt = locale === 'pt-BR';
+  const userInitials = getUserInitials(user);
   const garageCounts = countGarageVehicles(game, profile.garageBitmasks);
   const telemetryPct = profile.lastTelemetry?.progressPercent;
 
@@ -172,6 +180,48 @@ export function MapHudBar({
             className="font-mono-num hidden rounded-xl border border-white/10 bg-[#1B2230]/80 px-2.5 py-1.5 text-[11px] font-semibold text-[#CBD5E1] transition-colors hover:border-white/25 hover:text-white sm:inline-flex"
           >
             {locale === 'pt-BR' ? 'PT' : 'EN'}
+          </button>
+
+          {/* Security Center (sm+ keeps mobile top HUD <= 390px) */}
+          <button
+            type="button"
+            onClick={() => openSecurityModal('posture')}
+            aria-label={isPt ? 'Segurança e CVSS' : 'Security & CVSS'}
+            title={isPt ? 'Centro de Segurança & CVSS v3.1' : 'Security Center & CVSS v3.1'}
+            className="hidden h-8 w-8 items-center justify-center rounded-xl border border-[#10B981]/30 bg-[#10B981]/10 text-[#34D399] transition-colors hover:border-[#10B981]/60 hover:bg-[#10B981]/20 sm:inline-flex"
+          >
+            <ShieldCheck className="h-4 w-4" aria-hidden="true" />
+          </button>
+
+          {/* Account (sm+ keeps mobile top HUD <= 390px) */}
+          <button
+            type="button"
+            onClick={() => (user ? openSecurityModal('account') : openAuthModal('login'))}
+            aria-label={
+              user
+                ? `${isPt ? 'Conta' : 'Account'}: ${user.displayName}`
+                : isPt
+                  ? 'Entrar ou criar conta'
+                  : 'Sign in or create account'
+            }
+            title={
+              user
+                ? `${user.displayName} (${isPt ? 'Conta & Cloud Sync' : 'Account & Cloud Sync'})`
+                : isPt
+                  ? 'Entrar / Criar Conta'
+                  : 'Sign In / Create Account'
+            }
+            className={`hidden h-8 w-8 items-center justify-center rounded-xl border transition-colors sm:inline-flex ${
+              user
+                ? 'border-[#F5A623]/50 bg-[#F5A623]/20 text-[#FDE68A]'
+                : 'border-white/10 bg-[#1B2230]/80 text-[#CBD5E1] hover:border-[#F5A623]/50 hover:text-white'
+            }`}
+          >
+            {user ? (
+              <span className="font-mono-num text-[10px] font-bold">{userInitials}</span>
+            ) : (
+              <User className="h-4 w-4" aria-hidden="true" />
+            )}
           </button>
 
           {/* Shortcuts */}

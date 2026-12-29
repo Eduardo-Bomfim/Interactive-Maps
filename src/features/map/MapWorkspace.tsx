@@ -7,6 +7,7 @@ import {
   selectActiveProfile,
   useMapStore,
 } from '@/store/useMapStore';
+import { useAuthStore } from '@/store/useAuthStore';
 import { SaveTelemetryDrawer } from '../save-sync/SaveTelemetryDrawer';
 import { SaveUploadModal } from '../save-sync/SaveUploadModal';
 import { ImportExportModal } from './ImportExportModal';
@@ -37,6 +38,8 @@ export function MapWorkspace({
   openUploadInitially = false,
   onNavigateHub,
 }: MapWorkspaceProps) {
+  const authModalOpen = useAuthStore((s) => s.authModalOpen);
+  const securityModalOpen = useAuthStore((s) => s.securityModalOpen);
   const locale = useMapStore((s) => s.locale);
   const visibleCategories = useMapStore((s) => s.visibleCategories);
   const selectedIsland = useMapStore((s) => s.selectedIsland);
@@ -145,6 +148,7 @@ export function MapWorkspace({
           target.isContentEditable);
 
       if (event.key === 'Escape') {
+        if (authModalOpen || securityModalOpen) return;
         if (uploadOpen) setUploadOpen(false);
         else if (telemetryOpen) setTelemetryOpen(false);
         else if (garagesOpen) setGaragesOpen(false);
@@ -152,7 +156,7 @@ export function MapWorkspace({
         return;
       }
 
-      if (isTyping || event.ctrlKey || event.metaKey || event.altKey) return;
+      if (authModalOpen || securityModalOpen || isTyping || event.ctrlKey || event.metaKey || event.altKey) return;
 
       if (event.key === '/') {
         event.preventDefault();
@@ -174,6 +178,8 @@ export function MapWorkspace({
     window.addEventListener('keydown', onKeyDown);
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [
+    authModalOpen,
+    securityModalOpen,
     uploadOpen,
     telemetryOpen,
     garagesOpen,

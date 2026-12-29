@@ -510,6 +510,9 @@ export function generateDemoGsgDeSave(preset: DemoSavePreset): ArrayBuffer {
     const off = GTA3_DE_CHALLENGE_OFFSETS[i];
     if (off !== undefined) sView.setInt32(off, 100 + i, true);
   }
+  for (let i = 0; i < missionCode.length && i < 8; i++) {
+    blockStats[412 + i] = missionCode.charCodeAt(i) & 0x7f;
+  }
 
   const chunks: Uint8Array[] = [header, scr];
   for (let i = 0; i <= 16; i++) {

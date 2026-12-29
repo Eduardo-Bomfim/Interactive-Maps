@@ -16,7 +16,7 @@ export const GTA3_LAYERS: readonly MapLayerConfig[] = [
     minZoom: 3,
     maxZoom: 7,
     maxNativeZoom: 6,
-    backgroundColor: '#0B0E14',
+    backgroundColor: '#000000',
   },
   {
     id: 'colorful',
@@ -25,7 +25,7 @@ export const GTA3_LAYERS: readonly MapLayerConfig[] = [
     minZoom: 3,
     maxZoom: 7,
     maxNativeZoom: 6,
-    backgroundColor: '#1E3A4C',
+    backgroundColor: '#C7DEE1',
   },
 ] as const;
 

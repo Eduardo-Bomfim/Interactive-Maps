@@ -177,7 +177,7 @@ export function MapSidebar({
       {/* Mobile backdrop */}
       {open ? (
         <div
-          className="fixed inset-0 z-30 bg-[#0B0E14]/65 backdrop-blur-[2px] lg:hidden"
+          className="fixed inset-0 z-30 bg-[#0B0E14]/65 backdrop-blur-[2px] lg:hidden lg:pointer-events-none"
           onClick={onCloseMobile}
           aria-hidden="true"
         />

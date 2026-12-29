@@ -650,10 +650,10 @@ export function LeafletMapCanvas({
   };
 
   return (
-    <div className="relative h-full w-full overflow-hidden">
+    <div className="relative z-0 isolate h-full w-full overflow-hidden">
       <div
         ref={containerRef}
-        className="h-full w-full"
+        className="relative z-0 h-full w-full"
         role="application"
         aria-label={`${game.name} interactive map`}
       />

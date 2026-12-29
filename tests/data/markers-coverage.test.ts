@@ -23,6 +23,7 @@ const EXPECTED_CATEGORY_COUNTS: Readonly<Record<string, number>> = {
   ammunations: 4,
   paynsprays: 3,
   garages: 3,
+  vehicle_spawns: 61,
   weapons: 27,
 };
 
@@ -32,9 +33,9 @@ const UNRELATED_GAME_IMAGE_RE =
 describe('GTA III marker media & guide coverage', () => {
   const markers = gta3DeGame.markers;
 
-  it('contains exactly 365 markers across all 21 categories', () => {
-    expect(markers.length).toBe(365);
-    expect(Object.keys(EXPECTED_CATEGORY_COUNTS).length).toBe(21);
+  it('contains exactly 426 markers across all 22 categories', () => {
+    expect(markers.length).toBe(426);
+    expect(Object.keys(EXPECTED_CATEGORY_COUNTS).length).toBe(22);
   });
 
   it('keeps the 100% completionist denominator fixed at 148 objectives', () => {
@@ -43,7 +44,7 @@ describe('GTA III marker media & guide coverage', () => {
     expect(summary.collected).toBe(0);
   });
 
-  it('provides non-empty imageUrl, wikiUrl, and locationHint for every single marker (365/365)', () => {
+  it('provides non-empty imageUrl, wikiUrl, and locationHint for every single marker (426/426)', () => {
     const missingImage: string[] = [];
     const missingWiki: string[] = [];
     const missingHint: string[] = [];
@@ -97,7 +98,7 @@ describe('GTA III marker media & guide coverage', () => {
     expect(invalidUrls).toEqual([]);
   });
 
-  it('achieves 100% image coverage in all 21 categories with expected counts', () => {
+  it('achieves 100% image coverage in all 22 categories with expected counts', () => {
     const byCategory = new Map<string, { total: number; withImage: number }>();
 
     for (const marker of markers) {
@@ -109,7 +110,7 @@ describe('GTA III marker media & guide coverage', () => {
       byCategory.set(marker.category, current);
     }
 
-    expect(byCategory.size).toBe(21);
+    expect(byCategory.size).toBe(22);
 
     for (const [category, expectedTotal] of Object.entries(EXPECTED_CATEGORY_COUNTS)) {
       const stat = byCategory.get(category);
@@ -160,6 +161,24 @@ describe('GTA III marker media & guide coverage', () => {
         UNRELATED_GAME_IMAGE_RE.test(vehicle.imageUrl),
         `unrelated game image for ${vehicle.name}`
       ).toBe(false);
+      expect(
+        vehicle.spawnHint.ptBR.length,
+        `ptBR spawnHint for ${vehicle.name}`
+      ).toBeGreaterThanOrEqual(25);
+      expect(
+        vehicle.spawnHint.en.length,
+        `en spawnHint for ${vehicle.name}`
+      ).toBeGreaterThanOrEqual(25);
+    }
+
+    const withSpawn = vehicles.filter((v) => v.spawnMarkerId);
+    const trafficOnly = vehicles.filter((v) => v.spawnCount === 0);
+    expect(withSpawn.length).toBe(32);
+    expect(trafficOnly.length).toBe(7);
+
+    const markerIds = new Set(markers.map((m) => m.id));
+    for (const v of withSpawn) {
+      expect(markerIds.has(v.spawnMarkerId ?? ''), `missing spawn marker for ${v.name}`).toBe(true);
     }
   });
 

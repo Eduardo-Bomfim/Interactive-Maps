@@ -252,9 +252,35 @@ export function MapWorkspace({
     setGaragesOpen(true);
   }, []);
 
-  const handleFocusMarker = useCallback((markerId: string) => {
-    mapControllerRef.current?.focusMarker(markerId);
-  }, []);
+  const handleFocusMarker = useCallback(
+    (markerId: string) => {
+      const target = game.markers.find((m) => m.id === markerId);
+      let delayed = false;
+      if (target) {
+        const state = useMapStore.getState();
+        if (!state.visibleCategories.includes(target.category)) {
+          state.toggleCategory(target.category);
+          delayed = true;
+        }
+        if (state.selectedIsland !== 'all' && state.selectedIsland !== target.island) {
+          state.setSelectedIsland('all');
+          delayed = true;
+        }
+        if (state.searchQuery.trim().length > 0) {
+          state.setSearchQuery('');
+          delayed = true;
+        }
+      }
+      if (delayed) {
+        window.setTimeout(() => {
+          mapControllerRef.current?.focusMarker(markerId);
+        }, 80);
+      } else {
+        mapControllerRef.current?.focusMarker(markerId);
+      }
+    },
+    [game.markers]
+  );
 
   const handleFocusCoords = useCallback((lat: number, lng: number) => {
     mapControllerRef.current?.focusCoords(lat, lng, 6);

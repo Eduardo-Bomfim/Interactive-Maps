@@ -229,68 +229,108 @@ export function ImportExportModal({
             <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
               {activeGarage.vehicles.map((vehicle) => {
                 const checked = (currentMask & (1 << vehicle.bitIndex)) !== 0;
+                const spawnHintText = isPt ? vehicle.spawnHint.ptBR : vehicle.spawnHint.en;
                 return (
                   <div
                     key={vehicle.name}
-                    className={`flex items-center gap-2.5 rounded-xl border p-2 transition-all ${
+                    className={`flex flex-col gap-2 rounded-xl border p-2.5 transition-all ${
                       checked
                         ? 'border-[#10B981]/40 bg-[#10B981]/12 text-[#D1FAE5]'
                         : 'border-white/10 bg-[#0B0E14]/55 text-[#E2E8F0] hover:border-white/25 hover:bg-[#1B2230]/80'
                     }`}
                   >
-                    <button
-                      type="button"
-                      onClick={() => setPreviewVehicle(vehicle)}
-                      aria-label={
-                        isPt ? `Ampliar foto de ${vehicle.name}` : `Zoom ${vehicle.name} photo`
-                      }
-                      className="group/img relative h-16 w-24 shrink-0 overflow-hidden rounded-lg border border-white/10 bg-[#0B0E14] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5A623]"
-                    >
-                      <img
-                        src={vehicle.imageUrl}
-                        alt={vehicle.name}
-                        referrerPolicy="no-referrer"
-                        loading="lazy"
-                        onError={handleVehicleImgError}
-                        className="h-full w-full object-cover transition-transform duration-300 group-hover/img:scale-105"
-                      />
-                      <span
-                        className="pointer-events-none absolute inset-0 flex items-center justify-center bg-[#0B0E14]/0 text-white opacity-0 transition-all duration-200 group-hover/img:bg-[#0B0E14]/45 group-hover/img:opacity-100"
-                        aria-hidden="true"
+                    <div className="flex items-center gap-2.5">
+                      <button
+                        type="button"
+                        onClick={() => setPreviewVehicle(vehicle)}
+                        aria-label={
+                          isPt ? `Ampliar foto de ${vehicle.name}` : `Zoom ${vehicle.name} photo`
+                        }
+                        className="group/img relative h-16 w-24 shrink-0 overflow-hidden rounded-lg border border-white/10 bg-[#0B0E14] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F5A623]"
                       >
-                        <ZoomIn className="h-4 w-4 drop-shadow" />
-                      </span>
-                    </button>
-
-                    <button
-                      type="button"
-                      role="checkbox"
-                      aria-checked={checked}
-                      onClick={() => toggleGarageVehicle(activeGarage.id, vehicle.bitIndex)}
-                      className="flex min-w-0 flex-1 items-center gap-2.5 rounded-lg py-2 pr-2 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10B981]"
-                    >
-                      <span
-                        className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-md border transition-colors ${
-                          checked
-                            ? 'border-[#10B981] bg-[#10B981] text-[#052E16]'
-                            : 'border-white/25 bg-transparent'
-                        }`}
-                      >
-                        {checked ? (
-                          <Check className="h-3.5 w-3.5 stroke-[3]" aria-hidden="true" />
-                        ) : null}
-                      </span>
-                      <span className="min-w-0 flex-1">
+                        <img
+                          src={vehicle.imageUrl}
+                          alt={vehicle.name}
+                          referrerPolicy="no-referrer"
+                          loading="lazy"
+                          onError={handleVehicleImgError}
+                          className="h-full w-full object-cover transition-transform duration-300 group-hover/img:scale-105"
+                        />
                         <span
-                          className={`block truncate text-sm font-medium ${checked ? 'line-through opacity-80' : ''}`}
+                          className="pointer-events-none absolute inset-0 flex items-center justify-center bg-[#0B0E14]/0 text-white opacity-0 transition-all duration-200 group-hover/img:bg-[#0B0E14]/45 group-hover/img:opacity-100"
+                          aria-hidden="true"
                         >
-                          {vehicle.name}
+                          <ZoomIn className="h-4 w-4 drop-shadow" />
                         </span>
-                        <span className="font-mono-num text-[10px] text-[#64748B]">
-                          #{vehicle.bitIndex + 1} · {checked ? (isPt ? 'Entregue' : 'Delivered') : isPt ? 'Pendente' : 'Pending'}
+                      </button>
+
+                      <button
+                        type="button"
+                        role="checkbox"
+                        aria-checked={checked}
+                        onClick={() => toggleGarageVehicle(activeGarage.id, vehicle.bitIndex)}
+                        className="flex min-w-0 flex-1 items-center gap-2.5 rounded-lg py-1.5 pr-1 text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#10B981]"
+                      >
+                        <span
+                          className={`flex h-5 w-5 shrink-0 items-center justify-center rounded-md border transition-colors ${
+                            checked
+                              ? 'border-[#10B981] bg-[#10B981] text-[#052E16]'
+                              : 'border-white/25 bg-transparent'
+                          }`}
+                        >
+                          {checked ? (
+                            <Check className="h-3.5 w-3.5 stroke-[3]" aria-hidden="true" />
+                          ) : null}
                         </span>
-                      </span>
-                    </button>
+                        <span className="min-w-0 flex-1">
+                          <span
+                            className={`block truncate text-sm font-medium ${checked ? 'line-through opacity-80' : ''}`}
+                          >
+                            {vehicle.name}
+                          </span>
+                          <span className="font-mono-num text-[10px] text-[#64748B]">
+                            #{vehicle.bitIndex + 1} ·{' '}
+                            {checked
+                              ? isPt
+                                ? 'Entregue'
+                                : 'Delivered'
+                              : isPt
+                                ? 'Pendente'
+                                : 'Pending'}
+                          </span>
+                        </span>
+                      </button>
+                    </div>
+
+                    <div className="flex items-end justify-between gap-2 border-t border-white/[0.06] pt-2">
+                      <p className="line-clamp-2 flex-1 text-[11px] leading-snug text-[#94A3B8]">
+                        {spawnHintText}
+                      </p>
+                      {vehicle.spawnMarkerId ? (
+                        <button
+                          type="button"
+                          onClick={() => {
+                            const targetId = vehicle.spawnMarkerId;
+                            if (!targetId) return;
+                            onFocusMarker(targetId);
+                            onClose();
+                          }}
+                          title={
+                            isPt
+                              ? `Ver spawn fixo no mapa (${vehicle.spawnCount})`
+                              : `Show fixed spawn on map (${vehicle.spawnCount})`
+                          }
+                          className="inline-flex shrink-0 items-center gap-1 rounded-full border border-[#2DD4BF]/40 bg-[#2DD4BF]/12 px-2.5 py-1 text-[10px] font-semibold text-[#5EEAD4] transition-colors hover:border-[#2DD4BF]/70 hover:bg-[#2DD4BF]/20"
+                        >
+                          <MapPin className="h-3 w-3" aria-hidden="true" />
+                          <span>{isPt ? 'Spawn' : 'Spawn'}</span>
+                        </button>
+                      ) : (
+                        <span className="inline-flex shrink-0 items-center rounded-full border border-white/10 bg-[#1B2230]/80 px-2 py-0.5 text-[10px] font-medium text-[#94A3B8]">
+                          {isPt ? 'Tráfego / Missão' : 'Traffic / Mission'}
+                        </span>
+                      )}
+                    </div>
                   </div>
                 );
               })}
@@ -342,46 +382,68 @@ export function ImportExportModal({
               </button>
             </div>
 
-            <div className="flex flex-col gap-3 p-5 sm:flex-row sm:items-center sm:justify-between">
-              <div className="min-w-0">
-                <div className="font-mono-num text-[11px] font-semibold text-[#6EE7B7]">
-                  {activeGarageLabel} · #{previewVehicle.bitIndex + 1}
+            <div className="flex flex-col gap-3 p-5">
+              <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
+                <div className="min-w-0">
+                  <div className="font-mono-num text-[11px] font-semibold text-[#6EE7B7]">
+                    {activeGarageLabel} · #{previewVehicle.bitIndex + 1}
+                  </div>
+                  <h3 className="font-display mt-0.5 text-lg font-bold text-white">
+                    {previewVehicle.name}
+                  </h3>
                 </div>
-                <h3 className="font-display mt-0.5 text-lg font-bold text-white">
-                  {previewVehicle.name}
-                </h3>
+
+                <div className="flex shrink-0 flex-wrap items-center gap-2">
+                  {previewVehicle.spawnMarkerId ? (
+                    <button
+                      type="button"
+                      onClick={() => {
+                        const targetId = previewVehicle.spawnMarkerId;
+                        if (!targetId) return;
+                        setPreviewVehicle(null);
+                        onFocusMarker(targetId);
+                        onClose();
+                      }}
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-[#2DD4BF]/45 bg-[#2DD4BF]/15 px-3.5 py-2 text-xs font-semibold text-[#5EEAD4] hover:bg-[#2DD4BF]/25"
+                    >
+                      <MapPin className="h-3.5 w-3.5" aria-hidden="true" />
+                      <span>{isPt ? 'Ver spawn no mapa' : 'Show spawn on map'}</span>
+                    </button>
+                  ) : null}
+                  <button
+                    type="button"
+                    onClick={() => toggleGarageVehicle(activeGarage.id, previewVehicle.bitIndex)}
+                    className={
+                      previewChecked
+                        ? 'inline-flex items-center gap-1.5 rounded-xl border border-white/15 bg-[#1B2230] px-3.5 py-2 text-xs font-semibold text-[#E2E8F0] hover:border-white/30'
+                        : 'inline-flex items-center gap-1.5 rounded-xl bg-[#10B981] px-3.5 py-2 text-xs font-semibold text-[#052E16] hover:brightness-105'
+                    }
+                  >
+                    <Check className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>
+                      {previewChecked
+                        ? isPt
+                          ? 'Entregue (Desmarcar)'
+                          : 'Delivered (Unmark)'
+                        : isPt
+                          ? 'Marcar como Entregue'
+                          : 'Mark Delivered'}
+                    </span>
+                  </button>
+                  <a
+                    href={previewVehicle.wikiUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-xl border border-[#F5A623]/40 bg-[#F5A623]/15 px-3.5 py-2 text-xs font-semibold text-[#FBBF24] hover:bg-[#F5A623]/25"
+                  >
+                    <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
+                    <span>GTA Wiki</span>
+                  </a>
+                </div>
               </div>
 
-              <div className="flex shrink-0 flex-wrap items-center gap-2">
-                <button
-                  type="button"
-                  onClick={() => toggleGarageVehicle(activeGarage.id, previewVehicle.bitIndex)}
-                  className={
-                    previewChecked
-                      ? 'inline-flex items-center gap-1.5 rounded-xl border border-white/15 bg-[#1B2230] px-3.5 py-2 text-xs font-semibold text-[#E2E8F0] hover:border-white/30'
-                      : 'inline-flex items-center gap-1.5 rounded-xl bg-[#10B981] px-3.5 py-2 text-xs font-semibold text-[#052E16] hover:brightness-105'
-                  }
-                >
-                  <Check className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>
-                    {previewChecked
-                      ? isPt
-                        ? 'Entregue (Desmarcar)'
-                        : 'Delivered (Unmark)'
-                      : isPt
-                        ? 'Marcar como Entregue'
-                        : 'Mark Delivered'}
-                  </span>
-                </button>
-                <a
-                  href={previewVehicle.wikiUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="inline-flex items-center gap-1.5 rounded-xl border border-[#F5A623]/40 bg-[#F5A623]/15 px-3.5 py-2 text-xs font-semibold text-[#FBBF24] hover:bg-[#F5A623]/25"
-                >
-                  <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>GTA Wiki</span>
-                </a>
+              <div className="rounded-xl border border-[#38BDF8]/25 bg-[#38BDF8]/10 px-3.5 py-2.5 text-xs leading-relaxed text-[#BAE6FD]">
+                {isPt ? previewVehicle.spawnHint.ptBR : previewVehicle.spawnHint.en}
               </div>
             </div>
           </div>

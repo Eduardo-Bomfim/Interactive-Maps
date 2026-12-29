@@ -128,9 +128,11 @@ export function SaveTelemetryDrawer({
                 </ProgressRing>
                 <div className="min-w-0 flex-1">
                   <div className="inline-flex rounded-full border border-[#F5A623]/30 bg-[#F5A623]/15 px-2.5 py-0.5 font-mono-num text-[10px] font-semibold text-[#FBBF24]">
-                    {telemetry.format === 'definitive-edition-gvas'
-                      ? t.saveModal.formatGvas
-                      : t.saveModal.formatClassic}
+                    {telemetry.format === 'definitive-edition-gsg'
+                      ? t.saveModal.formatGsgDe
+                      : telemetry.format === 'definitive-edition-gvas'
+                        ? t.saveModal.formatGvas
+                        : t.saveModal.formatClassic}
                   </div>
                   <div className="mt-2 truncate text-xs text-[#94A3B8]">
                     {t.telemetry.fileLabel}:{' '}

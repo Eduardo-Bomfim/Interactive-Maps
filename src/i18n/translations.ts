@@ -128,6 +128,7 @@ export interface TranslationDictionary {
     readonly demoDownloadSav: string;
     readonly syncingTitle: string;
     readonly successTitle: string;
+    readonly formatGsgDe: string;
     readonly formatGvas: string;
     readonly formatClassic: string;
     readonly parseLatency: (ms: number) => string;
@@ -367,6 +368,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       demoDownloadSav: 'Baixar .sav de Teste',
       syncingTitle: 'Decodificando blocos binários...',
       successTitle: 'Save sincronizado com sucesso!',
+      formatGsgDe: 'Definitive Edition (.sav)',
       formatGvas: 'UE4 GVAS (.sav)',
       formatClassic: 'Clássico (.b)',
       parseLatency: (ms) => `${ms.toFixed(2)} ms`,
@@ -613,6 +615,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDictionary> = {
       demoDownloadSav: 'Download Test .sav',
       syncingTitle: 'Decoding binary save blocks...',
       successTitle: 'Save synced successfully!',
+      formatGsgDe: 'Definitive Edition (.sav)',
       formatGvas: 'UE4 GVAS (.sav)',
       formatClassic: 'Classic (.b)',
       parseLatency: (ms) => `${ms.toFixed(2)} ms`,

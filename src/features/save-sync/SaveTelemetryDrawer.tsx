@@ -13,6 +13,7 @@ import {
 } from 'lucide-react';
 import { ProgressRing } from '@/components/ProgressRing';
 import type { IslandId } from '@/core/types/game';
+import { formatGta3MissionName } from '@/games/gta3-de/save-parser/gta3-parser';
 import { TRANSLATIONS } from '@/i18n/translations';
 import { selectActiveProfile, useMapStore } from '@/store/useMapStore';
 
@@ -175,7 +176,7 @@ export function SaveTelemetryDrawer({
                     <span>{t.telemetry.lastMission}</span>
                   </div>
                   <div className="font-display mt-1 text-sm font-semibold text-white">
-                    {telemetry.lastMissionPassed || t.telemetry.noneMission}
+                    {formatGta3MissionName(telemetry.lastMissionPassed) || t.telemetry.noneMission}
                   </div>
                 </div>
 

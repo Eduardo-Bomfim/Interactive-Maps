@@ -66,54 +66,122 @@ export const GTA3_DE_CHALLENGE_OFFSETS: readonly number[] = [
   356, // challange_8: Rumpo Rampage
 ] as const;
 
-/** Friendly mission names for internal GXT mission codes saved by GTA III DE. */
+/** Friendly mission names for internal GXT mission codes saved by GTA III & DE. */
 const GTA3_MISSION_LABELS: Readonly<Record<string, string>> = {
-  EBALL1: "Give Me Liberty",
+  // Intro
+  INTRO: 'Give Me Liberty',
+  EBAL: 'Give Me Liberty',
+  EBALL1: 'Give Me Liberty',
+  // Luigi Goterelli
+  LM1: "Luigi's Girls",
   LUIGI1: "Luigi's Girls",
+  LM2: "Don't Spank Ma Bitch Up",
   LUIGI2: "Don't Spank Ma Bitch Up",
+  LM3: 'Drive Misty for Me',
   LUIGI3: 'Drive Misty for Me',
+  LM4: 'Pump-Action Pimp',
   LUIGI4: 'Pump-Action Pimp',
+  LM5: 'The Fuzz Ball',
   LUIGI5: 'The Fuzz Ball',
+  // Joey Leone
+  JM1: "Mike Lips' Last Lunch",
   JOEY1: "Mike Lips' Last Lunch",
+  JM2: 'Farewell "Chunky" Lee Chong',
   JOEY2: 'Farewell "Chunky" Lee Chong',
+  JM3: 'Van Heist',
   JOEY3: 'Van Heist',
+  JM4: "Cipriani's Chauffeur",
   JOEY4: "Cipriani's Chauffeur",
+  JM5: 'Dead Skunk in the Trunk',
   JOEY5: 'Dead Skunk in the Trunk',
+  JM6: 'The Getaway',
   JOEY6: 'The Getaway',
+  // Toni Cipriani
+  TM1: 'Taking Out the Laundry',
   TONI1: 'Taking Out the Laundry',
+  TM2: 'The Pick-Up',
   TONI2: 'The Pick-Up',
+  TM3: "Salvatore's Called a Meeting",
   TONI3: "Salvatore's Called a Meeting",
+  TM4: 'Triads and Tribulations',
   TONI4: 'Triads and Tribulations',
+  TM5: 'Blow Fish',
   TONI5: 'Blow Fish',
+  // Salvatore Leone (Frank)
+  FM1: 'Chaperone',
   FRANK1: 'Chaperone',
+  FM2: 'Cutting the Grass',
   FRANK2: 'Cutting the Grass',
+  FM21: 'Bomb Da Base: Act I',
+  FM2_1: 'Bomb Da Base: Act I',
   'FRANK2.1': 'Bomb Da Base: Act I',
+  FM3: 'Bomb Da Base: Act II',
   FRANK3: 'Bomb Da Base: Act II',
+  FM4: 'Last Requests',
   FRANK4: 'Last Requests',
-  DIABLO1: 'Turismo',
-  DIABLO2: 'I Scream, You Scream',
-  DIABLO3: 'Trial by Fire',
-  DIABLO4: 'Big\'n\'Veiny',
+  // Marty Chonks (Bitch'n'Dog Food)
+  MEA1: 'The Crook',
   MEAT1: 'The Crook',
+  MEA2: 'The Thieves',
   MEAT2: 'The Thieves',
+  MEA3: 'The Wife',
   MEAT3: 'The Wife',
+  MEA4: 'Her Lover',
   MEAT4: 'Her Lover',
-  AS1: 'Sayonara Salvatore',
-  AS2: 'Under Surveillance',
-  AS3: 'Paparazzi Purge',
-  AS4: "Payday for Ray",
-  AS5: 'Two-Faced Tanner',
+  // El Burro (Diablos phone)
+  DIAB1: 'Turismo',
+  DIABLO1: 'Turismo',
+  DIAB2: 'I Scream, You Scream',
+  DIABLO2: 'I Scream, You Scream',
+  DIAB3: 'Trial by Fire',
+  DIABLO3: 'Trial by Fire',
+  DIAB4: "Big'n'Veiny",
+  DIABLO4: "Big'n'Veiny",
+  // Asuka Kasen (Newport Condo)
+  AM1: 'Sayonara Salvatore',
+  ASUKA1: 'Sayonara Salvatore',
+  AM2: 'Under Surveillance',
+  ASUKA2: 'Under Surveillance',
+  AM3: 'Paparazzi Purge',
+  ASUKA3: 'Paparazzi Purge',
+  AM4: 'Payday for Ray',
+  ASUKA4: 'Payday for Ray',
+  AM5: 'Two-Faced Tanner',
+  ASUKA5: 'Two-Faced Tanner',
+  // Kenji Kasen
+  KM1: 'Kanbu Bust-out',
   KENJI1: 'Kanbu Bust-out',
+  KM2: 'Grand Theft Auto',
   KENJI2: 'Grand Theft Auto',
+  KM3: 'Deal Steal',
   KENJI3: 'Deal Steal',
+  KM4: 'Shima',
   KENJI4: 'Shima',
+  KM5: 'Smack Down',
   KENJI5: 'Smack Down',
+  // Ray Machowski
+  RM1: 'Silence the Sneak',
   RAY1: 'Silence the Sneak',
+  RM2: 'Arms Shortage',
   RAY2: 'Arms Shortage',
+  RM3: 'Evidence Dash',
   RAY3: 'Evidence Dash',
+  RM4: 'Gone Fishing',
   RAY4: 'Gone Fishing',
+  RM5: 'Plaster Blaster',
   RAY5: 'Plaster Blaster',
+  RM6: 'Marked Man',
   RAY6: 'Marked Man',
+  // King Courtney (Yardies phone)
+  YD1: 'Bling-Bling Scramble',
+  YARD1: 'Bling-Bling Scramble',
+  YD2: 'Uzi Rider',
+  YARD2: 'Uzi Rider',
+  YD3: 'Gangcar Round-Up',
+  YARD3: 'Gangcar Round-Up',
+  YD4: 'Kingdom Come',
+  YARD4: 'Kingdom Come',
+  // Donald Love
   LOVE1: 'Liberator',
   LOVE2: 'Waka-Gashira Wipeout!',
   LOVE3: 'A Drop in the Ocean',
@@ -121,27 +189,53 @@ const GTA3_MISSION_LABELS: Readonly<Record<string, string>> = {
   LOVE5: 'Escort Service',
   LOVE6: 'Decoy',
   LOVE7: "Love's Disappearance",
-  YARD1: 'Bling-Bling Scramble',
-  YARD2: 'Uzi Rider',
-  YARD3: 'Gangcar Round-Up',
-  YARD4: 'Kingdom Come',
+  // Asuka Kasen (Fort Staunton)
+  AS1: 'Bait',
   ASUSB1: 'Bait',
+  AS2: 'Espresso-2-Go!',
   ASUSB2: 'Espresso-2-Go!',
+  AS3: 'S.A.M.',
+  AS4: 'S.A.M.',
   ASUSB3: 'S.A.M.',
-  CAT1: 'The Exchange',
+  // Catalina
+  CAT1: 'Ransom',
+  CAT2: 'The Exchange',
+  // D-Ice (Hoods phone)
+  HM_1: 'Uzi Money',
+  HM1: 'Uzi Money',
   HOOD1: 'Uzi Money',
+  HM_2: 'Toyminator',
+  HM2: 'Toyminator',
   HOOD2: 'Toyminator',
+  HM_3: 'Rigged to Blow',
+  HM3: 'Rigged to Blow',
   HOOD3: 'Rigged to Blow',
+  HM_4: 'Bullion Run',
+  HM4: 'Bullion Run',
   HOOD4: 'Bullion Run',
+  HM_5: 'Rumble',
+  HM5: 'Rumble',
   HOOD5: 'Rumble',
+  // RC Toyz (canonical american.gxt keys)
   RC1: 'Diablo Destruction',
   RC2: 'Mafia Massacre',
   RC3: 'Casino Calamity',
   RC4: 'Rumpo Rampage',
-  FM1: 'Patriot Playground',
-  FM2: 'A Ride in the Park',
-  FM3: 'Gripped!',
-  FM4: 'Multistorey Mayhem',
+  // Off-Road 4x4
+  T4X4_1: 'Patriot Playground',
+  '4X4_1': 'Patriot Playground',
+  T4X4_2: 'A Ride in the Park',
+  '4X4_2': 'A Ride in the Park',
+  T4X4_3: 'Gripped!',
+  '4X4_3': 'Gripped!',
+  MM_1: 'Multistorey Mayhem',
+  MAYHEM: 'Multistorey Mayhem',
+  MAYHEM1: 'Multistorey Mayhem',
+  // Vehicle sub-missions
+  AMBULAN: 'Paramedic',
+  FIRETRK: 'Firefighter',
+  COPCAR: 'Vigilante',
+  TAXI: 'Taxi Driver',
 };
 
 /** Script variable offsets in GTA III DE (`//Globalvariables V2`). */
@@ -298,11 +392,89 @@ function readSafeUint32(view: DataView, offset: number): number | null {
   return view.getUint32(offset, true);
 }
 
-function formatMissionName(raw: string): string {
-  const cleaned = raw.replace(/\0/g, '').trim();
+const utf8Decoder = new TextDecoder('utf-8', { fatal: false });
+const utf16LeDecoder = new TextDecoder('utf-16le', { fatal: false });
+
+function stripControlChars(input: string): string {
+  let out = '';
+  for (let i = 0; i < input.length; i++) {
+    const code = input.charCodeAt(i);
+    if (code >= 0x20 && code !== 0x7f) {
+      out += input[i];
+    }
+  }
+  return out;
+}
+
+function sanitizeMissionRaw(raw: string): string {
+  const nullIdx = raw.indexOf('\0');
+  const beforeNull = nullIdx >= 0 ? raw.slice(0, nullIdx) : raw;
+  return stripControlChars(beforeNull.replace(/~[a-zA-Z0-9]+~/g, ''))
+    .replace(/\uFFFD/g, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+export function formatGta3MissionName(raw: string): string {
+  const cleaned = sanitizeMissionRaw(raw);
   if (!cleaned) return '';
-  const friendly = GTA3_MISSION_LABELS[cleaned.toUpperCase()];
-  return friendly ? `${friendly} (${cleaned})` : cleaned;
+
+  const mapped = GTA3_MISSION_LABELS[cleaned.toUpperCase()];
+  if (mapped) return mapped;
+
+  // Heal legacy persisted format like "Patriot Playground (FM1)" or "Rumpo Rampage (RC4)".
+  const legacyMatch = /\(([A-Za-z0-9_.]+)\)\s*$/.exec(cleaned);
+  if (legacyMatch?.[1]) {
+    const healed = GTA3_MISSION_LABELS[legacyMatch[1].toUpperCase()];
+    if (healed) return healed;
+  }
+
+  return cleaned;
+}
+
+function readGsgFString(
+  view: DataView,
+  offset: number
+): { text: string; byteLength: number } {
+  const rawLen = readSafeInt32(view, offset) ?? 0;
+  const dataStart = offset + 4;
+
+  if (rawLen > 0 && rawLen <= 256 && dataStart + rawLen <= view.byteLength) {
+    const bytes = new Uint8Array(view.buffer, view.byteOffset + dataStart, rawLen);
+    const nullIdx = bytes.indexOf(0);
+    const payload = nullIdx >= 0 ? bytes.subarray(0, nullIdx) : bytes;
+    return { text: utf8Decoder.decode(payload), byteLength: rawLen };
+  }
+
+  if (rawLen < 0 && -rawLen <= 128 && dataStart + -rawLen * 2 <= view.byteLength) {
+    const codeUnits = -rawLen;
+    const byteLength = codeUnits * 2;
+    let endBytes = byteLength;
+    for (let i = 0; i < codeUnits; i++) {
+      if (view.getUint16(dataStart + i * 2, true) === 0) {
+        endBytes = i * 2;
+        break;
+      }
+    }
+    const payload = new Uint8Array(view.buffer, view.byteOffset + dataStart, endBytes);
+    return { text: utf16LeDecoder.decode(payload), byteLength };
+  }
+
+  return { text: '', byteLength: 0 };
+}
+
+function readNullTerminatedAscii(view: DataView, offset: number, maxLength: number): string {
+  if (offset < 0 || offset >= view.byteLength) return '';
+  const limit = Math.min(view.byteLength, offset + maxLength);
+  let out = '';
+  for (let i = offset; i < limit; i++) {
+    const byte = view.getUint8(i);
+    if (byte === 0) break;
+    if (byte >= 0x20 && byte <= 0x7e) {
+      out += String.fromCharCode(byte);
+    }
+  }
+  return out;
 }
 
 export function isGsgDefinitiveBuffer(buffer: ArrayBuffer): boolean {
@@ -378,18 +550,9 @@ function parseGsgDefinitiveSave(
   const warnings: string[] = [];
   const view = new DataView(buffer);
 
-  // Header SimpleVars: 0x24 = u32 missionLen, 0x28 = ASCII mission code
-  const rawMissionLen = readSafeUint32(view, 0x24) ?? 0;
-  const missionLen = rawMissionLen <= 64 && 0x28 + rawMissionLen <= buffer.byteLength ? rawMissionLen : 0;
-  let rawMission = '';
-  for (let i = 0; i < missionLen; i++) {
-    const byte = view.getUint8(0x28 + i);
-    if (byte === 0) break;
-    rawMission += String.fromCharCode(byte);
-  }
-  const lastMissionPassed = formatMissionName(rawMission);
-
-  const afterMission = 0x28 + missionLen;
+  // Header SimpleVars: 0x24 = UE4 FString (int32 length, +UTF-8 / -UTF-16LE)
+  const headerMission = readGsgFString(view, 0x24);
+  const afterMission = 0x28 + headerMission.byteLength;
   const currentLevel = readSafeUint32(view, afterMission + 4) ?? 1;
   const currentIsland = gta3LevelToIsland(currentLevel);
   const clockHours = afterMission + 28 < buffer.byteLength ? view.getUint8(afterMission + 28) : 0;
@@ -574,6 +737,7 @@ function parseGsgDefinitiveSave(
   let rampagesPassed = rampagePairs.length - activeRampagePairIds.size;
   let totalRampages = rampagePairs.length;
   let challengesPassed = 0;
+  let statsMissionKey = '';
 
   const blockStats = blocks[16];
   if (blockStats && blockStats.size >= 360) {
@@ -606,9 +770,22 @@ function parseGsgDefinitiveSave(
         challengesPassed += 1;
       }
     }
+
+    if (blockStats.size >= 420) {
+      statsMissionKey = readNullTerminatedAscii(sView, 412, 8);
+    }
   } else {
     warnings.push('Block 16 (Stats) missing or truncated; summary stats defaulted.');
   }
+
+  const headerMissionClean = sanitizeMissionRaw(headerMission.text);
+  const statsMissionClean = sanitizeMissionRaw(statsMissionKey);
+  const headerMapped = GTA3_MISSION_LABELS[headerMissionClean.toUpperCase()];
+  const statsMapped = GTA3_MISSION_LABELS[statsMissionClean.toUpperCase()];
+  const lastMissionPassed =
+    headerMapped ??
+    statsMapped ??
+    (formatGta3MissionName(headerMission.text) || formatGta3MissionName(statsMissionKey));
 
   const byIsland = computeIslandBreakdown(
     hiddenPackageMarkers,
@@ -707,7 +884,7 @@ export function parseGta3Save(buffer: ArrayBuffer, fileName = 'GTA3SF1.sav'): Pa
 
   // SimpleVariables
   b0Reader.seek(0x04);
-  const lastMissionPassed = b0Reader.readUtf16String(48).trim();
+  let lastMissionPassed = formatGta3MissionName(b0Reader.readUtf16String(48));
   const currentLevel = readSafeUint32(b0View, 0x48) ?? 1;
   const currentIsland = gta3LevelToIsland(currentLevel);
   const clockHours = b0View.byteLength > 0x60 ? b0View.getUint8(0x60) : 0;
@@ -925,6 +1102,11 @@ export function parseGta3Save(buffer: ArrayBuffer, fileName = 'GTA3SF1.sav'): Pa
         collectedIds.add(`challange_${i + 1}`);
         challengesPassed += 1;
       }
+    }
+
+    if (!lastMissionPassed && block17.size >= 424) {
+      const statsKey = readNullTerminatedAscii(sView, 416, 8);
+      lastMissionPassed = formatGta3MissionName(statsKey);
     }
   } else {
     warnings.push('Block 17 (Stats) missing or truncated; summary stats defaulted.');

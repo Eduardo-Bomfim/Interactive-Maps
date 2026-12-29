@@ -7,6 +7,7 @@ import {
 import { BinaryReader } from '@/core/save-parser/binary-reader';
 import { isGvasBuffer, unwrapGvasPayload } from '@/core/save-parser/gvas-unwrapper';
 import {
+  formatGta3MissionName,
   gta3SaveParser,
   isGsgDefinitiveBuffer,
   parseGta3Save,
@@ -303,7 +304,7 @@ describe('GTA III Definitive Edition real 0xFF00FF00 format', () => {
     expect(result.telemetry.garageVehiclesDelivered).toBe(26);
     expect(result.telemetry.money).toBe(485200);
     expect(result.telemetry.currentIsland).toBe('staunton');
-    expect(result.telemetry.lastMissionPassed).toBe('A Drop in the Ocean (LOVE3)');
+    expect(result.telemetry.lastMissionPassed).toBe('A Drop in the Ocean');
     expect(result.telemetry.gameClock).toBe('21:42');
   });
 
@@ -325,9 +326,141 @@ describe('GTA III Definitive Edition real 0xFF00FF00 format', () => {
     expect(result.telemetry.garageVehiclesDelivered).toBe(18);
     expect(result.telemetry.money).toBe(2281673);
     expect(result.telemetry.currentIsland).toBe('shoreside');
-    expect(result.telemetry.lastMissionPassed).toBe('Rumpo Rampage (RC4)');
+    expect(result.telemetry.lastMissionPassed).toBe('Rumpo Rampage');
     expect(result.telemetry.gameClock).toBe('02:51');
     expect(result.telemetry.progressPercent).toBeCloseTo(65.58, 1);
+  });
+});
+
+describe('GTA III mission name decoding and GXT mapping', () => {
+  function replaceGsgHeaderMission(
+    baseBuffer: ArrayBuffer,
+    encodedMissionLen: number,
+    missionBytes: Uint8Array
+  ): ArrayBuffer {
+    const base = new Uint8Array(baseBuffer);
+    const baseView = new DataView(baseBuffer);
+    const oldLen = baseView.getInt32(0x24, true);
+    const oldByteLen = oldLen > 0 ? oldLen : -oldLen * 2;
+    const oldAfter = 0x28 + oldByteLen;
+    const rest = base.subarray(oldAfter);
+
+    const out = new Uint8Array(0x28 + missionBytes.byteLength + rest.byteLength);
+    out.set(base.subarray(0, 0x24), 0);
+    new DataView(out.buffer).setInt32(0x24, encodedMissionLen, true);
+    out.set(missionBytes, 0x28);
+    out.set(rest, 0x28 + missionBytes.byteLength);
+    return out.buffer;
+  }
+
+  function writeGsgStatsMissionKey(buffer: ArrayBuffer, key: string): void {
+    const bytes = new Uint8Array(buffer);
+    const view = new DataView(buffer);
+    const scrIdx = bytes.findIndex(
+      (_, i) =>
+        bytes[i] === 0x53 &&
+        bytes[i + 1] === 0x43 &&
+        bytes[i + 2] === 0x52 &&
+        bytes[i + 3] === 0x00
+    );
+    const scrSize = view.getUint32(scrIdx + 4, true);
+    let cursor = scrIdx + 8 + scrSize;
+    for (let idx = 0; idx <= 16 && cursor + 4 <= buffer.byteLength; idx++) {
+      const size = view.getUint32(cursor, true);
+      if (idx === 16) {
+        const start = cursor + 4 + 412;
+        bytes.fill(0, start, start + 8);
+        for (let i = 0; i < key.length && i < 8; i++) {
+          bytes[start + i] = key.charCodeAt(i) & 0x7f;
+        }
+        return;
+      }
+      cursor += 4 + size;
+    }
+  }
+
+  it('maps verified GTA III GXT keys accurately (including fixed FM/AS/RC/HM/T4X4 keys)', () => {
+    const expected: ReadonlyArray<readonly [string, string]> = [
+      ['LM1', "Luigi's Girls"],
+      ['JM3', 'Van Heist'],
+      ['TM5', 'Blow Fish'],
+      ['FM1', 'Chaperone'],
+      ['FM21', 'Bomb Da Base: Act I'],
+      ['FM4', 'Last Requests'],
+      ['MEA2', 'The Thieves'],
+      ['DIAB1', 'Turismo'],
+      ['AM1', 'Sayonara Salvatore'],
+      ['KM1', 'Kanbu Bust-out'],
+      ['RM6', 'Marked Man'],
+      ['YD1', 'Bling-Bling Scramble'],
+      ['LOVE3', 'A Drop in the Ocean'],
+      ['AS1', 'Bait'],
+      ['AS3', 'S.A.M.'],
+      ['CAT1', 'Ransom'],
+      ['CAT2', 'The Exchange'],
+      ['HM_1', 'Uzi Money'],
+      ['RC3', 'Casino Calamity'],
+      ['RC4', 'Rumpo Rampage'],
+      ['T4X4_1', 'Patriot Playground'],
+      ['MM_1', 'Multistorey Mayhem'],
+    ];
+
+    for (const [key, title] of expected) {
+      expect(formatGta3MissionName(key)).toBe(title);
+    }
+  });
+
+  it('heals legacy persisted mission labels and strips GXT color/control tags', () => {
+    expect(formatGta3MissionName('Patriot Playground (FM1)')).toBe('Chaperone');
+    expect(formatGta3MissionName('Sayonara Salvatore (AS1)')).toBe('Bait');
+    expect(formatGta3MissionName('Rumpo Rampage (RC4)')).toBe('Rumpo Rampage');
+    expect(formatGta3MissionName('~g~The Exchange~w~\x01')).toBe('The Exchange');
+    expect(formatGta3MissionName('  ~r~Uzi  Money~s~\uFFFD\0ignored')).toBe('Uzi Money');
+  });
+
+  it('decodes negative-length UE4 UTF-16LE FString header without corrupting alignment', () => {
+    const base = generateDemoGsgDeSave('midgame-68');
+    writeGsgStatsMissionKey(base, '');
+
+    const text = 'Última Missão\0';
+    const utf16Bytes = new Uint8Array(text.length * 2);
+    const tView = new DataView(utf16Bytes.buffer);
+    for (let i = 0; i < text.length; i++) {
+      tView.setUint16(i * 2, text.charCodeAt(i), true);
+    }
+
+    const patched = replaceGsgHeaderMission(base, -text.length, utf16Bytes);
+    const result = parseGta3Save(patched, 'utf16.sav');
+
+    expect(result.telemetry.lastMissionPassed).toBe('Última Missão');
+    expect(result.telemetry.currentIsland).toBe('staunton');
+    expect(result.telemetry.gameClock).toBe('21:42');
+  });
+
+  it('decodes UTF-8 accented mission names at 0x24 without mojibake', () => {
+    const base = generateDemoGsgDeSave('midgame-68');
+    writeGsgStatsMissionKey(base, '');
+
+    const encoded = new TextEncoder().encode('Missão Concluída\0');
+    const patched = replaceGsgHeaderMission(base, encoded.byteLength, encoded);
+    const result = parseGta3Save(patched, 'utf8.sav');
+
+    expect(result.telemetry.lastMissionPassed).toBe('Missão Concluída');
+    expect(result.telemetry.currentIsland).toBe('staunton');
+    expect(result.telemetry.gameClock).toBe('21:42');
+  });
+
+  it('falls back to Block 16 Stats offset 412 when header mission string is empty', () => {
+    const base = generateDemoGsgDeSave('midgame-68');
+    writeGsgStatsMissionKey(base, 'FM1');
+
+    const emptyNull = new Uint8Array([0]);
+    const patched = replaceGsgHeaderMission(base, 1, emptyNull);
+    const result = parseGta3Save(patched, 'fallback.sav');
+
+    expect(result.telemetry.lastMissionPassed).toBe('Chaperone');
+    expect(result.telemetry.currentIsland).toBe('staunton');
+    expect(result.telemetry.gameClock).toBe('21:42');
   });
 });
 

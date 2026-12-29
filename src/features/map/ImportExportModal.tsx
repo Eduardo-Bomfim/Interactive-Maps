@@ -77,6 +77,7 @@ export function ImportExportModal({
     const onKeyDown = (event: KeyboardEvent) => {
       if (event.key === 'Escape') {
         event.preventDefault();
+        event.stopPropagation();
         if (previewVehicleRef.current) {
           setPreviewVehicle(null);
         } else {
@@ -84,8 +85,8 @@ export function ImportExportModal({
         }
       }
     };
-    window.addEventListener('keydown', onKeyDown);
-    return () => window.removeEventListener('keydown', onKeyDown);
+    window.addEventListener('keydown', onKeyDown, true);
+    return () => window.removeEventListener('keydown', onKeyDown, true);
   }, [open]);
 
   if (!open) return null;

@@ -54,6 +54,7 @@ export function ScreenshotLightbox({
           <img
             src={marker.imageUrl}
             alt={title}
+            referrerPolicy="no-referrer"
             className="max-h-[62vh] w-full object-contain"
           />
           <button

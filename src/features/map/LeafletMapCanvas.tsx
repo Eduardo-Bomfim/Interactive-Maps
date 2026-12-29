@@ -59,24 +59,45 @@ function buildMarkerPopupElement(params: {
   const root = document.createElement('div');
   root.className = 'p-4 text-[#F1F5F9]';
 
-  // Optional local self-hosted screenshot preview
+  // Inline collectible screenshot preview (local or official GTA Wiki CC-BY-SA thumburl)
   if (marker.imageUrl && params.onOpenLightbox) {
     const imgWrap = document.createElement('button');
     imgWrap.type = 'button';
     imgWrap.className =
-      'mb-3 block w-full overflow-hidden rounded-xl border border-white/10 bg-[#0B0E14] text-left transition-transform hover:brightness-105';
+      'group relative mb-3 block aspect-video w-full overflow-hidden rounded-xl border border-white/10 bg-[#0B0E14] text-left transition-all hover:border-[#F5A623]/60';
     imgWrap.setAttribute(
       'aria-label',
       locale === 'pt-BR' ? 'Ampliar print da localização' : 'Expand location screenshot'
     );
+
     const img = document.createElement('img');
     img.src = marker.imageUrl;
     img.alt = locale === 'pt-BR' ? marker.title.ptBR : marker.title.en;
-    img.className = 'aspect-video w-full object-cover';
+    img.referrerPolicy = 'no-referrer';
+    img.loading = 'lazy';
+    img.decoding = 'async';
+    img.className = 'h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.03]';
+    let retriedFull = false;
     img.addEventListener('error', () => {
+      if (!retriedFull && img.src.includes('/scale-to-width-down/')) {
+        retriedFull = true;
+        img.src = img.src.replace(/\/scale-to-width-down\/\d+/, '');
+        return;
+      }
       imgWrap.remove();
     });
-    imgWrap.appendChild(img);
+
+    const badge = document.createElement('span');
+    badge.className =
+      'pointer-events-none absolute right-2 bottom-2 rounded-full border border-white/20 bg-[#0B0E14]/80 px-2 py-0.5 text-[10px] font-semibold text-white backdrop-blur-md';
+    badge.textContent = locale === 'pt-BR' ? '⤢ Ampliar' : '⤢ Expand';
+
+    const credit = document.createElement('span');
+    credit.className =
+      'pointer-events-none absolute bottom-2 left-2 rounded-full bg-[#0B0E14]/75 px-2 py-0.5 text-[9px] font-medium text-[#CBD5E1] opacity-0 transition-opacity group-hover:opacity-100';
+    credit.textContent = 'GTA Wiki · CC-BY-SA';
+
+    imgWrap.append(img, credit, badge);
     imgWrap.addEventListener('click', (event) => {
       event.stopPropagation();
       params.onOpenLightbox?.();
@@ -568,7 +589,11 @@ export function LeafletMapCanvas({
                 }
               : undefined,
           }),
-        { closeButton: true, autoPanPadding: [60, 80] }
+        {
+          closeButton: true,
+          autoPanPaddingTopLeft: [window.innerWidth >= 1024 ? 344 : 20, 88],
+          autoPanPaddingBottomRight: [48, 56],
+        }
       );
 
       leafletMarker.addTo(layer);
